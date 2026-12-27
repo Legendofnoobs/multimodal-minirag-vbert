@@ -1,0 +1,22 @@
+# Environment & secrets
+.env
+.env.*
+
+# Virtual environment & Python cache
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# OS files
+.DS_Store
+
+# Vendored upstream dependency (https://github.com/HKUDS/MiniRAG)
+vendor/MiniRAG/
+
+# Large / regenerable datasets and index embeddings
+data/raw_parquet/
+data/page_images/
+data/raw_pdfs/
+artifacts/visual_index/

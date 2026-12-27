@@ -1,0 +1,3002 @@
+[
+  {
+    "id": "q001",
+    "query": "What was the total assets from AMER in 2018?",
+    "answer": "645,791 thousand",
+    "relevant_page_ids": [
+      "vidore_p001"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q002",
+    "query": "What was the total assets from APAC in 2019?",
+    "answer": "958,744 thousand",
+    "relevant_page_ids": [
+      "vidore_p001"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q003",
+    "query": "What was the total assets in 2018?",
+    "answer": "1,932,642 thousand",
+    "relevant_page_ids": [
+      "vidore_p001"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q004",
+    "query": "How many years did total assets exceed $2,000,000 thousand?",
+    "answer": "1",
+    "relevant_page_ids": [
+      "vidore_p001"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q005",
+    "query": "What was the change in the total assets from APAC between 2018 and 2019?",
+    "answer": "21234 thousand",
+    "relevant_page_ids": [
+      "vidore_p001"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q006",
+    "query": "What was the percentage change in the total assets from Corporate and eliminations between 2018 and 2019?",
+    "answer": "-48.18 percent",
+    "relevant_page_ids": [
+      "vidore_p001"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q007",
+    "query": "What are the two license agreements for the currently marketed products?",
+    "answer": "the Oxaydo product containing the Aversion Technology has been licensed to Zyla, the Nexafed products containing the Impede Technology which have been licensed to MainPointe.",
+    "relevant_page_ids": [
+      "vidore_p002"
+    ],
+    "category": "text_only",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q008",
+    "query": "When is revenue recognized?",
+    "answer": "Revenue is recognized when, or as, performance obligations under terms of a contract are satisfied, which occurs when control of the promised service is transferred to a customer.",
+    "relevant_page_ids": [
+      "vidore_p002"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q009",
+    "query": "What are the two forms of revenue generated from contracts with customers?",
+    "answer": "Sales-based Milestones and Royalty Revenues, License and Collaboration Agreement Revenues",
+    "relevant_page_ids": [
+      "vidore_p002"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q010",
+    "query": "What is the decrease in licensing revenue from Zyla (Oxaydo) from 2018 to 2019?",
+    "answer": "35 thousand",
+    "relevant_page_ids": [
+      "vidore_p002"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q011",
+    "query": "How much did the total licensing revenue decreased from 2018 to 2019?",
+    "answer": "38 thousand",
+    "relevant_page_ids": [
+      "vidore_p002"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q012",
+    "query": "What percentage of the decrease in total revenue is from the loss in Zyla (Oxaydo)?",
+    "answer": "92.11 percent",
+    "relevant_page_ids": [
+      "vidore_p002"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q013",
+    "query": "Which years does the table provide information for the related party items included in Revenues?",
+    "answer": "2019, 2018, 2017",
+    "relevant_page_ids": [
+      "vidore_p003"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q014",
+    "query": "What were the software services in 2019?",
+    "answer": "40.2 million",
+    "relevant_page_ids": [
+      "vidore_p003"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q015",
+    "query": "What were the data and analytic services in 2017?",
+    "answer": "24.0 million",
+    "relevant_page_ids": [
+      "vidore_p003"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q016",
+    "query": "What was the change in software services between 2017 and 2018?",
+    "answer": "3.1 million",
+    "relevant_page_ids": [
+      "vidore_p003"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q017",
+    "query": "What was the change in data and analytic services between 2017 and 2019?",
+    "answer": "-4.7 million",
+    "relevant_page_ids": [
+      "vidore_p003"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q018",
+    "query": "What was the percentage change in total related party revenues between 2018 and 2019?",
+    "answer": "3.3 percent",
+    "relevant_page_ids": [
+      "vidore_p003"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q019",
+    "query": "What does the table show?",
+    "answer": "Accrued expenses and other payables",
+    "relevant_page_ids": [
+      "vidore_p004"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q020",
+    "query": "What is the principal amount for the loan agreement for the acquisition of an excavator on November  2016?",
+    "answer": "$59",
+    "relevant_page_ids": [
+      "vidore_p004"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q021",
+    "query": "What is the long term position loans payable for 2018?",
+    "answer": "$88",
+    "relevant_page_ids": [
+      "vidore_p004"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q022",
+    "query": "What is the percentage change in the equipment notes payable from 2018 to 2019?",
+    "answer": "-63.49 percent",
+    "relevant_page_ids": [
+      "vidore_p004"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q023",
+    "query": "What is the percentage change in the subtotal loans payable from 2018 to 2019?",
+    "answer": "-67.04 percent",
+    "relevant_page_ids": [
+      "vidore_p004"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q024",
+    "query": "What is the percentage of loan for the acquisition of an excavator that is outstanding?",
+    "answer": "22.03 percent",
+    "relevant_page_ids": [
+      "vidore_p004"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q025",
+    "query": "In which year is the equipment notes payable higher?",
+    "answer": "2018",
+    "relevant_page_ids": [
+      "vidore_p004"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q026",
+    "query": "What does shareholder distributions - dividends in the table represent?",
+    "answer": "Represents dividends paid in each financial year",
+    "relevant_page_ids": [
+      "vidore_p005"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q027",
+    "query": "What does total employee expenditure in the table include?",
+    "answer": "wages and salaries, social security costs, pension and other costs and share-based payments, see note 10 of the Financial Statements",
+    "relevant_page_ids": [
+      "vidore_p005"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q028",
+    "query": "What are the components in the table during the analysis of the relative importance of spend on pay?",
+    "answer": "Shareholder distributions \u2013 dividends, Total employee expenditure",
+    "relevant_page_ids": [
+      "vidore_p005"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q029",
+    "query": "In which year was Total employee expenditure larger?",
+    "answer": "FY19",
+    "relevant_page_ids": [
+      "vidore_p005"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q030",
+    "query": "What was the change in the Shareholder distributions \u2013 dividends in 2019 from 2018?",
+    "answer": "2.1 million",
+    "relevant_page_ids": [
+      "vidore_p005"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q031",
+    "query": "What was the average total employee expenditure across 2018 and 2019?",
+    "answer": "366 million",
+    "relevant_page_ids": [
+      "vidore_p005"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q032",
+    "query": "What are the respective APRU from on-net in 2017 and 2018 respectively?",
+    "answer": "$ 506, $ 480",
+    "relevant_page_ids": [
+      "vidore_p006"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q033",
+    "query": "What are the respective APRU from off-net in 2017 and 2018 respectively?",
+    "answer": "$ 1,239, $ 1,155",
+    "relevant_page_ids": [
+      "vidore_p006"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q034",
+    "query": "What are the respective average price per megabit in 2017 and 2018 respectively?",
+    "answer": "$ 1.11, $ 0.82",
+    "relevant_page_ids": [
+      "vidore_p006"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q035",
+    "query": "What is the percentage change in on-net APRU between 2017 and 2018?",
+    "answer": "-5.14 percent",
+    "relevant_page_ids": [
+      "vidore_p006"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q036",
+    "query": "What is the percentage change in off-net APRU between 2017 and 2018?",
+    "answer": "-6.78 percent",
+    "relevant_page_ids": [
+      "vidore_p006"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q037",
+    "query": "What is the percentage change in the number of on-net customer connections between 2017 and 2018?",
+    "answer": "12.12 percent",
+    "relevant_page_ids": [
+      "vidore_p006"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q038",
+    "query": "What is the % change in the capital intensity ratio for BCE?",
+    "answer": "0.3 pts",
+    "relevant_page_ids": [
+      "vidore_p007"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q039",
+    "query": "What led to lower capital expenditures at Bell Media in 2019?",
+    "answer": "production equipment and IT upgrades in 2018",
+    "relevant_page_ids": [
+      "vidore_p007"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q040",
+    "query": "What is the $ change in the capital expenditures for Bell Wireless?",
+    "answer": "(33) million",
+    "relevant_page_ids": [
+      "vidore_p007"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q041",
+    "query": "Which segment has the largest % change in capital intensity ratio?",
+    "answer": "Bell Media",
+    "relevant_page_ids": [
+      "vidore_p007"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q042",
+    "query": "What are the capital expenditures for Bell Media in 2018 and 2019?",
+    "answer": "222 million",
+    "relevant_page_ids": [
+      "vidore_p007"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q043",
+    "query": "What is the percentage of capital expenditures for Bell Wireline out of the BCE capital expenditures in 2019?",
+    "answer": "79.81 percent",
+    "relevant_page_ids": [
+      "vidore_p007"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q044",
+    "query": "What are the respective goodwill at 2018 and 2019?",
+    "answer": "$ 3,178, $ 3,178 thousand",
+    "relevant_page_ids": [
+      "vidore_p008"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q045",
+    "query": "What are the respective Net recognized amounts of identifiable assets acquired and liabilities assumed at 2018 and 2019?",
+    "answer": "4,195, 4,779 thousand",
+    "relevant_page_ids": [
+      "vidore_p008"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q046",
+    "query": "What are the respective equipment notes payable at 2018 and 2019?",
+    "answer": "99, 93 thousand",
+    "relevant_page_ids": [
+      "vidore_p008"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q047",
+    "query": "What is the percentage change in goodwill between 2018 and 2019?",
+    "answer": "0 percent",
+    "relevant_page_ids": [
+      "vidore_p008"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q048",
+    "query": "What is the percentage change in Net recognized amounts of identifiable assets acquired and liabilities assumed between 2018 and 2019?",
+    "answer": "13.92 percent",
+    "relevant_page_ids": [
+      "vidore_p008"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q049",
+    "query": "What is the percentage change in equipment notes payable between 2018 and 2019?",
+    "answer": "-6.06 percent",
+    "relevant_page_ids": [
+      "vidore_p008"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q050",
+    "query": "When are trade payables paid?",
+    "answer": "within 30 days of recognition.",
+    "relevant_page_ids": [
+      "vidore_p009"
+    ],
+    "category": "text_only",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q051",
+    "query": "When are Other payables and accruals paid?",
+    "answer": "when amounts fall due",
+    "relevant_page_ids": [
+      "vidore_p009"
+    ],
+    "category": "text_only",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q052",
+    "query": "What is the value of trade payables in 2019?",
+    "answer": "3,486 thousand",
+    "relevant_page_ids": [
+      "vidore_p009"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q053",
+    "query": "What is the change in Trade payables from 2018 to 2019?",
+    "answer": "-698 thousand",
+    "relevant_page_ids": [
+      "vidore_p009"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q054",
+    "query": "What is the change in Accrued expenses from 2018 to 2019?",
+    "answer": "3989 thousand",
+    "relevant_page_ids": [
+      "vidore_p009"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q055",
+    "query": "What is the change in GST and employment taxes payable from 2018 to 2019?",
+    "answer": "1388 thousand",
+    "relevant_page_ids": [
+      "vidore_p009"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q056",
+    "query": "How is the basic net income per share computed?",
+    "answer": "by dividing net income by the weighted-average number of common shares outstanding during the period",
+    "relevant_page_ids": [
+      "vidore_p010"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q057",
+    "query": "How is the diluted net income per share computed?",
+    "answer": "using the treasury stock method, for dilutive stock options, restricted stock units, and convertible notes",
+    "relevant_page_ids": [
+      "vidore_p010"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q058",
+    "query": "What do the diluted shares outstanding not include?",
+    "answer": "any effect resulting from note hedges associated with the Company\u2019s 2018 Notes as their impact would have been anti-dilutive",
+    "relevant_page_ids": [
+      "vidore_p010"
+    ],
+    "category": "text_only",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q059",
+    "query": "What is the percentage change in the net income from 2018 to 2019?",
+    "answer": "-7.95 percent",
+    "relevant_page_ids": [
+      "vidore_p010"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q060",
+    "query": "What is the percentage change in the convertible notes from 2018 to 2019?",
+    "answer": "-54.23 percent",
+    "relevant_page_ids": [
+      "vidore_p010"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q061",
+    "query": "In which year is the Diluted average shares outstanding is the highest?",
+    "answer": "2017",
+    "relevant_page_ids": [
+      "vidore_p010"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q062",
+    "query": "Which foreign jurisdictions had the greatest effect on the provision for income taxes?",
+    "answer": "China, Mexico",
+    "relevant_page_ids": [
+      "vidore_p011"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q063",
+    "query": "What was the combined provision for income taxes for China and Mexico in 2019?",
+    "answer": "5.7 million",
+    "relevant_page_ids": [
+      "vidore_p011"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q064",
+    "query": "What was the Change in foreign operations tax exposure reserves in 2019?",
+    "answer": "132 thousand",
+    "relevant_page_ids": [
+      "vidore_p011"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q065",
+    "query": "What was the change in the Amount computed using the statutory rate between 2018 and 2019?",
+    "answer": "-23371 thousand",
+    "relevant_page_ids": [
+      "vidore_p011"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q066",
+    "query": "What was the change in the Effect of prior year adjustments between 2017 and 2019?",
+    "answer": "661 thousand",
+    "relevant_page_ids": [
+      "vidore_p011"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q067",
+    "query": "What was the percentage change in Provision for income tax expense (benefit) between 2017 and 2018?",
+    "answer": "112.67 percent",
+    "relevant_page_ids": [
+      "vidore_p011"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q068",
+    "query": "What is the number of shares to be increased under the shareholders approved amendment?",
+    "answer": "2,000,000",
+    "relevant_page_ids": [
+      "vidore_p012"
+    ],
+    "category": "text_only",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q069",
+    "query": "What is the authorized common stock for issuance under the plan?",
+    "answer": "4,650,000",
+    "relevant_page_ids": [
+      "vidore_p012"
+    ],
+    "category": "text_only",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q070",
+    "query": "What were the RSAs granted in 2019?",
+    "answer": "551,214",
+    "relevant_page_ids": [
+      "vidore_p012"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q071",
+    "query": "What was the increase / (decrease) in the RSAs granted from 2018 to 2019?",
+    "answer": "73004",
+    "relevant_page_ids": [
+      "vidore_p012"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q072",
+    "query": "What was the average PSAs granted for 2017-2019?",
+    "answer": "136218",
+    "relevant_page_ids": [
+      "vidore_p012"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q073",
+    "query": "What was the percentage increase in the PSAs granted from 2017 to 2019?",
+    "answer": "905.01 percent",
+    "relevant_page_ids": [
+      "vidore_p012"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q074",
+    "query": "In which years was the equity in net earnings of affiliates recorded for?",
+    "answer": "2018, 2017",
+    "relevant_page_ids": [
+      "vidore_p013"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q075",
+    "query": "What does the share of net earnings in other affiliates represent?",
+    "answer": "Represents our share of equity in Egyptian Company for Gas Services S.A.E (\"ECGS\") and Avenir LNG Limited (\"Avenir\").",
+    "relevant_page_ids": [
+      "vidore_p013"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q076",
+    "query": "What accounted for the decrease in the share of net earnings in Golar Partners?",
+    "answer": "Due to a decrease in underlying performance of Golar Partners and fair value adjustment for the year ended December 31, 2019.",
+    "relevant_page_ids": [
+      "vidore_p013"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q077",
+    "query": "In which year was the share of net (losses)/earnings in other affiliates higher?",
+    "answer": "2018",
+    "relevant_page_ids": [
+      "vidore_p013"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q078",
+    "query": "What was the change in ownership interest in Golar Partners held from 2018 to 2019?",
+    "answer": "0 percent",
+    "relevant_page_ids": [
+      "vidore_p013"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q079",
+    "query": "What was the percentage change in impairment of investment in Golar Partners?",
+    "answer": "-100 percent",
+    "relevant_page_ids": [
+      "vidore_p013"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q080",
+    "query": "What does Cash and Cash Equivalents include?",
+    "answer": "cash on hand, demand deposits and short-term investments with original maturities of three months or less",
+    "relevant_page_ids": [
+      "vidore_p014"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q081",
+    "query": "What was the Cash and cash equivalents in 2019?",
+    "answer": "$121,398 thousand",
+    "relevant_page_ids": [
+      "vidore_p014"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q082",
+    "query": "What was the Restricted cash in 2017?",
+    "answer": "152.8 million",
+    "relevant_page_ids": [
+      "vidore_p014"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q083",
+    "query": "What was the change in Cash and cash equivalents between 2017 and 2018?",
+    "answer": "406.6 million",
+    "relevant_page_ids": [
+      "vidore_p014"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q084",
+    "query": "What was the change in restricted cash between 2018 and 2019?",
+    "answer": "-19.4 million",
+    "relevant_page_ids": [
+      "vidore_p014"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q085",
+    "query": "What was the percentage change in Total cash, cash equivalents and restricted cash between 2018 and 2019?",
+    "answer": "20.93 percent",
+    "relevant_page_ids": [
+      "vidore_p014"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q086",
+    "query": "What is the topic of this note?",
+    "answer": "Reconciliation of liabilities from financing activities",
+    "relevant_page_ids": [
+      "vidore_p015"
+    ],
+    "category": "text_only",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q087",
+    "query": "Which year does the information in the table relate to?",
+    "answer": "2018",
+    "relevant_page_ids": [
+      "vidore_p015"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q088",
+    "query": "What is included in the line item \"financing cash flows\"?",
+    "answer": "The cash flows comprise the net amount of proceeds from borrowings and repayments of borrowings, net interest paid on borrowings, and settlement of swaps for bonds repaid in the statement of cash flows.",
+    "relevant_page_ids": [
+      "vidore_p015"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q089",
+    "query": "How many categories of liabilities are there?",
+    "answer": "5",
+    "relevant_page_ids": [
+      "vidore_p015"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q090",
+    "query": "How many types of non-cash changes are there?",
+    "answer": "7",
+    "relevant_page_ids": [
+      "vidore_p015"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q091",
+    "query": "Which type of non-cash change has the largest impact in terms of the categories of liabilities that it affects?",
+    "answer": "Foreign exchange movements",
+    "relevant_page_ids": [
+      "vidore_p015"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q092",
+    "query": "What are the US$ values for 2015 to 2018 translated for?",
+    "answer": "Translated for the convenience of the reader from euro into U.S. dollars at the Noon Buying Rate for converting euro into U.S. dollars on the dividend payment date.",
+    "relevant_page_ids": [
+      "vidore_p016"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q093",
+    "query": "What is the US$ value for 2019 translated for?",
+    "answer": "the convenience of the reader from euro into U.S. dollars at the Noon Buying Rate for converting euro into U.S. dollars on February 7, 2020 of US$1.0950 per \u20ac1.00",
+    "relevant_page_ids": [
+      "vidore_p016"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q094",
+    "query": "In which years is the Annual Dividends Paid and Proposed provided?",
+    "answer": "2015, 2016, 2017, 2018, 2019",
+    "relevant_page_ids": [
+      "vidore_p016"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q095",
+    "query": "In which year was the dividend paid per ordinary share in \u20ac the largest?",
+    "answer": "2019",
+    "relevant_page_ids": [
+      "vidore_p016"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q096",
+    "query": "What was the change in Dividend Paid per Ordinary Share in \u20ac in 2016 from 2015?",
+    "answer": "0.1",
+    "relevant_page_ids": [
+      "vidore_p016"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q097",
+    "query": "What was the percentage change in Dividend Paid per Ordinary Share in \u20ac in 2016 from 2015?",
+    "answer": "8.7 percent",
+    "relevant_page_ids": [
+      "vidore_p016"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q098",
+    "query": "What is the percentage increase in CTS sales in 2019?",
+    "answer": "27%",
+    "relevant_page_ids": [
+      "vidore_p017"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q099",
+    "query": "What resulted in the increase in the amortization of purchased intangibles included in the CTS operating results?",
+    "answer": "amortization of purchased intangibles for companies acquired by CTS in fiscal year 2019.",
+    "relevant_page_ids": [
+      "vidore_p017"
+    ],
+    "category": "text_only",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q100",
+    "query": "Which locations are responsible for driving the increase in sales in 2019?",
+    "answer": "New York, Boston, San Francisco Bay Area, Australia",
+    "relevant_page_ids": [
+      "vidore_p017"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q101",
+    "query": "How many items had a % change that is less than 50%?",
+    "answer": "2",
+    "relevant_page_ids": [
+      "vidore_p017"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q102",
+    "query": "What is the change in Adjusted EBITDA from 2018 to 2019?",
+    "answer": "37.2 million",
+    "relevant_page_ids": [
+      "vidore_p017"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q103",
+    "query": "What is the average annual operating income in 2018 and 2019?",
+    "answer": "68.8 million",
+    "relevant_page_ids": [
+      "vidore_p017"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q104",
+    "query": "How much did net sales change between 2017 and 2018?",
+    "answer": "19.7 million",
+    "relevant_page_ids": [
+      "vidore_p018"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q105",
+    "query": "How much did segment operating income change between 2017 and 2018?",
+    "answer": "12.7 million",
+    "relevant_page_ids": [
+      "vidore_p018"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q106",
+    "query": "What was the amount of net sales in 2017?",
+    "answer": "182,228 million",
+    "relevant_page_ids": [
+      "vidore_p018"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q107",
+    "query": "How many years did net sales exceed $200,000 thousand?",
+    "answer": "1",
+    "relevant_page_ids": [
+      "vidore_p018"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q108",
+    "query": "What was the change in the percentage to net sales for segment operating income (loss) between 2017 and 2018?",
+    "answer": "6.8 percent",
+    "relevant_page_ids": [
+      "vidore_p018"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q109",
+    "query": "What was the percentage change in the segment operating income (loss) between 2017 and 2018?",
+    "answer": "-140.12 percent",
+    "relevant_page_ids": [
+      "vidore_p018"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q110",
+    "query": "Which years does the table provide information for accounts receivable?",
+    "answer": "2019, 2018",
+    "relevant_page_ids": [
+      "vidore_p019"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q111",
+    "query": "What was the provision for doubtful receivables in 2018?",
+    "answer": "(16,086) thousand",
+    "relevant_page_ids": [
+      "vidore_p019"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q112",
+    "query": "What was the net accounts receivable in 2019?",
+    "answer": "51,932 thousand",
+    "relevant_page_ids": [
+      "vidore_p019"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q113",
+    "query": "How many years did Accounts receivable exceed $50,000 thousand?",
+    "answer": "2",
+    "relevant_page_ids": [
+      "vidore_p019"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q114",
+    "query": "What was the change in the provision for doubtful receivables between 2018 and 2019?",
+    "answer": "-291 thousand",
+    "relevant_page_ids": [
+      "vidore_p019"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q115",
+    "query": "What was the percentage change in net accounts receivables between 2018 and 2019?",
+    "answer": "-13.86 percent",
+    "relevant_page_ids": [
+      "vidore_p019"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q116",
+    "query": "How is Basic net earnings per common share calculated",
+    "answer": "dividing net income attributable to common shareholders by the weighted average number of common shares outstanding for that period",
+    "relevant_page_ids": [
+      "vidore_p020"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q117",
+    "query": "For what years is information on earnings per share available?",
+    "answer": "2018, 2019",
+    "relevant_page_ids": [
+      "vidore_p020"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q118",
+    "query": "What is the  Net earnings from operations in 2018?",
+    "answer": "157,133",
+    "relevant_page_ids": [
+      "vidore_p020"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q119",
+    "query": "Which year had the lowest percentage difference in basic and diluted net earnings per share?",
+    "answer": "2019",
+    "relevant_page_ids": [
+      "vidore_p020"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q120",
+    "query": "What is the change in Net earnings from operations from 2018 to 2019?",
+    "answer": "171880",
+    "relevant_page_ids": [
+      "vidore_p020"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q121",
+    "query": "What is the percentage change in Net earnings from operations from 2018 to 2019?",
+    "answer": "109.39 percent",
+    "relevant_page_ids": [
+      "vidore_p020"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q122",
+    "query": "How are Provisions for post-employment benefits plans recognised?",
+    "answer": "in accordance with IAS 19 (Employee Benefits)",
+    "relevant_page_ids": [
+      "vidore_p021"
+    ],
+    "category": "text_only",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q123",
+    "query": "What are the benefits under the different plans based on?",
+    "answer": "The benefits under the different plans are based on performance and length of service.",
+    "relevant_page_ids": [
+      "vidore_p021"
+    ],
+    "category": "text_only",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q124",
+    "query": "What are the types of provisions for post-employment benefits plans?",
+    "answer": "Provisions for post-employment benefits plans (employer\u2019s commitments), Provisions for indirect commitments, Provisions for voluntary pension benefits, Provisions for post-employment benefit plans",
+    "relevant_page_ids": [
+      "vidore_p021"
+    ],
+    "category": "text_only",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q125",
+    "query": "In which year were the Provisions for post-employment benefits plans (employer\u2019s commitments) larger?",
+    "answer": "2019",
+    "relevant_page_ids": [
+      "vidore_p021"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q126",
+    "query": "What was the change in Provisions for post-employment benefits plans (employer\u2019s commitments) in FY2019 from FY2018?",
+    "answer": "70 million",
+    "relevant_page_ids": [
+      "vidore_p021"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q127",
+    "query": "What was the percentage change in Provisions for post-employment benefits plans (employer\u2019s commitments) in FY2019 from FY2018?",
+    "answer": "20.35 percent",
+    "relevant_page_ids": [
+      "vidore_p021"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q128",
+    "query": "What was the amount of equity raising done by the Group in 2018?",
+    "answer": "$175.4m",
+    "relevant_page_ids": [
+      "vidore_p022"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q129",
+    "query": "What was the new stapled securities issued in 2019 and 2018?",
+    "answer": "105,677,937, 39,712,882",
+    "relevant_page_ids": [
+      "vidore_p022"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q130",
+    "query": "What was the Issued and paid up capital in 2019?",
+    "answer": "66,128 thousand",
+    "relevant_page_ids": [
+      "vidore_p022"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q131",
+    "query": "What was the increase / (decrease) in the Issued and paid up capital from 2018 to 2019?",
+    "answer": "17564 thousand",
+    "relevant_page_ids": [
+      "vidore_p022"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q132",
+    "query": "What was the average Contract for future issue of equity?",
+    "answer": "8225.5 thousand",
+    "relevant_page_ids": [
+      "vidore_p022"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q133",
+    "query": "In which year was Total contributed equity less than 100,000 thousands?",
+    "answer": "2018",
+    "relevant_page_ids": [
+      "vidore_p022"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q134",
+    "query": "What was the reason for the increase in Selling and Marketing expenses?",
+    "answer": "The increase was mainly driven by greater marketing spending on services and products such as FinTech and cloud services, smart phone games and digital content services, including expenses attributable to Supercell.",
+    "relevant_page_ids": [
+      "vidore_p023"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q135",
+    "query": "What was the reason for the increase in General and administrative expenses?",
+    "answer": "The increase was mainly due to greater R&D expenses and staff costs, including expenses attributable to Supercell.",
+    "relevant_page_ids": [
+      "vidore_p023"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q136",
+    "query": "What was the reason for the increase in Finance costs?",
+    "answer": "The increase was primarily driven by greater interest expenses as a result of higher amount of indebtedness.",
+    "relevant_page_ids": [
+      "vidore_p023"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q137",
+    "query": "What was the profit margin for the fourth quarter of 2019?",
+    "answer": "21.15 percent",
+    "relevant_page_ids": [
+      "vidore_p023"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q138",
+    "query": "What was the profit margin for the fourth quarter of 2018?",
+    "answer": "16.52 percent",
+    "relevant_page_ids": [
+      "vidore_p023"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q139",
+    "query": "What percentage of fourth quarter 2019 revenue is the cost of revenue?",
+    "answer": "56.41 percent",
+    "relevant_page_ids": [
+      "vidore_p023"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q140",
+    "query": "How much did the company decrease its valuation allowance by in 2019?",
+    "answer": "$12.8 million",
+    "relevant_page_ids": [
+      "vidore_p024"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q141",
+    "query": "How much was Net operating loss carryforwards in 2019?",
+    "answer": "$23,030 thousand",
+    "relevant_page_ids": [
+      "vidore_p024"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q142",
+    "query": "How much was Net operating loss carryforwards in 2018?",
+    "answer": "$25,745 thousand",
+    "relevant_page_ids": [
+      "vidore_p024"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q143",
+    "query": "What was the change in tax credits between 2018 and 2019?",
+    "answer": "9064 thousand",
+    "relevant_page_ids": [
+      "vidore_p024"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q144",
+    "query": "What was the change in compensation between 2018 and 2019?",
+    "answer": "2857 thousand",
+    "relevant_page_ids": [
+      "vidore_p024"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q145",
+    "query": "What was the percentage change in Gross deferred income tax assets between 2018 and 2019?",
+    "answer": "-5.14 percent",
+    "relevant_page_ids": [
+      "vidore_p024"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q146",
+    "query": "What was the increase in net cash provided by operating activities from 2018 to 2019?",
+    "answer": "9.74 percent",
+    "relevant_page_ids": [
+      "vidore_p025"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q147",
+    "query": "Which was the year that performed the worst in terms of net operating cash?",
+    "answer": "2017",
+    "relevant_page_ids": [
+      "vidore_p025"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q148",
+    "query": "How much was the difference in net increase(decrease) in cash and cash equivalents from 2017 to 2018?",
+    "answer": "1958.1 million",
+    "relevant_page_ids": [
+      "vidore_p025"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q149",
+    "query": "What were the main components of net cash used for investing activities?",
+    "answer": "purchases of property and equipment and our acquisition of the remaining equity interest in Allegorithmic.",
+    "relevant_page_ids": [
+      "vidore_p025"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q150",
+    "query": "What can cash reserves be used for?",
+    "answer": "repurchase stock under our stock repurchase program and to strategically acquire companies, products or technologies that are complementary to our business.",
+    "relevant_page_ids": [
+      "vidore_p025"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q151",
+    "query": "Why was the net cash used for financing activities in 2019 $2.95 billion?",
+    "answer": "payments for our treasury stock repurchases and taxes related to net share settlement of equity awards, which were offset by proceeds from re-issuance of treasury stock for our employee stock purchase plan",
+    "relevant_page_ids": [
+      "vidore_p025"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q152",
+    "query": "How much was the average restructuring expenses in 2018 and 2019?",
+    "answer": "515.5 million",
+    "relevant_page_ids": [
+      "vidore_p026"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q153",
+    "query": "What was the difference in restructuring expenses in 2019 and 2018?",
+    "answer": "145 million",
+    "relevant_page_ids": [
+      "vidore_p026"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q154",
+    "query": "What was the total amount spent on restructuring expenses across 2018 and 2019?",
+    "answer": "1031 million",
+    "relevant_page_ids": [
+      "vidore_p026"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q155",
+    "query": "What is included in restructuring expenses?",
+    "answer": "Restructuring expenses consist of employee severance costs and may also include charges for duplicate facilities and other contract termination costs to improve our cost structure prospectively.",
+    "relevant_page_ids": [
+      "vidore_p026"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q156",
+    "query": "How much was the total estimated restructuring costs associated with the 2019 restructuring plan, and how much remained as of May 31, 2019?",
+    "answer": "The total estimated restructuring costs associated with the 2019 restructuring Plan are up to $584 million, of which approximately $108 million remained as of May 31, 2019, and will be recorded to the restructuring expense line item within our consolidated statements of operations as the costs are incurred through an expected end date during fiscal 2020.",
+    "relevant_page_ids": [
+      "vidore_p026"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q157",
+    "query": "Does the company expect to incur additional restructuring expenses in future periods?",
+    "answer": "We may incur additional restructuring expenses in future periods due to the initiation of new restructuring plans or from changes in estimated costs associated with existing restructuring plans",
+    "relevant_page_ids": [
+      "vidore_p026"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q158",
+    "query": "What was the Expected long-term return on plan assets assumption used in calculating net periodic benefit cost based on?",
+    "answer": "historical return experience and estimates of future long-term performance with consideration to the expected investment mix of the plan.",
+    "relevant_page_ids": [
+      "vidore_p027"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q159",
+    "query": "What was the discount rate used to state?",
+    "answer": "expected cash flows relating to future benefits at a present value on the measurement date.",
+    "relevant_page_ids": [
+      "vidore_p027"
+    ],
+    "category": "text_only",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q160",
+    "query": "What was the rate of compensation increase in 2019?",
+    "answer": "4.3%",
+    "relevant_page_ids": [
+      "vidore_p027"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q161",
+    "query": "What is the average Net income attributable to parent company for the period December 31, 2019 and 2018?",
+    "answer": "405 million",
+    "relevant_page_ids": [
+      "vidore_p081"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q162",
+    "query": "What is the average percentage of net revenues for the period December 31, 2019 and 2018?",
+    "answer": "16.75 percent",
+    "relevant_page_ids": [
+      "vidore_p081"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q163",
+    "query": "What is the increase/ (decrease) in Net income attributable to parent company from the period December 31, 2018 to 2019?",
+    "answer": "-26 million",
+    "relevant_page_ids": [
+      "vidore_p081"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q164",
+    "query": "What does the table show?",
+    "answer": "Accrued expenses and other payables",
+    "relevant_page_ids": [
+      "vidore_p082"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q165",
+    "query": "What is the largest cost of revenue item in Adjusted Revenue?",
+    "answer": "transaction-based costs",
+    "relevant_page_ids": [
+      "vidore_p082"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q166",
+    "query": "What factors are taken into account to calculate the adjusted revenue?",
+    "answer": "Starbucks transaction-based revenue, transaction-based costs, bitcoin costs, deferred revenue adjustment related to purchase accounting",
+    "relevant_page_ids": [
+      "vidore_p082"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q167",
+    "query": "What is the percentage change of adjusted revenue from 2016 to 2017?",
+    "answer": "43.31 percent",
+    "relevant_page_ids": [
+      "vidore_p082"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q168",
+    "query": "What is the ratio of total revenue in 2018 to 2017?",
+    "answer": "1.49",
+    "relevant_page_ids": [
+      "vidore_p082"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q169",
+    "query": "Which year has the least amount of transaction-based cost?",
+    "answer": "2014",
+    "relevant_page_ids": [
+      "vidore_p082"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q170",
+    "query": "What products are winning customers over with leading product and programing innovations?",
+    "answer": "Fibe TV and Alt TV",
+    "relevant_page_ids": [
+      "vidore_p083"
+    ],
+    "category": "text_only",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q171",
+    "query": "What is the percentage change in BCE retail subscribers for Wireless?",
+    "answer": "+3.6%",
+    "relevant_page_ids": [
+      "vidore_p083"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q172",
+    "query": "Which year did Bell welcome the industry's highest number of new subscribers across the growth services of retail Internet, IPTV and wireless?",
+    "answer": "2019",
+    "relevant_page_ids": [
+      "vidore_p083"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q173",
+    "query": "What is the difference in the number of BCE retail subscribers between Wireless and High-speed Internet in 2018?",
+    "answer": "6.2 million",
+    "relevant_page_ids": [
+      "vidore_p083"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q174",
+    "query": "What is the total number of subscribers for Television and Local residential telephone services in 2019?",
+    "answer": "5.47 million",
+    "relevant_page_ids": [
+      "vidore_p083"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q175",
+    "query": "What is the percentage of Wireless subscribers out of the total subscribers for 2019?",
+    "answer": "52.48 percent",
+    "relevant_page_ids": [
+      "vidore_p083"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q176",
+    "query": "What was the company's rank in 2019 conducted by the Taiwan Stock Exchange and Taipei Exchange?",
+    "answer": "among the top 5%",
+    "relevant_page_ids": [
+      "vidore_p084"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q177",
+    "query": "What does the primary business of the company include?",
+    "answer": "manufacture, or \u201cfabrication\u201d, of semiconductors, sometimes called \u201cchips\u201d or \u201cintegrated circuits\u201d, for others.",
+    "relevant_page_ids": [
+      "vidore_p084"
+    ],
+    "category": "text_only",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q178",
+    "query": "What does the company sell?",
+    "answer": "sell and market mainly wafers which in turn are used in a number of different applications by our customers.",
+    "relevant_page_ids": [
+      "vidore_p084"
+    ],
+    "category": "text_only",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q179",
+    "query": "What is the increase / (decrease) in the communication figures from 2018 to 2019?",
+    "answer": "7 percent",
+    "relevant_page_ids": [
+      "vidore_p084"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q180",
+    "query": "What is the average of consumer in the 3 years?",
+    "answer": "28.13 percent",
+    "relevant_page_ids": [
+      "vidore_p084"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q181",
+    "query": "What is the increase / (decrease) in the Others from 2017 to 2018?",
+    "answer": "1 percent",
+    "relevant_page_ids": [
+      "vidore_p084"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q182",
+    "query": "How are certain assets measured under certain conditions?",
+    "answer": "measured at fair value on a nonrecurring basis utilizing Level 3 inputs, as described in Note 1, Overview and Summary of Significant Accounting Policies, like those associated with acquired businesses, including goodwill, other intangible assets, other long-lived assets and equity method investments. For these assets, measurement at fair value in periods subsequent to their initial recognition would be applicable if these assets were determined to be impaired.",
+    "relevant_page_ids": [
+      "vidore_p085"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q183",
+    "query": "Which assets had non-material adjusted carrying values?",
+    "answer": "The adjusted carrying values for assets measured at fair value on a nonrecurring basis (no liabilities) subject to the requirements of ASC 820",
+    "relevant_page_ids": [
+      "vidore_p085"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q184",
+    "query": "What are the types of impairment losses under Americas in the Consolidated Statements of Operations?",
+    "answer": "Property and equipment, net, Operating lease right-of-use assets",
+    "relevant_page_ids": [
+      "vidore_p085"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q185",
+    "query": "In which year was Property and equipment, net largest?",
+    "answer": "2018",
+    "relevant_page_ids": [
+      "vidore_p085"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q186",
+    "query": "What was the change in Property and equipment, net in 2018 from 2017?",
+    "answer": "-3991",
+    "relevant_page_ids": [
+      "vidore_p085"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q187",
+    "query": "What was the percentage change in Property and equipment, net in 2018 from 2017?",
+    "answer": "73.77 percent",
+    "relevant_page_ids": [
+      "vidore_p085"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q188",
+    "query": "What were the billed trade receivables in 2019?",
+    "answer": "136.6 million",
+    "relevant_page_ids": [
+      "vidore_p086"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q189",
+    "query": "What were the unbilled trade receivables in 2018?",
+    "answer": "37.0 million",
+    "relevant_page_ids": [
+      "vidore_p086"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q190",
+    "query": "What were the trade receivables in 2019?",
+    "answer": "176.4 million",
+    "relevant_page_ids": [
+      "vidore_p086"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q191",
+    "query": "What was the change in trade receivables between 2018 and 2019?",
+    "answer": "2.8 million",
+    "relevant_page_ids": [
+      "vidore_p086"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q192",
+    "query": "How many years did Trade receivables, net exceed $150 million?",
+    "answer": "2",
+    "relevant_page_ids": [
+      "vidore_p086"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q193",
+    "query": "What was the percentage change in the net trade receivables between 2018 and 2019?",
+    "answer": "1.63 percent",
+    "relevant_page_ids": [
+      "vidore_p086"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q194",
+    "query": "What does the loss from discounted operations represent?",
+    "answer": "the net of losses incurred by Netsmart for the years ended December 31, 2018 and 2017 partly offset by earnings attributable to two solutions acquired during the fourth quarter of 2017 as part of the EIS Business that we no longer support effective as of March 31, 2018.",
+    "relevant_page_ids": [
+      "vidore_p087"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q195",
+    "query": "What was the Loss from discontinued operations in 2019?",
+    "answer": "$ 0 thousand",
+    "relevant_page_ids": [
+      "vidore_p087"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q196",
+    "query": "What was the Gain on sale of Netsmart in 2018?",
+    "answer": "500,471 thousand",
+    "relevant_page_ids": [
+      "vidore_p087"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q197",
+    "query": "What was the change in the Loss from discontinued operations from 2017 to 2018?",
+    "answer": "-60921 thousand",
+    "relevant_page_ids": [
+      "vidore_p087"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q198",
+    "query": "What is the average Gain on sale of Netsmart between 2017-2019?",
+    "answer": "166823.67 thousand",
+    "relevant_page_ids": [
+      "vidore_p087"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q199",
+    "query": "What was the average Income tax effect on discontinued operations between 2017-2019?",
+    "answer": "3255.33 thousand",
+    "relevant_page_ids": [
+      "vidore_p087"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q200",
+    "query": "What was the Total sales in 2019?",
+    "answer": "$1,430,640 thousand",
+    "relevant_page_ids": [
+      "vidore_p088"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q201",
+    "query": "What was the  Total foreign countries sales in 2018?",
+    "answer": "1,593,078 thousand",
+    "relevant_page_ids": [
+      "vidore_p088"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q202",
+    "query": "In which years was the amount of Sales to unaffiliated customers calculated?",
+    "answer": "2019, 2018, 2017",
+    "relevant_page_ids": [
+      "vidore_p088"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q203",
+    "query": "In which year was the amount of Rest of World the largest?",
+    "answer": "2017",
+    "relevant_page_ids": [
+      "vidore_p088"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q204",
+    "query": "What was the change in Rest of World in 2019 from 2018?",
+    "answer": "-3820 thousand",
+    "relevant_page_ids": [
+      "vidore_p088"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q205",
+    "query": "What was the percentage change in Rest of World in 2019 from 2018?",
+    "answer": "-6.22 percent",
+    "relevant_page_ids": [
+      "vidore_p088"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q206",
+    "query": "What did tax related liabilities primarily include?",
+    "answer": "certain taxes payable related to the Reorganization Transactions.",
+    "relevant_page_ids": [
+      "vidore_p089"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q207",
+    "query": "Why were accruals and other liabilities adjusted?",
+    "answer": "to exclude the financial guarantee liability to conform to the current period presentation in the Consolidated Balance Sheets.",
+    "relevant_page_ids": [
+      "vidore_p089"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q208",
+    "query": "Which years does the table show?",
+    "answer": "2019, 2018, 2017",
+    "relevant_page_ids": [
+      "vidore_p089"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q209",
+    "query": "How many years did servicing liabilities exceed $3,000 thousand?",
+    "answer": "2",
+    "relevant_page_ids": [
+      "vidore_p089"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q210",
+    "query": "What was the change in the Distributions payable between 2018 and 2019?",
+    "answer": "-4088 thousand",
+    "relevant_page_ids": [
+      "vidore_p089"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q211",
+    "query": "What was the percentage change in Accruals and other liabilities between 2018 and 2019?",
+    "answer": "-6.61 percent",
+    "relevant_page_ids": [
+      "vidore_p089"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q212",
+    "query": "What is the allocation of goodwill to the appropriate CGU based on?",
+    "answer": "the smallest identifiable group of assets that generates cash inflows independently in relation to the specific goodwill",
+    "relevant_page_ids": [
+      "vidore_p090"
+    ],
+    "category": "text_only",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q213",
+    "query": "What is the goodwill for  Digital in 2019?",
+    "answer": "327.6 million",
+    "relevant_page_ids": [
+      "vidore_p090"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q214",
+    "query": "What were the components making up the total carrying value of CGUs in the table?",
+    "answer": "Digital, Webzone",
+    "relevant_page_ids": [
+      "vidore_p090"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q215",
+    "query": "In which year was Webzone larger?",
+    "answer": "2018",
+    "relevant_page_ids": [
+      "vidore_p090"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q216",
+    "query": "What was the change in Webzone in 2019 from 2018?",
+    "answer": "-0.3 million",
+    "relevant_page_ids": [
+      "vidore_p090"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q217",
+    "query": "What was the percentage change in Webzone in 2019 from 2018?",
+    "answer": "-4.35 percent",
+    "relevant_page_ids": [
+      "vidore_p090"
+    ],
+    "category": "multi_hop",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q218",
+    "query": "Where are the government grants included within?",
+    "answer": "trade and other payables",
+    "relevant_page_ids": [
+      "vidore_p091"
+    ],
+    "category": "text_only",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q219",
+    "query": "What are the government grants received for?",
+    "answer": "to accelerate and support research and development in the vulnerability of global navigation satellite systems and other high technology projects",
+    "relevant_page_ids": [
+      "vidore_p091"
+    ],
+    "category": "text_only",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "q220",
+    "query": "What variables are considered on top of the value at 1 January when calculating the value at 31 December for government grants that are included within trade and other payables?",
+    "answer": "Received during the year, Released to the income statement",
+    "relevant_page_ids": [
+      "vidore_p091"
+    ],
+    "category": "table_chart",
+    "dataset": "tatdqa"
+  },
+  {
+    "id": "ax001",
+    "query": "Based on the graph, what is the impact of correcting for fspec not equal to 1 on the surface density trend?",
+    "answer": "C. Correction causes the surface density to converge with the fspec = 1 case at larger radii.",
+    "relevant_page_ids": [
+      "arxiv_p001"
+    ],
+    "category": "table_chart",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax002",
+    "query": "Based on the progression from JUL10 to FEB11Q, what trend can be observed in the thread participation?",
+    "answer": "D) The number of threads increased over time.",
+    "relevant_page_ids": [
+      "arxiv_p002"
+    ],
+    "category": "text_only",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax003",
+    "query": "What physical phenomenon could the pattern of lines on the right side of the figure represent?",
+    "answer": "B. Magnetic field lines around a conductor",
+    "relevant_page_ids": [
+      "arxiv_p003"
+    ],
+    "category": "table_chart",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax004",
+    "query": "What is the approximate uv-distance where the measured real component starts to significantly deviate from the models shown?",
+    "answer": "B) 500 - 1000 k\u03bb",
+    "relevant_page_ids": [
+      "arxiv_p004"
+    ],
+    "category": "text_only",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax005",
+    "query": "In which subfigures does the average arrival flux (<v>) appear to have a direct relationship with betweenness?",
+    "answer": "A) Subfigures (a) and (b)",
+    "relevant_page_ids": [
+      "arxiv_p005"
+    ],
+    "category": "multi_hop",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax006",
+    "query": "Based on the figure, how does changing the parameter V from 0.1 to 0.2 affect the system's transition to disorder for N=200?",
+    "answer": "A) Increasing V decreases the simulation time required to reach the disordered state.",
+    "relevant_page_ids": [
+      "arxiv_p006"
+    ],
+    "category": "table_chart",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax007",
+    "query": "What is the main variable being analyzed on the x-axis of these graphs?",
+    "answer": "B. The arclength normalized by wavelength (\u03bb)",
+    "relevant_page_ids": [
+      "arxiv_p007"
+    ],
+    "category": "table_chart",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax008",
+    "query": "Based on the graph, how does the von Neumann entropy of the Hawking radiation (\\( S^{HR}_{vN} \\)) behave as the parameter \\( \\Omega_0 \\) increases after \\( \\Omega_{Page} \\)?",
+    "answer": "B. It decreases.",
+    "relevant_page_ids": [
+      "arxiv_p008"
+    ],
+    "category": "table_chart",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax009",
+    "query": "What does the figure primarily illustrate?",
+    "answer": "C",
+    "relevant_page_ids": [
+      "arxiv_p009"
+    ],
+    "category": "table_chart",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax010",
+    "query": "What role does asymmetrical feedback play in the context of Figure C?",
+    "answer": "C. It forms a feedback loop between evolutionary dynamics and ecological property evolution.",
+    "relevant_page_ids": [
+      "arxiv_p010"
+    ],
+    "category": "table_chart",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax011",
+    "query": "Based on the figure, which statement is true about the relationship between \\( (K')^T \\) and \\( V \\)?",
+    "answer": "A. \\( (K')^T \\) is a transposed matrix derived from the outer product of vectors involving \\( V \\).",
+    "relevant_page_ids": [
+      "arxiv_p011"
+    ],
+    "category": "multi_hop",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax012",
+    "query": "What can be inferred about the relationship between \\( \\delta(T) \\) and r from the rightmost graph?",
+    "answer": "C",
+    "relevant_page_ids": [
+      "arxiv_p012"
+    ],
+    "category": "multi_hop",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax013",
+    "query": "What feature of the graph allows for the comparison of different \\(\\eta\\) values?",
+    "answer": "B",
+    "relevant_page_ids": [
+      "arxiv_p013"
+    ],
+    "category": "table_chart",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax014",
+    "query": "What inputs does the Monocular Reconstruction process require to generate an expression in the given system?",
+    "answer": "A. Shape, Pose, and Texture",
+    "relevant_page_ids": [
+      "arxiv_p014"
+    ],
+    "category": "text_only",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax015",
+    "query": "Which of the following best describes the behavior of the solid line function as E approaches 10?",
+    "answer": "A) It approaches zero.",
+    "relevant_page_ids": [
+      "arxiv_p015"
+    ],
+    "category": "table_chart",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax016",
+    "query": "What does the trend of \\( Q_e / Q^{TM}_{lb} \\) indicate about the system performance over the iterations?",
+    "answer": "C. There is an initial improvement in performance, which stabilizes after a certain number of iterations.",
+    "relevant_page_ids": [
+      "arxiv_p016"
+    ],
+    "category": "table_chart",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax017",
+    "query": "If 'S' represents species richness, what can be deduced about the biodiversity of the ecosystem as 'S' increases?",
+    "answer": "C",
+    "relevant_page_ids": [
+      "arxiv_p017"
+    ],
+    "category": "text_only",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax018",
+    "query": "If the variable on the x-axis represents time, what can be inferred about the rate of change of the parameter over time?",
+    "answer": "C. The rate of change of the parameter decreases over time.",
+    "relevant_page_ids": [
+      "arxiv_p018"
+    ],
+    "category": "multi_hop",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax019",
+    "query": "Based on the diagram, what is a possible consequence of the 'Network Down' state for the network's performance?",
+    "answer": "C. Possible rerouting of the data through alternate paths",
+    "relevant_page_ids": [
+      "arxiv_p019"
+    ],
+    "category": "text_only",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax020",
+    "query": "Based on the magnetic hysteresis loops presented, what can be inferred about the anisotropy of the CoO/Pt multilayers?",
+    "answer": "A) It has uniaxial anisotropy with the easy axis out of the plane.",
+    "relevant_page_ids": [
+      "arxiv_p020"
+    ],
+    "category": "text_only",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax021",
+    "query": "What does the method described in section c) \"force matching without forces (this method)\" primarily eliminate in the process of force matching?",
+    "answer": "A) The need for direct simulation of forces.",
+    "relevant_page_ids": [
+      "arxiv_p021"
+    ],
+    "category": "text_only",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax022",
+    "query": "What does the black sphere with an arrow represent in these diagrams?",
+    "answer": "B. A magnetic dipole aligned with the external field",
+    "relevant_page_ids": [
+      "arxiv_p022"
+    ],
+    "category": "table_chart",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax023",
+    "query": "What type of data visualization is depicted in the image?",
+    "answer": "D) A lidar point cloud representation.",
+    "relevant_page_ids": [
+      "arxiv_p023"
+    ],
+    "category": "text_only",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax024",
+    "query": "What is the approximate Z_i score for the lowest ranked motif in Figure C?",
+    "answer": "D. 12",
+    "relevant_page_ids": [
+      "arxiv_p024"
+    ],
+    "category": "table_chart",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax025",
+    "query": "What does the graph suggest about the performance of NS algorithm as compared to the OPT algorithm in terms of secrecy capacity at SNR = 20 dB for K=10?",
+    "answer": "B. NS algorithm and OPT have almost identical performances.",
+    "relevant_page_ids": [
+      "arxiv_p025"
+    ],
+    "category": "multi_hop",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax026",
+    "query": "What does the figure suggest is the relationship between the scene graph mapping (HGM) and the encoders (G^x_Enc and G^y_Enc)?",
+    "answer": "C. The encoders provide feature inputs to the HGM for cross-lingual scene graph mapping.",
+    "relevant_page_ids": [
+      "arxiv_p026"
+    ],
+    "category": "multi_hop",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax027",
+    "query": "Based on the scatter plot, what is the approximate range of \\(\\Delta E/E_R\\) values when \\(\\phi\\) is between 0 and \\( \\pi/2 \\)?",
+    "answer": "B. 5 to 10",
+    "relevant_page_ids": [
+      "arxiv_p027"
+    ],
+    "category": "multi_hop",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax028",
+    "query": "If \\( \\tau_1 / r_0 \\) represents a time scale in the evolution of the Schwarzschild-AdS black hole, what does the graph suggest about \\( r_h / r_0 \\) at this time scale compared to \\( \\tau_c / r_0 \\)?",
+    "answer": "A. \\( r_h / r_0 \\) at \\( \\tau_1 / r_0 \\) is greater than at \\( \\tau_c / r_0 \\).",
+    "relevant_page_ids": [
+      "arxiv_p028"
+    ],
+    "category": "multi_hop",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax029",
+    "query": "Based on the RadQA context, which cervical spine levels show the most severe degenerative changes?",
+    "answer": "A",
+    "relevant_page_ids": [
+      "arxiv_p029"
+    ],
+    "category": "multi_hop",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax030",
+    "query": "Based on the progression from the initial state to Setup (E), what can be inferred about the magnetic field's behavior over time?",
+    "answer": "C) The magnetic field undergoes significant spatial changes and possibly reconnection.",
+    "relevant_page_ids": [
+      "arxiv_p030"
+    ],
+    "category": "text_only",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax031",
+    "query": "At what approximate x-axis value does the purple diamond dataset begin to level off?",
+    "answer": "C) 1200",
+    "relevant_page_ids": [
+      "arxiv_p031"
+    ],
+    "category": "table_chart",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax032",
+    "query": "What does the dashed line represent in this layered network diagram?",
+    "answer": "B) A flow of information between different layers.",
+    "relevant_page_ids": [
+      "arxiv_p032"
+    ],
+    "category": "table_chart",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax033",
+    "query": "What is the significance of the two different sizes mentioned in figure (c)?",
+    "answer": "C. They denote the size range of the superconducting samples tested.",
+    "relevant_page_ids": [
+      "arxiv_p033"
+    ],
+    "category": "table_chart",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax034",
+    "query": "What is the value of \\( k \\) at the point where \\( P_f \\) starts to increase in Figure a?",
+    "answer": "B) 0.1 rad",
+    "relevant_page_ids": [
+      "arxiv_p034"
+    ],
+    "category": "table_chart",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax035",
+    "query": "For which dataset is the most likely number of communities greater than 10?",
+    "answer": "D) College football",
+    "relevant_page_ids": [
+      "arxiv_p035"
+    ],
+    "category": "text_only",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax036",
+    "query": "What does the dashed red line in the figure represent?",
+    "answer": "B. The separation between perturbative and non-perturbative QCD regions",
+    "relevant_page_ids": [
+      "arxiv_p036"
+    ],
+    "category": "table_chart",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax037",
+    "query": "According to the diagram, which component is NOT part of the scalable and efficient execution with Region Templates?",
+    "answer": "D. Cloud-based Data Analytics",
+    "relevant_page_ids": [
+      "arxiv_p037"
+    ],
+    "category": "text_only",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax038",
+    "query": "Compared to figures a2 and b2, what is unique about the bending stiffness in figure c2?",
+    "answer": "A. It shows a higher maximum bending stiffness value.",
+    "relevant_page_ids": [
+      "arxiv_p038"
+    ],
+    "category": "multi_hop",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax039",
+    "query": "Based on the data, what can be inferred about the relationship between \\( t_{L0} \\) and \\( L \\) for different radii of the coil?",
+    "answer": "C. \\( t_{L0} \\) increases as \\( L \\) increases, but the rate of increase varies with the coil radius.",
+    "relevant_page_ids": [
+      "arxiv_p039"
+    ],
+    "category": "multi_hop",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax040",
+    "query": "What does the intersection point of all three wave functions (2s, 1p, and 1d) closest to r = 0 indicate about their behavior?",
+    "answer": "D) All wave functions have the same probability density at r = 0.",
+    "relevant_page_ids": [
+      "arxiv_p040"
+    ],
+    "category": "text_only",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax041",
+    "query": "What is the primary visual focus indicated by the red arrows in the majority of the frames?",
+    "answer": "B. Specific physical components of the equipment",
+    "relevant_page_ids": [
+      "arxiv_p041"
+    ],
+    "category": "table_chart",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax042",
+    "query": "What does the intersection of the two trend lines on the graph indicate?",
+    "answer": "B",
+    "relevant_page_ids": [
+      "arxiv_p042"
+    ],
+    "category": "table_chart",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax043",
+    "query": "What does the term \\( d^{lim} \\) in the figure most likely represent?",
+    "answer": "B",
+    "relevant_page_ids": [
+      "arxiv_p043"
+    ],
+    "category": "table_chart",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax044",
+    "query": "Which equation provides a closer fit to the simulation results based on the figure?",
+    "answer": "B",
+    "relevant_page_ids": [
+      "arxiv_p044"
+    ],
+    "category": "table_chart",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax045",
+    "query": "What can be inferred about the variable \\( \\phi \\) as \\( t\\omega_r \\) increases beyond the range shown in the graph?",
+    "answer": "C. \\( \\phi \\) will level off and approach a constant value.",
+    "relevant_page_ids": [
+      "arxiv_p045"
+    ],
+    "category": "table_chart",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax046",
+    "query": "In the depicted model architecture, what is the primary role of the \"Layerwise Generator\" component?",
+    "answer": "B. It produces input tensors for each corresponding layer in the AFCLE Teacher and Student.",
+    "relevant_page_ids": [
+      "arxiv_p046"
+    ],
+    "category": "text_only",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax047",
+    "query": "Based on the data presented in panel d), what is the trend of channel width as the applied magnetic field increases?",
+    "answer": "B) The channel width decreases linearly with the applied field.",
+    "relevant_page_ids": [
+      "arxiv_p047"
+    ],
+    "category": "text_only",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax048",
+    "query": "What is the purpose of the voxel norm and global norm in the pre-training and fine-tuning processes depicted in the figure?",
+    "answer": "A) They normalize the input fMRI frame to aid in the 3D CNN Encoder processing.",
+    "relevant_page_ids": [
+      "arxiv_p048"
+    ],
+    "category": "table_chart",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax049",
+    "query": "What does the slope of the line in figure (b) approximately indicate?",
+    "answer": "B. The inverse proportionality constant between ln(\u0394Tc) and ln(\u27e8k\u27e9).",
+    "relevant_page_ids": [
+      "arxiv_p049"
+    ],
+    "category": "table_chart",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax050",
+    "query": "Based on the graph, how does \\( N' \\) (in thousands) relate to \\( N_0^{2/5} \\) for \\( N_0^{2/5} < 80 \\)?",
+    "answer": "C. \\( N' \\) increases at a constant rate as \\( N_0^{2/5} \\) increases.",
+    "relevant_page_ids": [
+      "arxiv_p050"
+    ],
+    "category": "table_chart",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax051",
+    "query": "What does the solid red line represent in the figure?",
+    "answer": "A",
+    "relevant_page_ids": [
+      "arxiv_p051"
+    ],
+    "category": "table_chart",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax052",
+    "query": "Which family has a consistent performance close to 100% across both Compound and QBFEval'20 benchmarks?",
+    "answer": "B) Biere",
+    "relevant_page_ids": [
+      "arxiv_p052"
+    ],
+    "category": "multi_hop",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax053",
+    "query": "Based on the vector fields shown in the bottom portion of the figure, what characteristic changes from panel A to panel D?",
+    "answer": "D. The distribution of the vector field",
+    "relevant_page_ids": [
+      "arxiv_p053"
+    ],
+    "category": "multi_hop",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax054",
+    "query": "Based on the trends in panel (a), what can be inferred about the behavior of noise power as frequency approaches zero?",
+    "answer": "D. Noise power for all types tends to increase.",
+    "relevant_page_ids": [
+      "arxiv_p054"
+    ],
+    "category": "text_only",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax055",
+    "query": "Which molecule is at the center of the depicted biochemical process?",
+    "answer": "B. RuBP",
+    "relevant_page_ids": [
+      "arxiv_p055"
+    ],
+    "category": "text_only",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax056",
+    "query": "Based on the diagram in section (b), which concept is being visually represented through the connections in the coordinate space?",
+    "answer": "B. Cross-reasoning patterns between different coordinates",
+    "relevant_page_ids": [
+      "arxiv_p056"
+    ],
+    "category": "text_only",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax057",
+    "query": "Based on the behavior of the functions in the figure, what is a likely physical context of the graphs?",
+    "answer": "C. The patterns are indicative of electron orbital shapes in a hydrogen atom.",
+    "relevant_page_ids": [
+      "arxiv_p057"
+    ],
+    "category": "table_chart",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax058",
+    "query": "As per the figure, what is the relationship between the primary energy of cosmic rays and the signal-to-noise ratio (SNR) at a fixed count rate?",
+    "answer": "B) The SNR decreases with an increase in primary energy.",
+    "relevant_page_ids": [
+      "arxiv_p058"
+    ],
+    "category": "multi_hop",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax059",
+    "query": "At what total utilization does the proposed algorithm begin to diverge significantly from the exhaustive search in terms of the percentage of schedulable task sets?",
+    "answer": "C. At 0.9 total utilization",
+    "relevant_page_ids": [
+      "arxiv_p059"
+    ],
+    "category": "table_chart",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax060",
+    "query": "Which figure shows a signal that might be characteristic of intermittent interference or breaks in transmission?",
+    "answer": "B) Figure D",
+    "relevant_page_ids": [
+      "arxiv_p060"
+    ],
+    "category": "table_chart",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax061",
+    "query": "What is the relationship between the elements labeled 'x' and 'y' on the left side of the figure and the elements 'a', 'b', 'c' on the right side of the figure?",
+    "answer": "D. 'x' and 'y' represent input data, while 'a', 'b', 'c' represent the corresponding factors in a factor graph.",
+    "relevant_page_ids": [
+      "arxiv_p061"
+    ],
+    "category": "multi_hop",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax062",
+    "query": "In the model architecture presented, what is the function of the 'Attention-Based Relationship Reasoning'?",
+    "answer": "D. It reasons about the relationships between different vehicles to inform the intention generation.",
+    "relevant_page_ids": [
+      "arxiv_p062"
+    ],
+    "category": "text_only",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax063",
+    "query": "In Figure (b), which process shows the least variation in the coefficient of performance \\( \\varepsilon \\) over the entire range of \u03c4?",
+    "answer": "A) Adiabatic",
+    "relevant_page_ids": [
+      "arxiv_p063"
+    ],
+    "category": "table_chart",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax064",
+    "query": "At what approximate oxygen coverage does the energy difference (E) between ferromagnetic (FM) and antiferromagnetic (AF) structures reach its maximum based on the trends shown?",
+    "answer": "B. 0.5 ML",
+    "relevant_page_ids": [
+      "arxiv_p064"
+    ],
+    "category": "multi_hop",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax065",
+    "query": "Based on the figure, what can be inferred about the location of the observed subject?",
+    "answer": "A",
+    "relevant_page_ids": [
+      "arxiv_p065"
+    ],
+    "category": "table_chart",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax066",
+    "query": "Based on the graph, after how many years does the concentration for \u03b1 = 0.2 fall below 1 mg/L?",
+    "answer": "C",
+    "relevant_page_ids": [
+      "arxiv_p066"
+    ],
+    "category": "table_chart",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax067",
+    "query": "What might the purpose of the white silhouette against the black background be?",
+    "answer": "A. To highlight the motion being analyzed",
+    "relevant_page_ids": [
+      "arxiv_p067"
+    ],
+    "category": "text_only",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax068",
+    "query": "At approximately what value of z does the data indicate that the halo mass \\( M_{cut} \\) (fit b\\_ln) surpasses \\( 10^{13} \\ h^{-1}M_{\\odot} \\)?",
+    "answer": "C. z = 0.6",
+    "relevant_page_ids": [
+      "arxiv_p068"
+    ],
+    "category": "table_chart",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax069",
+    "query": "What does the graph indicate about the relationship between \\( \\langle r(t) \\rangle \\) and time (t) during steady-state conditions?",
+    "answer": "B. \\( \\langle r(t) \\rangle \\) increases as time increases.",
+    "relevant_page_ids": [
+      "arxiv_p069"
+    ],
+    "category": "multi_hop",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax070",
+    "query": "What is the role of 'SCAI-DM' in the depicted workflow?",
+    "answer": "B. It is responsible for the data reduction process.",
+    "relevant_page_ids": [
+      "arxiv_p070"
+    ],
+    "category": "text_only",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax071",
+    "query": "Based on the color coding in the figure, which range of radio detection fraction is most common for the lowest photometric rms values?",
+    "answer": "D. 1",
+    "relevant_page_ids": [
+      "arxiv_p071"
+    ],
+    "category": "table_chart",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax072",
+    "query": "According to the figure, what distinguishes the Unfolded RED (U-RED) depicted in part (b) from the SGD-Net in part (a)?",
+    "answer": "D. U-RED repeats a single iteration structure for Q iterations.",
+    "relevant_page_ids": [
+      "arxiv_p072"
+    ],
+    "category": "table_chart",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax073",
+    "query": "What do the dotted lines across the \\( y_l(u) \\) curve represent?",
+    "answer": "C",
+    "relevant_page_ids": [
+      "arxiv_p073"
+    ],
+    "category": "table_chart",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax074",
+    "query": "Based on the diagram, which element directly influences the output \\( \\psi_t \\)?",
+    "answer": "D. The addition of the alignment plan matrix and the hidden state \\( h_t \\).",
+    "relevant_page_ids": [
+      "arxiv_p074"
+    ],
+    "category": "text_only",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax075",
+    "query": "What does the figure suggest about the relationship between frequency and the variable S?",
+    "answer": "B",
+    "relevant_page_ids": [
+      "arxiv_p075"
+    ],
+    "category": "multi_hop",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax076",
+    "query": "What does the divergence of lines after Jt = 2 suggest about the system's behavior in figure (b)?",
+    "answer": "C",
+    "relevant_page_ids": [
+      "arxiv_p076"
+    ],
+    "category": "table_chart",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax077",
+    "query": "Based on the angles shown, what range of angles does the X-ray source move through during the imaging process?",
+    "answer": "B) -24\u00b0 to 24\u00b0",
+    "relevant_page_ids": [
+      "arxiv_p077"
+    ],
+    "category": "text_only",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax078",
+    "query": "How does the time evolution of the wave function's probability density in figure (f) compare to that in figure (c)?",
+    "answer": "B. The probability density in figure (f) remains more constant over time.",
+    "relevant_page_ids": [
+      "arxiv_p078"
+    ],
+    "category": "multi_hop",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax079",
+    "query": "The cells in figure c are most consistent with which of the following stages of erythropoiesis?",
+    "answer": "C. Normoblast",
+    "relevant_page_ids": [
+      "arxiv_p079"
+    ],
+    "category": "table_chart",
+    "dataset": "arxivqa"
+  },
+  {
+    "id": "ax080",
+    "query": "At approximately what energy does the peak of the S(E) occur according to the graph?",
+    "answer": "C",
+    "relevant_page_ids": [
+      "arxiv_p080"
+    ],
+    "category": "table_chart",
+    "dataset": "arxivqa"
+  }
+]

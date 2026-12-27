@@ -1,0 +1,36 @@
+# Core ML / Vision / NLP (pinned to verified versions on macOS Apple Silicon / Python 3.12)
+torch==2.8.0
+torchvision==0.23.0
+transformers==4.57.6
+huggingface-hub==0.36.2
+tokenizers==0.22.2
+peft==0.17.1
+accelerate>=1.0
+pillow
+pymupdf
+networkx
+openai
+python-dotenv
+numpy
+pandas
+scikit-learn
+matplotlib
+tqdm
+datasets==3.6.0
+requests
+
+# MiniRAG runtime dependencies (not declared in vendor/MiniRAG/pyproject.toml)
+json_repair
+tiktoken
+xxhash
+tenacity
+aiofiles
+aiohttp
+pipmaster
+nltk
+nano-vectordb
+rouge
+sentence-transformers<5
+
+# ModernVBERT via colpali-engine vbert branch
+git+https://github.com/illuin-tech/colpali.git@vbert#egg=colpali-engine

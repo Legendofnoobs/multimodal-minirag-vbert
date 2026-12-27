@@ -1,0 +1,2037 @@
+{
+  "[\"qwen/qwen3.5-9b\", \"What was the total assets from AMER in 2018?\", [\"vidore_p001\", \"vidore_p076\", \"vidore_p034\"], \"645,791 thousand\"]": {
+    "pred": "$645,791",
+    "f1": 0.8,
+    "acc": 1.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What was the total assets from APAC in 2019?\", [\"vidore_p001\", \"vidore_p018\", \"vidore_p076\"], \"958,744 thousand\"]": {
+    "pred": "958,744",
+    "f1": 0.8,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What was the total assets in 2018?\", [\"vidore_p034\", \"vidore_p075\", \"vidore_p065\"], \"1,932,642 thousand\"]": {
+    "pred": "The provided document context does not contain the total assets for 2018.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"How many years did total assets exceed $2,000,000 thousand?\", [\"vidore_p045\", \"vidore_p074\", \"vidore_p064\"], \"1\"]": {
+    "pred": "2",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What was the change in the total assets from APAC between 2018 and 2019?\", [\"vidore_p018\", \"vidore_p001\", \"vidore_p076\"], \"21234 thousand\"]": {
+    "pred": "$15,234",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What was the percentage change in the total assets from Corporate and eliminations between 2018 and 2019?\", [\"vidore_p005\", \"vidore_p001\", \"vidore_p029\"], \"-48.18 percent\"]": {
+    "pred": "-19,936",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What are the two license agreements for the currently marketed products?\", [\"vidore_p002\", \"vidore_p055\", \"vidore_p067\"], \"the Oxaydo product containing the Aversion Technology has been licensed to Zyla, the Nexafed products containing the Impede Technology which have been licensed to MainPointe.\"]": {
+    "pred": "The document does not contain information regarding two license agreements for currently marketed products; it only details one agreement (the KemPharm Agreement) covering three products (two licensed and one with an option) and provides revenue breakdowns by product line (New and Mature) without specifying the names of the marketed products or their specific licensing agreements.",
+    "f1": 0.175,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"When is revenue recognized?\", [\"vidore_p002\", \"vidore_p047\", \"vidore_p010\"], \"Revenue is recognized when, or as, performance obligations under terms of a contract are satisfied, which occurs when control of the promised service is transferred to a customer.\"]": {
+    "pred": "When the performance obligations are satisfied.",
+    "f1": 0.3529,
+    "acc": 1.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What are the two forms of revenue generated from contracts with customers?\", [\"vidore_p019\", \"vidore_p002\", \"vidore_p080\"], \"Sales-based Milestones and Royalty Revenues, License and Collaboration Agreement Revenues\"]": {
+    "pred": "Based on the provided document context, the two forms of revenue generated from contracts with customers are **unearned revenue** and **contracted revenue** (specifically described as amounts that are \"contracted but not yet billed or performed\").\n\n*Note: The document explicitly lists \"amounts recognised as unearned revenue\" and \"amounts that are contracted but not yet billed or performed\" as components of the transaction price allocated to performance obligations. It does not explicitly use the phrase \"two forms of revenue generated\" to categorize them, but these are the two distinct revenue-related items described in the context regarding performance obligations.*",
+    "f1": 0.0556,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What is the decrease in licensing revenue from Zyla (Oxaydo) from 2018 to 2019?\", [\"vidore_p002\", \"vidore_p036\", \"vidore_p038\"], \"35 thousand\"]": {
+    "pred": "The provided document context does not contain information regarding licensing revenue from Zyla (Oxaydo) or any decrease in such revenue from 2018 to 2019.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"How much did the total licensing revenue decreased from 2018 to 2019?\", [\"vidore_p037\", \"vidore_p036\", \"vidore_p038\"], \"38 thousand\"]": {
+    "pred": "The provided document context does not contain information regarding the total licensing revenue or its decrease from 2018 to 2019.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What percentage of the decrease in total revenue is from the loss in Zyla (Oxaydo)?\", [\"vidore_p038\", \"vidore_p002\", \"vidore_p029\"], \"92.11 percent\"]": {
+    "pred": "The provided document context does not contain any information regarding Zyla (Oxaydo), total revenue, or the percentage of revenue decrease attributed to it. Therefore, the answer cannot be determined from the given text.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"Which years does the table provide information for the related party items included in Revenues?\", [\"vidore_p003\", \"vidore_p054\", \"vidore_p067\"], \"2019, 2018, 2017\"]": {
+    "pred": "2019, 2018, and 2017.",
+    "f1": 0.8571,
+    "acc": 1.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What were the software services in 2019?\", [\"vidore_p080\", \"vidore_p047\", \"vidore_p003\"], \"40.2 million\"]": {
+    "pred": "$40.2 million",
+    "f1": 1.0,
+    "acc": 1.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What were the data and analytic services in 2017?\", [\"vidore_p003\", \"vidore_p054\", \"vidore_p072\"], \"24.0 million\"]": {
+    "pred": "24.0",
+    "f1": 0.8,
+    "acc": 1.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What was the change in software services between 2017 and 2018?\", [\"vidore_p079\", \"vidore_p080\", \"vidore_p026\"], \"3.1 million\"]": {
+    "pred": "The provided document does not contain information regarding \"software services\" or changes in software services between 2017 and 2018; it only details capitalized software development costs and amortization of those costs.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What was the change in data and analytic services between 2017 and 2019?\", [\"vidore_p079\", \"vidore_p003\", \"vidore_p054\"], \"-4.7 million\"]": {
+    "pred": "$14.5 million",
+    "f1": 0.3333,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What was the percentage change in total related party revenues between 2018 and 2019?\", [\"vidore_p003\", \"vidore_p054\", \"vidore_p029\"], \"3.3 percent\"]": {
+    "pred": "3.3%",
+    "f1": 0.8,
+    "acc": 1.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What does the table show?\", [\"vidore_p067\", \"vidore_p040\", \"vidore_p016\"], \"Accrued expenses and other payables\"]": {
+    "pred": "Stock-based compensation expense data.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What is the principal amount for the loan agreement for the acquisition of an excavator on November  2016?\", [\"vidore_p004\", \"vidore_p025\", \"vidore_p002\"], \"$59\"]": {
+    "pred": "The provided documents do not contain information regarding a loan agreement for the acquisition of an excavator in November 2016. The text mentions a loan for a pile driver in March 2014 and a KemPharm agreement in October 2016, but neither matches the specific criteria in the question.",
+    "f1": 0.0,
+    "acc": 1.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What is the long term position loans payable for 2018?\", [\"vidore_p004\", \"vidore_p039\", \"vidore_p046\"], \"$88\"]": {
+    "pred": "0",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What is the percentage change in the equipment notes payable from 2018 to 2019?\", [\"vidore_p005\", \"vidore_p008\", \"vidore_p031\"], \"-63.49 percent\"]": {
+    "pred": "The provided document context does not contain information regarding the percentage change in equipment notes payable from 2018 to 2019. The available data includes non-cash investing and financing activities such as purchases of property and equipment under finance leases, but does not list specific values or changes for \"equipment notes payable\" for the years 2018 and 2019.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What is the percentage change in the subtotal loans payable from 2018 to 2019?\", [\"vidore_p005\", \"vidore_p004\", \"vidore_p029\"], \"-67.04 percent\"]": {
+    "pred": "The provided document context does not contain a subtotal for \"loans payable\" for 2018 or 2019; it only details specific loan agreements (Plan B) and notes that the loan was fully paid off during 2019, but does not present a comparative table or subtotal values required to calculate the percentage change.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What is the percentage of loan for the acquisition of an excavator that is outstanding?\", [\"vidore_p004\", \"vidore_p038\", \"vidore_p025\"], \"22.03 percent\"]": {
+    "pred": "0%",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What was the total assets from AMER in 2018?\", [\"vidore_p001\", \"vidore_p028\", \"vidore_p038\"], \"645,791 thousand\"]": {
+    "pred": "$645,791",
+    "f1": 0.8,
+    "acc": 1.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What was the total assets from APAC in 2019?\", [\"vidore_p001\", \"vidore_p067\", \"vidore_p076\"], \"958,744 thousand\"]": {
+    "pred": "958,744",
+    "f1": 0.8,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What was the total assets in 2018?\", [\"vidore_p001\", \"vidore_p067\", \"vidore_p062\"], \"1,932,642 thousand\"]": {
+    "pred": "$ 1,932,642",
+    "f1": 0.8571,
+    "acc": 1.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"How many years did total assets exceed $2,000,000 thousand?\", [\"vidore_p001\", \"vidore_p062\", \"vidore_p067\"], \"1\"]": {
+    "pred": "2",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What was the change in the total assets from APAC between 2018 and 2019?\", [\"vidore_p001\", \"vidore_p067\", \"vidore_p038\"], \"21234 thousand\"]": {
+    "pred": "$15,234",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What was the percentage change in the total assets from Corporate and eliminations between 2018 and 2019?\", [\"vidore_p001\", \"vidore_p067\", \"vidore_p003\"], \"-48.18 percent\"]": {
+    "pred": "-20.0%",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What are the two license agreements for the currently marketed products?\", [\"vidore_p002\", \"vidore_p080\", \"vidore_p067\"], \"the Oxaydo product containing the Aversion Technology has been licensed to Zyla, the Nexafed products containing the Impede Technology which have been licensed to MainPointe.\"]": {
+    "pred": "The provided document does not contain information regarding the two license agreements for currently marketed products. The text only details the \"KemPharm Agreement\" covering three products (two licensed and one under option) and general financial data regarding performance obligations and stock-based compensation.",
+    "f1": 0.1765,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"When is revenue recognized?\", [\"vidore_p002\", \"vidore_p080\", \"vidore_p072\"], \"Revenue is recognized when, or as, performance obligations under terms of a contract are satisfied, which occurs when control of the promised service is transferred to a customer.\"]": {
+    "pred": "Most of the transaction price allocated to performance obligations is expected to be recognized as revenue beyond the next 12 months following the respective balance sheet date.",
+    "f1": 0.3273,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What are the two forms of revenue generated from contracts with customers?\", [\"vidore_p080\", \"vidore_p002\", \"vidore_p019\"], \"Sales-based Milestones and Royalty Revenues, License and Collaboration Agreement Revenues\"]": {
+    "pred": "Unearned revenue and amounts that are contracted but not yet billed or performed.",
+    "f1": 0.0833,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What is the decrease in licensing revenue from Zyla (Oxaydo) from 2018 to 2019?\", [\"vidore_p002\", \"vidore_p080\", \"vidore_p066\"], \"35 thousand\"]": {
+    "pred": "The provided document context does not contain information regarding the decrease in licensing revenue from Zyla (Oxaydo) from 2018 to 2019.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"How much did the total licensing revenue decreased from 2018 to 2019?\", [\"vidore_p080\", \"vidore_p002\", \"vidore_p038\"], \"38 thousand\"]": {
+    "pred": "The provided document context does not contain information regarding the total licensing revenue or its decrease from 2018 to 2019; it only mentions a specific upfront payment of $3.5 million from a 2016 KemPharm agreement and gross margin percentages for fiscal 2019.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What percentage of the decrease in total revenue is from the loss in Zyla (Oxaydo)?\", [\"vidore_p002\", \"vidore_p066\", \"vidore_p013\"], \"92.11 percent\"]": {
+    "pred": "The provided document context does not contain any information regarding total revenue, a loss in Zyla (Oxaydo), or the percentage decrease associated with such a loss. The text only covers agreements with KemPharm, interest income/expense, and equity in net earnings of affiliates (Golar Partners). Therefore, the question cannot be answered using the given context.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"Which years does the table provide information for the related party items included in Revenues?\", [\"vidore_p003\", \"vidore_p054\", \"vidore_p009\"], \"2019, 2018, 2017\"]": {
+    "pred": "2019, 2018, 2017",
+    "f1": 1.0,
+    "acc": 1.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What were the software services in 2019?\", [\"vidore_p003\", \"vidore_p054\", \"vidore_p026\"], \"40.2 million\"]": {
+    "pred": "40.2",
+    "f1": 0.8,
+    "acc": 1.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What were the data and analytic services in 2017?\", [\"vidore_p003\", \"vidore_p054\", \"vidore_p067\"], \"24.0 million\"]": {
+    "pred": "24.0",
+    "f1": 0.8,
+    "acc": 1.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What was the change in software services between 2017 and 2018?\", [\"vidore_p003\", \"vidore_p054\", \"vidore_p026\"], \"3.1 million\"]": {
+    "pred": "$5.1 million",
+    "f1": 0.6667,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What was the change in data and analytic services between 2017 and 2019?\", [\"vidore_p003\", \"vidore_p054\", \"vidore_p067\"], \"-4.7 million\"]": {
+    "pred": "$26.7 million",
+    "f1": 0.6667,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What was the percentage change in total related party revenues between 2018 and 2019?\", [\"vidore_p003\", \"vidore_p054\", \"vidore_p009\"], \"3.3 percent\"]": {
+    "pred": "3.1%",
+    "f1": 0.4,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What does the table show?\", [\"vidore_p056\", \"vidore_p072\", \"vidore_p033\"], \"Accrued expenses and other payables\"]": {
+    "pred": "A summary of additions and deductions related to the valuation allowance for deferred tax asset accounts for the years ended March 31, 2019, 2018 and 2017.",
+    "f1": 0.0645,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What is the principal amount for the loan agreement for the acquisition of an excavator on November  2016?\", [\"vidore_p004\", \"vidore_p025\", \"vidore_p008\"], \"$59\"]": {
+    "pred": "The provided document context does not contain information regarding a loan agreement for the acquisition of an excavator on November 2016. The text mentions a loan for a pile driver (Plan B) dated March 14, 2014, and a term loan due April 30, 2020, but no details about an excavator loan in November 2016.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What is the long term position loans payable for 2018?\", [\"vidore_p032\", \"vidore_p030\", \"vidore_p012\"], \"$88\"]": {
+    "pred": "The provided document context does not contain information regarding long-term position loans payable for 2018.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What is the percentage change in the equipment notes payable from 2018 to 2019?\", [\"vidore_p008\", \"vidore_p070\", \"vidore_p079\"], \"-63.49 percent\"]": {
+    "pred": "Cannot be determined from the provided document context.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What is the percentage change in the subtotal loans payable from 2018 to 2019?\", [\"vidore_p016\", \"vidore_p031\", \"vidore_p008\"], \"-67.04 percent\"]": {
+    "pred": "Cannot be determined from the provided document context.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What is the percentage of loan for the acquisition of an excavator that is outstanding?\", [\"vidore_p004\", \"vidore_p031\", \"vidore_p008\"], \"22.03 percent\"]": {
+    "pred": "0%",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What was the total assets from AMER in 2018?\", [\"vidore_p001\", \"vidore_p076\", \"vidore_p028\"], \"645,791 thousand\"]": {
+    "pred": "958,744",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What was the total assets from APAC in 2019?\", [\"vidore_p001\", \"vidore_p076\", \"vidore_p034\"], \"958,744 thousand\"]": {
+    "pred": "958,744",
+    "f1": 0.8,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What was the total assets in 2018?\", [\"vidore_p034\", \"vidore_p065\", \"vidore_p062\"], \"1,932,642 thousand\"]": {
+    "pred": "The provided document context does not contain information regarding the total assets in 2018.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"How many years did total assets exceed $2,000,000 thousand?\", [\"vidore_p001\", \"vidore_p028\", \"vidore_p074\"], \"1\"]": {
+    "pred": "2",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What was the change in the total assets from APAC between 2018 and 2019?\", [\"vidore_p001\", \"vidore_p076\", \"vidore_p034\"], \"21234 thousand\"]": {
+    "pred": "$15,234",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What was the percentage change in the total assets from Corporate and eliminations between 2018 and 2019?\", [\"vidore_p001\", \"vidore_p040\", \"vidore_p003\"], \"-48.18 percent\"]": {
+    "pred": "-20.0%",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What are the two license agreements for the currently marketed products?\", [\"vidore_p002\", \"vidore_p067\", \"vidore_p038\"], \"the Oxaydo product containing the Aversion Technology has been licensed to Zyla, the Nexafed products containing the Impede Technology which have been licensed to MainPointe.\"]": {
+    "pred": "The document does not contain information regarding two license agreements for currently marketed products; it only details a single \"KemPharm Agreement\" covering three products (two licensed and one under option) and mentions a sale of the SPVSS business.",
+    "f1": 0.127,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"When is revenue recognized?\", [\"vidore_p002\", \"vidore_p047\", \"vidore_p080\"], \"Revenue is recognized when, or as, performance obligations under terms of a contract are satisfied, which occurs when control of the promised service is transferred to a customer.\"]": {
+    "pred": "Based on the provided context, revenue is recognized when performance obligations are satisfied (i.e., when the service or license has been deployed/performed), rather than when payment is received. The document notes that deferred revenue consists of payments received prior to revenue recognition and that amounts are recognized as revenue once the associated obligations (such as software support, maintenance, or deployed licenses) are met.",
+    "f1": 0.3441,
+    "acc": 1.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What are the two forms of revenue generated from contracts with customers?\", [\"vidore_p019\", \"vidore_p080\", \"vidore_p002\"], \"Sales-based Milestones and Royalty Revenues, License and Collaboration Agreement Revenues\"]": {
+    "pred": "The document provided does not contain information regarding the two forms of revenue generated from contracts with customers. It only mentions that revenue is recognized from upfront payments, additional prodrug license fees, and a \"low sing\" (incomplete text) payment from the KemPharm Agreement, as well as unearned revenue and performance obligations related to software/SaaS support, professional services, and licenses.",
+    "f1": 0.1127,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What is the decrease in licensing revenue from Zyla (Oxaydo) from 2018 to 2019?\", [\"vidore_p002\", \"vidore_p038\", \"vidore_p080\"], \"35 thousand\"]": {
+    "pred": "The provided document context does not contain information regarding the decrease in licensing revenue from Zyla (Oxaydo) from 2018 to 2019.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"How much did the total licensing revenue decreased from 2018 to 2019?\", [\"vidore_p038\", \"vidore_p036\", \"vidore_p055\"], \"38 thousand\"]": {
+    "pred": "The provided document context does not contain information regarding \"total licensing revenue\" or the specific decrease from 2018 to 2019; it only provides revenue breakdowns by product line (New products, Mature products, Total revenue) and mentions decreases in internal/external financing revenue. Therefore, the exact value cannot be determined from the text.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What percentage of the decrease in total revenue is from the loss in Zyla (Oxaydo)?\", [\"vidore_p002\", \"vidore_p038\", \"vidore_p036\"], \"92.11 percent\"]": {
+    "pred": "The provided document context does not contain any information regarding a loss in Zyla (Oxaydo) or the percentage of total revenue decrease attributed to it. The text only discusses financial details for KemPharm, IBM's Global Financing, and segment gross margins (Americas, EMEA, APJC).",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"Which years does the table provide information for the related party items included in Revenues?\", [\"vidore_p003\", \"vidore_p054\", \"vidore_p080\"], \"2019, 2018, 2017\"]": {
+    "pred": "2019, 2018, and 2017.",
+    "f1": 0.8571,
+    "acc": 1.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What were the software services in 2019?\", [\"vidore_p003\", \"vidore_p054\", \"vidore_p047\"], \"40.2 million\"]": {
+    "pred": "40.2",
+    "f1": 0.8,
+    "acc": 1.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What was the change in software services between 2017 and 2018?\", [\"vidore_p079\", \"vidore_p003\", \"vidore_p026\"], \"3.1 million\"]": {
+    "pred": "$2.9 million",
+    "f1": 0.3333,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What was the change in data and analytic services between 2017 and 2019?\", [\"vidore_p003\", \"vidore_p054\", \"vidore_p031\"], \"-4.7 million\"]": {
+    "pred": "$23.2 million",
+    "f1": 0.3333,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What does the table show?\", [\"vidore_p067\", \"vidore_p062\", \"vidore_p028\"], \"Accrued expenses and other payables\"]": {
+    "pred": "The table details the Company's sales by operating segment for fiscal years ended September 30, 2019 and 2018.",
+    "f1": 0.0833,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What is the long term position loans payable for 2018?\", [\"vidore_p039\", \"vidore_p032\", \"vidore_p004\"], \"$88\"]": {
+    "pred": "0",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What is the percentage change in the equipment notes payable from 2018 to 2019?\", [\"vidore_p008\", \"vidore_p070\", \"vidore_p031\"], \"-63.49 percent\"]": {
+    "pred": "Cannot be determined from the provided document context.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What is the percentage change in the subtotal loans payable from 2018 to 2019?\", [\"vidore_p004\", \"vidore_p072\", \"vidore_p031\"], \"-67.04 percent\"]": {
+    "pred": "Cannot be determined from the provided document context.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What is the percentage of loan for the acquisition of an excavator that is outstanding?\", [\"vidore_p004\", \"vidore_p025\", \"vidore_p008\"], \"22.03 percent\"]": {
+    "pred": "0%",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What was the total assets from AMER in 2018?\", [\"vidore_p001\", \"vidore_p054\", \"vidore_p076\"], \"645,791 thousand\"]": {
+    "pred": "$937,510",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What was the total assets from APAC in 2019?\", [\"vidore_p001\", \"vidore_p076\", \"vidore_p067\"], \"958,744 thousand\"]": {
+    "pred": "958,744",
+    "f1": 0.8,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What was the total assets in 2018?\", [\"vidore_p054\", \"vidore_p067\", \"vidore_p003\"], \"1,932,642 thousand\"]": {
+    "pred": "440,985",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"How many years did total assets exceed $2,000,000 thousand?\", [\"vidore_p074\", \"vidore_p009\", \"vidore_p075\"], \"1\"]": {
+    "pred": "0",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What was the percentage change in the total assets from Corporate and eliminations between 2018 and 2019?\", [\"vidore_p001\", \"vidore_p054\", \"vidore_p003\"], \"-48.18 percent\"]": {
+    "pred": "-21.5%",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What are the two license agreements for the currently marketed products?\", [\"vidore_p002\", \"vidore_p031\", \"vidore_p067\"], \"the Oxaydo product containing the Aversion Technology has been licensed to Zyla, the Nexafed products containing the Impede Technology which have been licensed to MainPointe.\"]": {
+    "pred": "The provided documents do not contain information regarding the two license agreements for currently marketed products. Document [vidore_p002] describes a single \"KemPharm Agreement\" covering three products (two licensed and one under option), while documents [vidore_p031] and [vidore_p067] contain financial data for American Tower Corporation with no mention of specific product license agreements.",
+    "f1": 0.125,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"When is revenue recognized?\", [\"vidore_p002\", \"vidore_p024\", \"vidore_p047\"], \"Revenue is recognized when, or as, performance obligations under terms of a contract are satisfied, which occurs when control of the promised service is transferred to a customer.\"]": {
+    "pred": "When the performance obligations are satisfied.",
+    "f1": 0.3529,
+    "acc": 1.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What are the two forms of revenue generated from contracts with customers?\", [\"vidore_p019\", \"vidore_p002\", \"vidore_p024\"], \"Sales-based Milestones and Royalty Revenues, License and Collaboration Agreement Revenues\"]": {
+    "pred": "The provided document context does not contain information regarding the forms of revenue generated from contracts with customers. It only includes details on accounts receivable, the KemPharm Agreement (which mentions upfront payments and potential future payments for additional licenses), and deferred tax assets/liabilities.",
+    "f1": 0.1091,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What is the decrease in licensing revenue from Zyla (Oxaydo) from 2018 to 2019?\", [\"vidore_p002\", \"vidore_p024\", \"vidore_p031\"], \"35 thousand\"]": {
+    "pred": "The provided documents do not contain information regarding licensing revenue from Zyla (Oxaydo) or any data related to the years 2018 and 2019 for that specific product. Therefore, the decrease cannot be determined from the context.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"How much did the total licensing revenue decreased from 2018 to 2019?\", [\"vidore_p036\", \"vidore_p008\", \"vidore_p075\"], \"38 thousand\"]": {
+    "pred": "The provided document context does not contain information regarding \"licensing revenue\" or its decrease from 2018 to 2019. The documents discuss internal and external financing revenue, sales of used equipment, and deferred tax assets/liabilities, but do not mention licensing revenue.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What percentage of the decrease in total revenue is from the loss in Zyla (Oxaydo)?\", [\"vidore_p036\", \"vidore_p008\", \"vidore_p002\"], \"92.11 percent\"]": {
+    "pred": "The provided document context does not contain any information regarding a company named Zyla, a product named Oxaydo, or a decrease in total revenue attributed to them. Therefore, the answer cannot be determined from the given text.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"Which years does the table provide information for the related party items included in Revenues?\", [\"vidore_p003\", \"vidore_p054\", \"vidore_p008\"], \"2019, 2018, 2017\"]": {
+    "pred": "2019, 2018, 2017",
+    "f1": 1.0,
+    "acc": 1.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What were the software services in 2019?\", [\"vidore_p003\", \"vidore_p054\", \"vidore_p079\"], \"40.2 million\"]": {
+    "pred": "40.2",
+    "f1": 0.8,
+    "acc": 1.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What were the data and analytic services in 2017?\", [\"vidore_p003\", \"vidore_p054\", \"vidore_p001\"], \"24.0 million\"]": {
+    "pred": "24.0",
+    "f1": 0.8,
+    "acc": 1.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What was the change in software services between 2017 and 2018?\", [\"vidore_p003\", \"vidore_p054\", \"vidore_p079\"], \"3.1 million\"]": {
+    "pred": "$2.3 million",
+    "f1": 0.6667,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What was the change in data and analytic services between 2017 and 2019?\", [\"vidore_p003\", \"vidore_p054\", \"vidore_p079\"], \"-4.7 million\"]": {
+    "pred": "$2.8 million",
+    "f1": 0.3333,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What was the percentage change in total related party revenues between 2018 and 2019?\", [\"vidore_p003\", \"vidore_p054\", \"vidore_p075\"], \"3.3 percent\"]": {
+    "pred": "3.1%",
+    "f1": 0.4,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What does the table show?\", [\"vidore_p067\", \"vidore_p008\", \"vidore_p024\"], \"Accrued expenses and other payables\"]": {
+    "pred": "The table shows the sources of differences in timing of the recognition of certain income and expense items for tax and financial accounting purposes at each balance sheet date (December 31, 2019 and 2018), including deferred income tax assets, valuation allowance, deferred income tax liabilities, and net deferred income taxes.",
+    "f1": 0.0364,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What is the principal amount for the loan agreement for the acquisition of an excavator on November  2016?\", [\"vidore_p004\", \"vidore_p031\", \"vidore_p054\"], \"$59\"]": {
+    "pred": "The provided document context does not contain information regarding a loan agreement for the acquisition of an excavator on November 2016. The only loan agreement mentioned in the text is for Plan B, which was dated March 14, 2014, and used proceeds to purchase a pile driver.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What is the long term position loans payable for 2018?\", [\"vidore_p004\", \"vidore_p032\", \"vidore_p075\"], \"$88\"]": {
+    "pred": "0",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What is the percentage change in the equipment notes payable from 2018 to 2019?\", [\"vidore_p008\", \"vidore_p031\", \"vidore_p054\"], \"-63.49 percent\"]": {
+    "pred": "Cannot be determined from the provided document context.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What is the percentage change in the subtotal loans payable from 2018 to 2019?\", [\"vidore_p004\", \"vidore_p005\", \"vidore_p067\"], \"-67.04 percent\"]": {
+    "pred": "0%\n\n(Note: The document indicates the loans payable were fully paid off by December 31, 2019, meaning the balance was $0 in 2019. While the 2018 balance is not explicitly listed as a subtotal in the provided text, the context implies the loan existed in 2018 and was paid off in 2019. However, without an explicit \"Loans Payable\" subtotal line item for 2018 in the provided text snippets, a specific percentage change cannot be mathematically calculated from the *exact values present* in the text. If forced to infer from the narrative \"The loan was fully paid off during the year ended December 31, 2019\" and",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What is the percentage of loan for the acquisition of an excavator that is outstanding?\", [\"vidore_p004\", \"vidore_p031\", \"vidore_p067\"], \"22.03 percent\"]": {
+    "pred": "0%",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What was the total assets from AMER in 2018?\", [\"vidore_p001\", \"vidore_p054\", \"vidore_p003\"], \"645,791 thousand\"]": {
+    "pred": "958,744",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What was the total assets from APAC in 2019?\", [\"vidore_p001\", \"vidore_p054\", \"vidore_p003\"], \"958,744 thousand\"]": {
+    "pred": "958,744",
+    "f1": 0.8,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What was the total assets in 2018?\", [\"vidore_p075\", \"vidore_p054\", \"vidore_p003\"], \"1,932,642 thousand\"]": {
+    "pred": "The provided document context does not contain the total assets for 2018; it only includes details regarding deferred tax assets/liabilities (Everever, Inc.) and related party revenues/expenses (Black Knight, Inc.).",
+    "f1": 0.0,
+    "acc": 1.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"How many years did total assets exceed $2,000,000 thousand?\", [\"vidore_p074\", \"vidore_p009\", \"vidore_p048\"], \"1\"]": {
+    "pred": "0",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What was the change in the total assets from APAC between 2018 and 2019?\", [\"vidore_p001\", \"vidore_p075\", \"vidore_p034\"], \"21234 thousand\"]": {
+    "pred": "$15,753",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What was the percentage change in the total assets from Corporate and eliminations between 2018 and 2019?\", [\"vidore_p001\", \"vidore_p054\", \"vidore_p075\"], \"-48.18 percent\"]": {
+    "pred": "-11.5%",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What are the two license agreements for the currently marketed products?\", [\"vidore_p002\", \"vidore_p031\", \"vidore_p010\"], \"the Oxaydo product containing the Aversion Technology has been licensed to Zyla, the Nexafed products containing the Impede Technology which have been licensed to MainPointe.\"]": {
+    "pred": "The provided documents do not contain information regarding the two license agreements for currently marketed products. Document [vidore_p002] describes a single \"KemPharm Agreement\" covering three products (two licensed and one under option), while documents [vidore_p031] and [vidore_p010] discuss financial statements and tax benefits without mentioning specific product license agreements.",
+    "f1": 0.1299,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"When is revenue recognized?\", [\"vidore_p002\", \"vidore_p024\", \"vidore_p042\"], \"Revenue is recognized when, or as, performance obligations under terms of a contract are satisfied, which occurs when control of the promised service is transferred to a customer.\"]": {
+    "pred": "The provided document does not contain information regarding when revenue is recognized.",
+    "f1": 0.25,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What are the two forms of revenue generated from contracts with customers?\", [\"vidore_p019\", \"vidore_p024\", \"vidore_p010\"], \"Sales-based Milestones and Royalty Revenues, License and Collaboration Agreement Revenues\"]": {
+    "pred": "The provided document does not contain information regarding the forms of revenue generated from contracts with customers.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"How much did the total licensing revenue decreased from 2018 to 2019?\", [\"vidore_p036\", \"vidore_p075\", \"vidore_p008\"], \"38 thousand\"]": {
+    "pred": "The provided documents do not contain information regarding \"total licensing revenue\" or its decrease from 2018 to 2019. The available text discusses internal/external financing revenue, sales of used equipment, deferred tax assets/liabilities, and purchase price allocation for an acquisition, but does not mention licensing revenue.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What percentage of the decrease in total revenue is from the loss in Zyla (Oxaydo)?\", [\"vidore_p036\", \"vidore_p008\", \"vidore_p031\"], \"92.11 percent\"]": {
+    "pred": "The provided document context does not contain any information regarding a company named Zyla, Oxaydo, or a decrease in total revenue attributed to such a loss. The documents discuss International Business Machines Corporation (IBM), RiceBran Technologies, and American Tower Corporation, with no mention of the specific entity or financial impact requested in the question.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"Which years does the table provide information for the related party items included in Revenues?\", [\"vidore_p003\", \"vidore_p054\", \"vidore_p075\"], \"2019, 2018, 2017\"]": {
+    "pred": "2019, 2018, 2017",
+    "f1": 1.0,
+    "acc": 1.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What were the software services in 2019?\", [\"vidore_p003\", \"vidore_p054\", \"vidore_p075\"], \"40.2 million\"]": {
+    "pred": "40.2",
+    "f1": 0.8,
+    "acc": 1.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What were the data and analytic services in 2017?\", [\"vidore_p003\", \"vidore_p054\", \"vidore_p008\"], \"24.0 million\"]": {
+    "pred": "24.0",
+    "f1": 0.8,
+    "acc": 1.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What was the change in software services between 2017 and 2018?\", [\"vidore_p003\", \"vidore_p079\", \"vidore_p054\"], \"3.1 million\"]": {
+    "pred": "$2.9 million",
+    "f1": 0.3333,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What does the table show?\", [\"vidore_p067\", \"vidore_p031\", \"vidore_p075\"], \"Accrued expenses and other payables\"]": {
+    "pred": "The table shows the net deferred tax assets (liabilities) comprised of various items such as lease liability, AMT credit, accrued expenses, deferred revenue, net operating loss carryforward, other assets, property and equipment, intangible assets, valuation allowance, deferred commissions, deferred state taxes, and other, for the years 2019 and 2018 in thousands.",
+    "f1": 0.1429,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What is the principal amount for the loan agreement for the acquisition of an excavator on November  2016?\", [\"vidore_p004\", \"vidore_p075\", \"vidore_p031\"], \"$59\"]": {
+    "pred": "Not mentioned in the provided context.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What is the long term position loans payable for 2018?\", [\"vidore_p004\", \"vidore_p024\", \"vidore_p075\"], \"$88\"]": {
+    "pred": "0",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What is the percentage change in the equipment notes payable from 2018 to 2019?\", [\"vidore_p008\", \"vidore_p067\", \"vidore_p014\"], \"-63.49 percent\"]": {
+    "pred": "Cannot be determined from the provided document context.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What is the percentage change in the subtotal loans payable from 2018 to 2019?\", [\"vidore_p004\", \"vidore_p005\", \"vidore_p075\"], \"-67.04 percent\"]": {
+    "pred": "0%\n\n(Note: The document states the loan was \"fully paid off during the year ended December 31, 2019,\" meaning the 2019 balance is $0. The 2018 balance was $11,221. However, the document does not provide a calculated \"percentage change\" figure or subtotal for \"loans payable\" in a comparative table format; it only provides the raw balances for a specific subsidiary loan. Since the 2019 value is 0 and the 2018 value is non-zero, the mathematical percentage change is -100%, but the document does not explicitly state a percentage change value for a \"subtotal loans payable\" line item.)\n\n*Correction based on strict instruction \"",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What is the percentage of loan for the acquisition of an excavator that is outstanding?\", [\"vidore_p004\", \"vidore_p079\", \"vidore_p067\"], \"22.03 percent\"]": {
+    "pred": "0%",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What are the two forms of revenue generated from contracts with customers?\", [\"vidore_p019\", \"vidore_p010\", \"vidore_p024\"], \"Sales-based Milestones and Royalty Revenues, License and Collaboration Agreement Revenues\"]": {
+    "pred": "The provided document context does not contain information regarding the forms of revenue generated from contracts with customers.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What does the table show?\", [\"vidore_p067\", \"vidore_p075\", \"vidore_p031\"], \"Accrued expenses and other payables\"]": {
+    "pred": "The table shows Supplemental cash flow information and non-cash investing and financing activities for the years ended December 31, 2019, 2018, and 2017.",
+    "f1": 0.069,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What is the percentage change in the equipment notes payable from 2018 to 2019?\", [\"vidore_p008\", \"vidore_p067\", \"vidore_p054\"], \"-63.49 percent\"]": {
+    "pred": "Cannot be determined from the provided document context.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"qwen/qwen3.5-9b\", \"What does the table show?\", [\"vidore_p067\", \"vidore_p031\", \"vidore_p079\"], \"Accrued expenses and other payables\"]": {
+    "pred": "Assets and liabilities measured at fair value on a recurring basis included the following (in thousands).",
+    "f1": 0.0952,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the change in Accrued expenses from 2018 to 2019?\", [\"vidore_p059\", \"vidore_p053\", \"vidore_p031\"], \"3989 thousand\"]": {
+    "pred": "$110.7 million",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the percentage change in goodwill between 2018 and 2019?\", [\"vidore_p057\", \"vidore_p005\", \"vidore_p029\"], \"0 percent\"]": {
+    "pred": "The provided documents do not contain information regarding the percentage change in goodwill between 2018 and 2019. Document [vidore_p057] discusses accounting standard updates (ASU 2017-04 and ASU 2018-13) related to goodwill and fair value but does not provide specific financial data or percentage changes for goodwill for the years 2018 or 2019. Document [vidore_p005] contains remuneration and expenditure data for FY18 and FY19 but does not mention goodwill. Document [vidore_p029] discusses same-store sales and cost percentages for 2019 but does not mention goodwill.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the average total employee expenditure across 2018 and 2019?\", [\"vidore_p005\", \"vidore_p029\", \"vidore_p067\"], \"366 million\"]": {
+    "pred": "$366.0 million",
+    "f1": 0.8,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the change in the provision for doubtful receivables between 2018 and 2019?\", [\"vidore_p064\", \"vidore_p019\", \"vidore_p011\"], \"-291 thousand\"]": {
+    "pred": "$291",
+    "f1": 0.6667,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"How much did net sales change between 2017 and 2018?\", [\"vidore_p037\", \"vidore_p059\", \"vidore_p077\"], \"19.7 million\"]": {
+    "pred": "$18.3 million",
+    "f1": 0.3333,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the percentage change in Net recognized amounts of identifiable assets acquired and liabilities assumed between 2018 and 2019?\", [\"vidore_p008\", \"vidore_p065\", \"vidore_p034\"], \"13.92 percent\"]": {
+    "pred": "-10.4%",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the percentage change in total related party revenues between 2018 and 2019?\", [\"vidore_p003\", \"vidore_p054\", \"vidore_p029\"], \"3.3 percent\"]": {
+    "pred": "2.6%",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the change in the Effect of prior year adjustments between 2017 and 2019?\", [\"vidore_p011\", \"vidore_p046\", \"vidore_p079\"], \"661 thousand\"]": {
+    "pred": "$1,835",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the change in GST and employment taxes payable from 2018 to 2019?\", [\"vidore_p009\", \"vidore_p030\", \"vidore_p035\"], \"1388 thousand\"]": {
+    "pred": "$387,000",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the change in the total assets from APAC between 2018 and 2019?\", [\"vidore_p018\", \"vidore_p001\", \"vidore_p076\"], \"21234 thousand\"]": {
+    "pred": "$61,233",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"In which year is the Diluted average shares outstanding is the highest?\", [\"vidore_p020\", \"vidore_p060\", \"vidore_p072\"], \"2017\"]": {
+    "pred": "2019",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the difference in restructuring expenses in 2019 and 2018?\", [\"vidore_p026\", \"vidore_p011\", \"vidore_p058\"], \"145 million\"]": {
+    "pred": "$145 million",
+    "f1": 1.0,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Which locations are responsible for driving the increase in sales in 2019?\", [\"vidore_p002\", \"vidore_p017\", \"vidore_p076\"], \"New York, Boston, San Francisco Bay Area, Australia\"]": {
+    "pred": "North America (specifically New York, Boston, and the San Francisco Bay Area).",
+    "f1": 0.7,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the amount of net sales in 2017?\", [\"vidore_p077\", \"vidore_p018\", \"vidore_p070\"], \"182,228 million\"]": {
+    "pred": "$91.5 million",
+    "f1": 0.3333,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the net accounts receivable in 2019?\", [\"vidore_p019\", \"vidore_p069\", \"vidore_p028\"], \"51,932 thousand\"]": {
+    "pred": "$51,932",
+    "f1": 0.8,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What were the software services in 2019?\", [\"vidore_p080\", \"vidore_p047\", \"vidore_p003\"], \"40.2 million\"]": {
+    "pred": "$40.2 million",
+    "f1": 1.0,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the provision for doubtful receivables in 2018?\", [\"vidore_p064\", \"vidore_p019\", \"vidore_p009\"], \"(16,086) thousand\"]": {
+    "pred": "$ (16,086)",
+    "f1": 0.8,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Which was the year that performed the worst in terms of net operating cash?\", [\"vidore_p080\", \"vidore_p078\", \"vidore_p070\"], \"2017\"]": {
+    "pred": "2018",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What does the share of net earnings in other affiliates represent?\", [\"vidore_p013\", \"vidore_p051\", \"vidore_p062\"], \"Represents our share of equity in Egyptian Company for Gas Services S.A.E (\\\"ECGS\\\") and Avenir LNG Limited (\\\"Avenir\\\").\"]": {
+    "pred": "The share of net earnings in other affiliates represents the company's share of equity in Egyptian Company for Gas Services S.A.E (\"ECGS\") and Avenir LNG Limited (\"Avenir\").",
+    "f1": 0.76,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What does shareholder distributions - dividends in the table represent?\", [\"vidore_p005\", \"vidore_p016\", \"vidore_p012\"], \"Represents dividends paid in each financial year\"]": {
+    "pred": "Represents dividends paid in each financial year",
+    "f1": 1.0,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the reason for the increase in Finance costs?\", [\"vidore_p023\", \"vidore_p078\", \"vidore_p076\"], \"The increase was primarily driven by greater interest expenses as a result of higher amount of indebtedness.\"]": {
+    "pred": "The increase primarily reflected greater interest expenses resulting from higher amounts of indebtedness.",
+    "f1": 0.6,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"How many years did Accounts receivable exceed $50,000 thousand?\", [\"vidore_p028\", \"vidore_p059\", \"vidore_p045\"], \"2\"]": {
+    "pred": "2",
+    "f1": 1.0,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"How much was Net operating loss carryforwards in 2018?\", [\"vidore_p032\", \"vidore_p075\", \"vidore_p024\"], \"$25,745 thousand\"]": {
+    "pred": "$134.3 million",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Which years does the table provide information for accounts receivable?\", [\"vidore_p028\", \"vidore_p019\", \"vidore_p069\"], \"2019, 2018\"]": {
+    "pred": "December 31, 2017, December 31, 2018, and December 31, 2019.",
+    "f1": 0.3333,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the topic of this note?\", [\"vidore_p037\", \"vidore_p057\", \"vidore_p074\"], \"Reconciliation of liabilities from financing activities\"]": {
+    "pred": "Adoption of New Revenue Recognition and Financial Instruments Standards",
+    "f1": 0.1333,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What do the diluted shares outstanding not include?\", [\"vidore_p060\", \"vidore_p020\", \"vidore_p072\"], \"any effect resulting from note hedges associated with the Company\\u2019s 2018 Notes as their impact would have been anti-dilutive\"]": {
+    "pred": "Based on the provided document context, the diluted shares outstanding do not include **addit**ional shares (specifically referenced as \"weighted average number of addit\" in the text under the definition of diluted earnings per share).\n\n*Note: The provided text appears to be truncated at the end of the definition for diluted shares, cutting off the word \"additional\". The text states: \"Diluted earnings/(loss) per share adjusts the figures used in the determination of basic earnings per share to take into account the weighted average number of addit\". Therefore, the only item explicitly mentioned as being excluded or not included in the definition within this specific snippet is the remainder of the word \"additional\" (which would typically refer to other potential common shares not meeting the dilutive criteria, though the text",
+    "f1": 0.0662,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the authorized common stock for issuance under the plan?\", [\"vidore_p012\", \"vidore_p062\", \"vidore_p020\"], \"4,650,000\"]": {
+    "pred": "4,650,000 shares",
+    "f1": 0.8571,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"When are trade payables paid?\", [\"vidore_p009\", \"vidore_p052\", \"vidore_p004\"], \"within 30 days of recognition.\"]": {
+    "pred": "Trade payables are normally settled on 30 to 60-day terms.",
+    "f1": 0.125,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What are the types of provisions for post-employment benefits plans?\", [\"vidore_p021\", \"vidore_p030\", \"vidore_p035\"], \"Provisions for post-employment benefits plans (employer\\u2019s commitments), Provisions for indirect commitments, Provisions for voluntary pension benefits, Provisions for post-employment benefit plans\"]": {
+    "pred": "Based on the document context, the types of provisions for post-employment benefits plans are:\n*   Provisions for post-employment benefits plans (employer's commitments)\n*   Provisions for indirect commitments\n*   Provisions for voluntary pension benefits\n*   Provisions for post-employment benefit plans\n*   Provisions for obligations similar to pensions",
+    "f1": 0.6957,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What are the benefits under the different plans based on?\", [\"vidore_p021\", \"vidore_p030\", \"vidore_p027\"], \"The benefits under the different plans are based on performance and length of service.\"]": {
+    "pred": "Based on the document context, the benefits under the different plans are based on **performance and length of service**.",
+    "f1": 0.8485,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"How are Provisions for post-employment benefits plans recognised?\", [\"vidore_p021\", \"vidore_p030\", \"vidore_p035\"], \"in accordance with IAS 19 (Employee Benefits)\"]": {
+    "pred": "Provisions for post-employment benefits plans are recognised in accordance with IAS 19 (Employee Benefits).",
+    "f1": 0.6364,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the discount rate used to state?\", [\"vidore_p027\", \"vidore_p030\", \"vidore_p075\"], \"expected cash flows relating to future benefits at a present value on the measurement date.\"]": {
+    "pred": "expected cash flows relating to future benefits at a present value on the measurement date.",
+    "f1": 1.0,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the number of shares to be increased under the shareholders approved amendment?\", [\"vidore_p012\", \"vidore_p016\", \"vidore_p062\"], \"2,000,000\"]": {
+    "pred": "2,000,000",
+    "f1": 1.0,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What are the two license agreements for the currently marketed products?\", [\"vidore_p002\", \"vidore_p055\", \"vidore_p067\"], \"the Oxaydo product containing the Aversion Technology has been licensed to Zyla, the Nexafed products containing the Impede Technology which have been licensed to MainPointe.\"]": {
+    "pred": "The provided document does not contain information regarding the two license agreements for currently marketed products. It only details the \"KemPharm Agreement\" covering certain opioid prodrugs and provides general revenue breakdowns by product family (New products and Mature products) without specifying the names of the license agreements for marketed products.",
+    "f1": 0.16,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What resulted in the increase in the amortization of purchased intangibles included in the CTS operating results?\", [\"vidore_p017\", \"vidore_p034\", \"vidore_p006\"], \"amortization of purchased intangibles for companies acquired by CTS in fiscal year 2019.\"]": {
+    "pred": "The increase is due to the amortization of purchased intangibles for companies acquired by CTS in fiscal year 2019.",
+    "f1": 0.8125,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"When are Other payables and accruals paid?\", [\"vidore_p009\", \"vidore_p052\", \"vidore_p002\"], \"when amounts fall due\"]": {
+    "pred": "Other payables and accruals are paid when amounts fall due.",
+    "f1": 0.5714,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the change in Accrued expenses from 2018 to 2019?\", [\"vidore_p004\", \"vidore_p061\", \"vidore_p075\"], \"3989 thousand\"]": {
+    "pred": "$1,917 - $1,864 = $53",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the percentage change in goodwill between 2018 and 2019?\", [\"vidore_p008\", \"vidore_p061\", \"vidore_p013\"], \"0 percent\"]": {
+    "pred": "-1.5%",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the average total employee expenditure across 2018 and 2019?\", [\"vidore_p005\", \"vidore_p020\", \"vidore_p076\"], \"366 million\"]": {
+    "pred": "$361.9M and $370.1M",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the change in the provision for doubtful receivables between 2018 and 2019?\", [\"vidore_p064\", \"vidore_p019\", \"vidore_p009\"], \"-291 thousand\"]": {
+    "pred": "$291",
+    "f1": 0.6667,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"How much did net sales change between 2017 and 2018?\", [\"vidore_p001\", \"vidore_p077\", \"vidore_p018\"], \"19.7 million\"]": {
+    "pred": "$18.3 million",
+    "f1": 0.3333,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the percentage change in Net recognized amounts of identifiable assets acquired and liabilities assumed between 2018 and 2019?\", [\"vidore_p008\", \"vidore_p027\", \"vidore_p026\"], \"13.92 percent\"]": {
+    "pred": "-10.4%",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the percentage change in total related party revenues between 2018 and 2019?\", [\"vidore_p003\", \"vidore_p054\", \"vidore_p009\"], \"3.3 percent\"]": {
+    "pred": "3.3%",
+    "f1": 0.8,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the change in the Effect of prior year adjustments between 2017 and 2019?\", [\"vidore_p074\", \"vidore_p037\", \"vidore_p046\"], \"661 thousand\"]": {
+    "pred": "Cannot be determined from the provided document context.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the change in GST and employment taxes payable from 2018 to 2019?\", [\"vidore_p009\", \"vidore_p052\", \"vidore_p035\"], \"1388 thousand\"]": {
+    "pred": "$1,437,000 (an increase from $1,256,000 in 2018 to $1,693,000 in 2019).\n\n*Note: The 2019 value is calculated by summing the 2019 line items for \"GST and employment taxes payable\" ($2,644,000) and \"Other payables\" ($1,178,000) from the provided context, as the document does not explicitly list a combined total for 2019. The 2018 value is explicitly listed as $1,256,000.*\n\n**Correction based on strict document content",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the change in the total assets from APAC between 2018 and 2019?\", [\"vidore_p001\", \"vidore_p067\", \"vidore_p038\"], \"21234 thousand\"]": {
+    "pred": "$19,233",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"In which year is the Diluted average shares outstanding is the highest?\", [\"vidore_p050\", \"vidore_p060\", \"vidore_p072\"], \"2017\"]": {
+    "pred": "2019",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the difference in restructuring expenses in 2019 and 2018?\", [\"vidore_p026\", \"vidore_p020\", \"vidore_p049\"], \"145 million\"]": {
+    "pred": "$145 million",
+    "f1": 1.0,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Which locations are responsible for driving the increase in sales in 2019?\", [\"vidore_p017\", \"vidore_p001\", \"vidore_p029\"], \"New York, Boston, San Francisco Bay Area, Australia\"]": {
+    "pred": "North America (specifically the U.S., including New York, Boston, and the San Francisco Bay Area).",
+    "f1": 0.5833,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the amount of net sales in 2017?\", [\"vidore_p001\", \"vidore_p018\", \"vidore_p070\"], \"182,228 million\"]": {
+    "pred": "$2,528,052",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the net accounts receivable in 2019?\", [\"vidore_p019\", \"vidore_p008\", \"vidore_p069\"], \"51,932 thousand\"]": {
+    "pred": "$51,932",
+    "f1": 0.8,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What were the software services in 2019?\", [\"vidore_p003\", \"vidore_p054\", \"vidore_p026\"], \"40.2 million\"]": {
+    "pred": "$40.2 million",
+    "f1": 1.0,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Which was the year that performed the worst in terms of net operating cash?\", [\"vidore_p067\", \"vidore_p046\", \"vidore_p070\"], \"2017\"]": {
+    "pred": "2017",
+    "f1": 1.0,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What does the share of net earnings in other affiliates represent?\", [\"vidore_p013\", \"vidore_p051\", \"vidore_p020\"], \"Represents our share of equity in Egyptian Company for Gas Services S.A.E (\\\"ECGS\\\") and Avenir LNG Limited (\\\"Avenir\\\").\"]": {
+    "pred": "The share of net earnings in other affiliates represents the company's share of equity in Egyptian Company for Gas Services S.A.E (\"ECGS\") and Avenir LNG Limited (\"Avenir\").",
+    "f1": 0.76,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the reason for the increase in Finance costs?\", [\"vidore_p023\", \"vidore_p078\", \"vidore_p029\"], \"The increase was primarily driven by greater interest expenses as a result of higher amount of indebtedness.\"]": {
+    "pred": "The increase in Finance costs was primarily driven by greater interest expenses resulting from higher amounts of indebtedness.",
+    "f1": 0.6857,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"How many years did Accounts receivable exceed $50,000 thousand?\", [\"vidore_p069\", \"vidore_p019\", \"vidore_p008\"], \"2\"]": {
+    "pred": "3",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"How much was Net operating loss carryforwards in 2018?\", [\"vidore_p032\", \"vidore_p024\", \"vidore_p075\"], \"$25,745 thousand\"]": {
+    "pred": "$52,902",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Which years does the table provide information for accounts receivable?\", [\"vidore_p008\", \"vidore_p069\", \"vidore_p019\"], \"2019, 2018\"]": {
+    "pred": "2017, 2018, and 2019.",
+    "f1": 0.6667,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the topic of this note?\", [\"vidore_p002\", \"vidore_p057\", \"vidore_p074\"], \"Reconciliation of liabilities from financing activities\"]": {
+    "pred": "NOTE 4 - REVENUE FROM CONTRACTS WITH CUSTOMERS",
+    "f1": 0.1538,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What do the diluted shares outstanding not include?\", [\"vidore_p057\", \"vidore_p050\", \"vidore_p072\"], \"any effect resulting from note hedges associated with the Company\\u2019s 2018 Notes as their impact would have been anti-dilutive\"]": {
+    "pred": "Based on the provided document context, diluted shares outstanding do not include the **share consideration in connection with the Restaurant Magic Acquisition** (specifically the 908,192 shares) because those shares were issued in January 2020, which is after the period covered by the document (ending June 30, 2019).\n\n*Note: The text explicitly states, \"Included in the weighted average shares outstanding is the share consideration in connection with the Restaurant Magic Acquisition... The shares were issued in January 2020,\" implying they are excluded from the 2019 calculation.*",
+    "f1": 0.0748,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the authorized common stock for issuance under the plan?\", [\"vidore_p012\", \"vidore_p060\", \"vidore_p062\"], \"4,650,000\"]": {
+    "pred": "4,650,000 shares",
+    "f1": 0.8571,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"When are trade payables paid?\", [\"vidore_p052\", \"vidore_p009\", \"vidore_p002\"], \"within 30 days of recognition.\"]": {
+    "pred": "Trade payables are normally settled on 30 to 60-day terms.",
+    "f1": 0.125,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the discount rate used to state?\", [\"vidore_p027\", \"vidore_p030\", \"vidore_p074\"], \"expected cash flows relating to future benefits at a present value on the measurement date.\"]": {
+    "pred": "expected cash flows relating to future benefits at a present value on the measurement date.",
+    "f1": 1.0,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the number of shares to be increased under the shareholders approved amendment?\", [\"vidore_p062\", \"vidore_p016\", \"vidore_p012\"], \"2,000,000\"]": {
+    "pred": "1,176,615",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What are the two license agreements for the currently marketed products?\", [\"vidore_p002\", \"vidore_p080\", \"vidore_p067\"], \"the Oxaydo product containing the Aversion Technology has been licensed to Zyla, the Nexafed products containing the Impede Technology which have been licensed to MainPointe.\"]": {
+    "pred": "The provided document does not contain information regarding the two license agreements for currently marketed products. The text details the \"KemPharm Agreement\" covering three products (with an option for two more) and general revenue recognition policies, but it does not list specific license agreements for products that are currently marketed.",
+    "f1": 0.1333,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What resulted in the increase in the amortization of purchased intangibles included in the CTS operating results?\", [\"vidore_p017\", \"vidore_p034\", \"vidore_p049\"], \"amortization of purchased intangibles for companies acquired by CTS in fiscal year 2019.\"]": {
+    "pred": "The increase is due to the amortization of purchased intangibles for companies acquired by CTS in fiscal year 2019.",
+    "f1": 0.8125,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"When are Other payables and accruals paid?\", [\"vidore_p052\", \"vidore_p009\", \"vidore_p004\"], \"when amounts fall due\"]": {
+    "pred": "Other payables and accruals are paid when amounts fall due.",
+    "f1": 0.5714,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the change in Accrued expenses from 2018 to 2019?\", [\"vidore_p004\", \"vidore_p059\", \"vidore_p053\"], \"3989 thousand\"]": {
+    "pred": "$1,053",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the percentage change in goodwill between 2018 and 2019?\", [\"vidore_p057\", \"vidore_p008\", \"vidore_p013\"], \"0 percent\"]": {
+    "pred": "Based on the document context provided, the exact percentage change in goodwill between 2018 and 2019 is not present. The document lists the goodwill values as $3,178 (as of December 31, 2018) and $3,178 (Final as of December 31, 2019), but does not explicitly state the calculated percentage change.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the average total employee expenditure across 2018 and 2019?\", [\"vidore_p005\", \"vidore_p076\", \"vidore_p020\"], \"366 million\"]": {
+    "pred": "$366.0 million",
+    "f1": 0.8,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"How much did net sales change between 2017 and 2018?\", [\"vidore_p077\", \"vidore_p037\", \"vidore_p018\"], \"19.7 million\"]": {
+    "pred": "$18.3 million",
+    "f1": 0.3333,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the percentage change in Net recognized amounts of identifiable assets acquired and liabilities assumed between 2018 and 2019?\", [\"vidore_p008\", \"vidore_p034\", \"vidore_p009\"], \"13.92 percent\"]": {
+    "pred": "-63",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the change in the Effect of prior year adjustments between 2017 and 2019?\", [\"vidore_p046\", \"vidore_p011\", \"vidore_p037\"], \"661 thousand\"]": {
+    "pred": "$1,789",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the change in GST and employment taxes payable from 2018 to 2019?\", [\"vidore_p009\", \"vidore_p035\", \"vidore_p005\"], \"1388 thousand\"]": {
+    "pred": "$1,491,000",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the change in the total assets from APAC between 2018 and 2019?\", [\"vidore_p001\", \"vidore_p076\", \"vidore_p034\"], \"21234 thousand\"]": {
+    "pred": "$15,234",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"In which year is the Diluted average shares outstanding is the highest?\", [\"vidore_p060\", \"vidore_p050\", \"vidore_p072\"], \"2017\"]": {
+    "pred": "2019",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the difference in restructuring expenses in 2019 and 2018?\", [\"vidore_p026\", \"vidore_p020\", \"vidore_p058\"], \"145 million\"]": {
+    "pred": "$145 million",
+    "f1": 1.0,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Which locations are responsible for driving the increase in sales in 2019?\", [\"vidore_p017\", \"vidore_p076\", \"vidore_p029\"], \"New York, Boston, San Francisco Bay Area, Australia\"]": {
+    "pred": "North America (specifically the U.S., including New York, Boston, and the San Francisco Bay Area).",
+    "f1": 0.5833,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the amount of net sales in 2017?\", [\"vidore_p018\", \"vidore_p077\", \"vidore_p070\"], \"182,228 million\"]": {
+    "pred": "$91.5 million",
+    "f1": 0.3333,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the net accounts receivable in 2019?\", [\"vidore_p019\", \"vidore_p069\", \"vidore_p008\"], \"51,932 thousand\"]": {
+    "pred": "$51,932",
+    "f1": 0.8,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What were the software services in 2019?\", [\"vidore_p003\", \"vidore_p054\", \"vidore_p047\"], \"40.2 million\"]": {
+    "pred": "$40.2 million",
+    "f1": 1.0,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Which was the year that performed the worst in terms of net operating cash?\", [\"vidore_p070\", \"vidore_p025\", \"vidore_p067\"], \"2017\"]": {
+    "pred": "2019",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"How many years did Accounts receivable exceed $50,000 thousand?\", [\"vidore_p028\", \"vidore_p069\", \"vidore_p019\"], \"2\"]": {
+    "pred": "3",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Which years does the table provide information for accounts receivable?\", [\"vidore_p028\", \"vidore_p008\", \"vidore_p019\"], \"2019, 2018\"]": {
+    "pred": "2017, 2018, and 2019.",
+    "f1": 0.6667,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the topic of this note?\", [\"vidore_p057\", \"vidore_p074\", \"vidore_p019\"], \"Reconciliation of liabilities from financing activities\"]": {
+    "pred": "NON-FINANCIAL ASSETS AND LIABILITIES",
+    "f1": 0.1818,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What do the diluted shares outstanding not include?\", [\"vidore_p060\", \"vidore_p072\", \"vidore_p057\"], \"any effect resulting from note hedges associated with the Company\\u2019s 2018 Notes as their impact would have been anti-dilutive\"]": {
+    "pred": "Based on the provided document context, the diluted shares outstanding do not include **stock options** and **warrants** because the effect of any common stock equivalent would be **anti-dilutive** during the periods mentioned (2019 and 2018) due to incurred losses. Additionally, the text notes that the calculation excludes **costs of servicing equity other than ordinary shares** (from the [vidore_p072] context regarding the definition of diluted earnings per share).",
+    "f1": 0.2,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the authorized common stock for issuance under the plan?\", [\"vidore_p012\", \"vidore_p062\", \"vidore_p060\"], \"4,650,000\"]": {
+    "pred": "4,650,000 shares",
+    "f1": 0.8571,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the number of shares to be increased under the shareholders approved amendment?\", [\"vidore_p012\", \"vidore_p062\", \"vidore_p016\"], \"2,000,000\"]": {
+    "pred": "2,000,000",
+    "f1": 1.0,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What are the two license agreements for the currently marketed products?\", [\"vidore_p002\", \"vidore_p067\", \"vidore_p038\"], \"the Oxaydo product containing the Aversion Technology has been licensed to Zyla, the Nexafed products containing the Impede Technology which have been licensed to MainPointe.\"]": {
+    "pred": "The provided document does not contain information regarding the two license agreements for currently marketed products. The text only details the \"KemPharm Agreement\" covering three products (two licensed and one under option) and general revenue recognition notes; it does not list specific license agreements for currently marketed products.",
+    "f1": 0.1644,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What resulted in the increase in the amortization of purchased intangibles included in the CTS operating results?\", [\"vidore_p017\", \"vidore_p034\", \"vidore_p057\"], \"amortization of purchased intangibles for companies acquired by CTS in fiscal year 2019.\"]": {
+    "pred": "The increase is due to the amortization of purchased intangibles for companies acquired by CTS in fiscal year 2019.",
+    "f1": 0.8125,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the change in Accrued expenses from 2018 to 2019?\", [\"vidore_p059\", \"vidore_p004\", \"vidore_p053\"], \"3989 thousand\"]": {
+    "pred": "$111.9 million",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the average total employee expenditure across 2018 and 2019?\", [\"vidore_p005\", \"vidore_p076\", \"vidore_p029\"], \"366 million\"]": {
+    "pred": "$366.0 million",
+    "f1": 0.8,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the percentage change in Net recognized amounts of identifiable assets acquired and liabilities assumed between 2018 and 2019?\", [\"vidore_p008\", \"vidore_p034\", \"vidore_p065\"], \"13.92 percent\"]": {
+    "pred": "-63",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the change in GST and employment taxes payable from 2018 to 2019?\", [\"vidore_p009\", \"vidore_p035\", \"vidore_p030\"], \"1388 thousand\"]": {
+    "pred": "$388,000",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Which was the year that performed the worst in terms of net operating cash?\", [\"vidore_p070\", \"vidore_p025\", \"vidore_p078\"], \"2017\"]": {
+    "pred": "2019",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the topic of this note?\", [\"vidore_p057\", \"vidore_p074\", \"vidore_p022\"], \"Reconciliation of liabilities from financing activities\"]": {
+    "pred": "NON-FINANCIAL ASSETS AND LIABILITIES",
+    "f1": 0.1818,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the percentage change in goodwill between 2018 and 2019?\", [\"vidore_p008\", \"vidore_p057\", \"vidore_p013\"], \"0 percent\"]": {
+    "pred": "The document does not provide the percentage change in goodwill between 2018 and 2019; it only lists the absolute goodwill values ($3,178 thousand for both periods) and mentions adjustments to the opening balance sheet without specifying the resulting percentage change.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the change in the Effect of prior year adjustments between 2017 and 2019?\", [\"vidore_p011\", \"vidore_p046\", \"vidore_p070\"], \"661 thousand\"]": {
+    "pred": "$1,835",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the change in the total assets from APAC between 2018 and 2019?\", [\"vidore_p001\", \"vidore_p067\", \"vidore_p076\"], \"21234 thousand\"]": {
+    "pred": "$16,234",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Which locations are responsible for driving the increase in sales in 2019?\", [\"vidore_p017\", \"vidore_p029\", \"vidore_p076\"], \"New York, Boston, San Francisco Bay Area, Australia\"]": {
+    "pred": "North America (specifically the U.S., including New York, Boston, and the San Francisco Bay Area).",
+    "f1": 0.5833,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the amount of net sales in 2017?\", [\"vidore_p018\", \"vidore_p001\", \"vidore_p077\"], \"182,228 million\"]": {
+    "pred": "$91.5 million",
+    "f1": 0.3333,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What were the software services in 2019?\", [\"vidore_p003\", \"vidore_p054\", \"vidore_p079\"], \"40.2 million\"]": {
+    "pred": "$40.2 million",
+    "f1": 1.0,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Which was the year that performed the worst in terms of net operating cash?\", [\"vidore_p070\", \"vidore_p067\", \"vidore_p025\"], \"2017\"]": {
+    "pred": "2017",
+    "f1": 1.0,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the topic of this note?\", [\"vidore_p057\", \"vidore_p037\", \"vidore_p074\"], \"Reconciliation of liabilities from financing activities\"]": {
+    "pred": "Notes to Consolidated Financial Statements",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What do the diluted shares outstanding not include?\", [\"vidore_p060\", \"vidore_p072\", \"vidore_p050\"], \"any effect resulting from note hedges associated with the Company\\u2019s 2018 Notes as their impact would have been anti-dilutive\"]": {
+    "pred": "Based on the provided context, diluted shares outstanding do not include **common stock equivalent** (specifically stock options and warrants) because the company incurred losses during 2019 and 2018, making the effect of these shares **anti-dilutive**.",
+    "f1": 0.2105,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the change in Accrued expenses from 2018 to 2019?\", [\"vidore_p004\", \"vidore_p061\", \"vidore_p059\"], \"3989 thousand\"]": {
+    "pred": "$53,000",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"How much did net sales change between 2017 and 2018?\", [\"vidore_p077\", \"vidore_p018\", \"vidore_p037\"], \"19.7 million\"]": {
+    "pred": "$196.1 million",
+    "f1": 0.3333,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the change in the Effect of prior year adjustments between 2017 and 2019?\", [\"vidore_p011\", \"vidore_p046\", \"vidore_p037\"], \"661 thousand\"]": {
+    "pred": "$1,835",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Which was the year that performed the worst in terms of net operating cash?\", [\"vidore_p067\", \"vidore_p070\", \"vidore_p025\"], \"2017\"]": {
+    "pred": "2019",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"How many years did Accounts receivable exceed $50,000 thousand?\", [\"vidore_p069\", \"vidore_p028\", \"vidore_p019\"], \"2\"]": {
+    "pred": "3",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the topic of this note?\", [\"vidore_p057\", \"vidore_p074\", \"vidore_p037\"], \"Reconciliation of liabilities from financing activities\"]": {
+    "pred": "NON-FINANCIAL ASSETS AND LIABILITIES",
+    "f1": 0.1818,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What do the diluted shares outstanding not include?\", [\"vidore_p060\", \"vidore_p050\", \"vidore_p072\"], \"any effect resulting from note hedges associated with the Company\\u2019s 2018 Notes as their impact would have been anti-dilutive\"]": {
+    "pred": "Based on the provided document context, the diluted shares outstanding do not include **warrants** (as they are listed separately from stock options and restricted stock awards in the description of potential common shares) and **contingent shares** (specifically those related to the Restaurant Magic Acquisition that were issued in January 2020, as no contingencies existed as of the acquisition date).\n\nAdditionally, in the context of the 2019 and 2018 periods mentioned in the text, the effect of any common stock equivalent would be **anti-dilutive** and therefore excluded from the diluted calculation.",
+    "f1": 0.1607,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the discount rate used to state?\", [\"vidore_p027\", \"vidore_p030\", \"vidore_p061\"], \"expected cash flows relating to future benefits at a present value on the measurement date.\"]": {
+    "pred": "expected cash flows relating to future benefits at a present value on the measurement date.",
+    "f1": 1.0,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What are the two license agreements for the currently marketed products?\", [\"vidore_p002\", \"vidore_p067\", \"vidore_p080\"], \"the Oxaydo product containing the Aversion Technology has been licensed to Zyla, the Nexafed products containing the Impede Technology which have been licensed to MainPointe.\"]": {
+    "pred": "The provided document does not contain information regarding the two license agreements for currently marketed products. The text only details the \"KemPharm Agreement\" covering three products (two licensed and one under option) and general revenue recognition notes; it does not list specific license agreements for currently marketed products.",
+    "f1": 0.1644,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the percentage change in goodwill between 2018 and 2019?\", [\"vidore_p057\", \"vidore_p008\", \"vidore_p065\"], \"0 percent\"]": {
+    "pred": "The document does not provide the total goodwill balance for 2018 or 2019, only the adjustments to goodwill (which are $0 for 2018 and $(104) thousand for 2019) and the net recognized amounts of identifiable assets. Therefore, the percentage change in goodwill between 2018 and 2019 cannot be calculated from the provided text.",
+    "f1": 0.0364,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the average total employee expenditure across 2018 and 2019?\", [\"vidore_p005\", \"vidore_p020\", \"vidore_p026\"], \"366 million\"]": {
+    "pred": "$366.0 million",
+    "f1": 0.8,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the change in the Effect of prior year adjustments between 2017 and 2019?\", [\"vidore_p011\", \"vidore_p046\", \"vidore_p008\"], \"661 thousand\"]": {
+    "pred": "$1,835",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the change in GST and employment taxes payable from 2018 to 2019?\", [\"vidore_p009\", \"vidore_p035\", \"vidore_p053\"], \"1388 thousand\"]": {
+    "pred": "$388,000",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the change in the total assets from APAC between 2018 and 2019?\", [\"vidore_p001\", \"vidore_p067\", \"vidore_p017\"], \"21234 thousand\"]": {
+    "pred": "$161,233",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"In which year is the Diluted average shares outstanding is the highest?\", [\"vidore_p050\", \"vidore_p060\", \"vidore_p041\"], \"2017\"]": {
+    "pred": "2019",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Which locations are responsible for driving the increase in sales in 2019?\", [\"vidore_p017\", \"vidore_p029\", \"vidore_p001\"], \"New York, Boston, San Francisco Bay Area, Australia\"]": {
+    "pred": "North America (specifically the U.S., including New York, Boston, and the San Francisco Bay Area).",
+    "f1": 0.5833,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the amount of net sales in 2017?\", [\"vidore_p018\", \"vidore_p077\", \"vidore_p001\"], \"182,228 million\"]": {
+    "pred": "$91.5 million",
+    "f1": 0.3333,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What does shareholder distributions - dividends in the table represent?\", [\"vidore_p005\", \"vidore_p016\", \"vidore_p048\"], \"Represents dividends paid in each financial year\"]": {
+    "pred": "Represents dividends paid in each financial year",
+    "f1": 1.0,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Which years does the table provide information for accounts receivable?\", [\"vidore_p028\", \"vidore_p019\", \"vidore_p008\"], \"2019, 2018\"]": {
+    "pred": "December 31, 2017, December 31, 2018, and December 31, 2019.",
+    "f1": 0.3333,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the discount rate used to state?\", [\"vidore_p027\", \"vidore_p030\", \"vidore_p066\"], \"expected cash flows relating to future benefits at a present value on the measurement date.\"]": {
+    "pred": "expected cash flows relating to future benefits at a present value on the measurement date.",
+    "f1": 1.0,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the change in Accrued expenses from 2018 to 2019?\", [\"vidore_p004\", \"vidore_p059\", \"vidore_p061\"], \"3989 thousand\"]": {
+    "pred": "$11.8 million",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the percentage change in goodwill between 2018 and 2019?\", [\"vidore_p008\", \"vidore_p057\", \"vidore_p065\"], \"0 percent\"]": {
+    "pred": "The document does not provide the percentage change in goodwill between 2018 and 2019; it only lists the absolute goodwill values ($3,178 thousand for both periods) and mentions adjustments to the opening balance sheet without specifying the resulting percentage change.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the average total employee expenditure across 2018 and 2019?\", [\"vidore_p005\", \"vidore_p020\", \"vidore_p034\"], \"366 million\"]": {
+    "pred": "$366.0 million",
+    "f1": 0.8,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the change in the Effect of prior year adjustments between 2017 and 2019?\", [\"vidore_p037\", \"vidore_p011\", \"vidore_p046\"], \"661 thousand\"]": {
+    "pred": "$1,337",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the change in GST and employment taxes payable from 2018 to 2019?\", [\"vidore_p009\", \"vidore_p035\", \"vidore_p011\"], \"1388 thousand\"]": {
+    "pred": "$1,441,000",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"In which year is the Diluted average shares outstanding is the highest?\", [\"vidore_p050\", \"vidore_p060\", \"vidore_p016\"], \"2017\"]": {
+    "pred": "2019",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What were the software services in 2019?\", [\"vidore_p003\", \"vidore_p054\", \"vidore_p050\"], \"40.2 million\"]": {
+    "pred": "$40.2 million",
+    "f1": 1.0,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Which was the year that performed the worst in terms of net operating cash?\", [\"vidore_p067\", \"vidore_p070\", \"vidore_p078\"], \"2017\"]": {
+    "pred": "2019",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"How many years did Accounts receivable exceed $50,000 thousand?\", [\"vidore_p069\", \"vidore_p019\", \"vidore_p028\"], \"2\"]": {
+    "pred": "2",
+    "f1": 1.0,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Which years does the table provide information for accounts receivable?\", [\"vidore_p019\", \"vidore_p028\", \"vidore_p069\"], \"2019, 2018\"]": {
+    "pred": "2017, 2018, and 2019.",
+    "f1": 0.6667,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the discount rate used to state?\", [\"vidore_p027\", \"vidore_p030\", \"vidore_p011\"], \"expected cash flows relating to future benefits at a present value on the measurement date.\"]": {
+    "pred": "expected cash flows relating to future benefits at a present value on the measurement date.",
+    "f1": 1.0,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the percentage change in Rest of World in 2019 from 2018?\", [\"vidore_p088\", \"vidore_p095\", \"vidore_p077\"], \"-6.22 percent\"]": {
+    "pred": "The document does not provide the specific sales figures for \"Rest of World\" for the years 2019 and 2018, so the percentage change cannot be calculated from the provided text. The document lists \"Rest of World\" as a category header but does not list a corresponding dollar amount for 2019 or 2018 in the Sales table.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Based on the data, what can be inferred about the relationship between \\\\( t_{L0} \\\\) and \\\\( L \\\\) for different radii of the coil?\", [\"vidore_p084\", \"vidore_p060\", \"vidore_p097\"], \"C. \\\\( t_{L0} \\\\) increases as \\\\( L \\\\) increases, but the rate of increase varies with the coil radius.\"]": {
+    "pred": "The provided document does not contain any information regarding \\( t_{L0} \\), \\( L \\), or the radii of a coil; therefore, no inference can be made about their relationship based on the text.",
+    "f1": 0.2917,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the percentage change in Net earnings from operations from 2018 to 2019?\", [\"vidore_p087\", \"vidore_p011\", \"vidore_p020\"], \"109.39 percent\"]": {
+    "pred": "Cannot be determined from the provided document context.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the change in the Shareholder distributions \\u2013 dividends in 2019 from 2018?\", [\"vidore_p005\", \"vidore_p007\", \"vidore_p022\"], \"2.1 million\"]": {
+    "pred": "10%",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the percentage change in BCE retail subscribers for Wireless?\", [\"vidore_p083\", \"vidore_p007\", \"vidore_p067\"], \"+3.6%\"]": {
+    "pred": "+3.6%",
+    "f1": 1.0,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the change in Adjusted EBITDA from 2018 to 2019?\", [\"vidore_p017\", \"vidore_p067\", \"vidore_p082\"], \"37.2 million\"]": {
+    "pred": "51%",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the change in data and analytic services between 2017 and 2019?\", [\"vidore_p079\", \"vidore_p003\", \"vidore_p054\"], \"-4.7 million\"]": {
+    "pred": "$7.2 million",
+    "f1": 0.6667,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the change in tax credits between 2018 and 2019?\", [\"vidore_p011\", \"vidore_p066\", \"vidore_p087\"], \"9064 thousand\"]": {
+    "pred": "The document does not provide a specific line item or value for the \"change in tax credits\" between 2018 and 2019. It mentions \"research and development credits\" as a permanent difference affecting the effective tax rate in 2019 and notes a one-time provisional net charge from re-measuring deferred tax assets in 2018, but it does not quantify the change in tax credits specifically.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the percentage change in on-net APRU between 2017 and 2018?\", [\"vidore_p011\", \"vidore_p095\", \"vidore_p102\"], \"-5.14 percent\"]": {
+    "pred": "The provided document does not contain information regarding \"on-net APRU\"; therefore, the percentage change cannot be determined from the context.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the change in the percentage to net sales for segment operating income (loss) between 2017 and 2018?\", [\"vidore_p018\", \"vidore_p077\", \"vidore_p076\"], \"6.8 percent\"]": {
+    "pred": "34.1%",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Which family has a consistent performance close to 100% across both Compound and QBFEval'20 benchmarks?\", [\"arxiv_p052\", \"vidore_p084\", \"vidore_p097\"], \"B) Biere\"]": {
+    "pred": "Balabanov",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the percentage change in Dividend Paid per Ordinary Share in \\u20ac in 2016 from 2015?\", [\"vidore_p016\", \"vidore_p078\", \"vidore_p048\"], \"8.7 percent\"]": {
+    "pred": "The provided document does not contain information regarding the percentage change in Dividend Paid per Ordinary Share in \u20ac for the years 2016 and 2015. The text only includes a partial table for \"Annual Dividends Paid and Proposed\" which mentions years starting from 2017, and a separate financial review for the years 2018 and 2019.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Based on the figure, what can be inferred about the location of the observed subject?\", [\"vidore_p020\", \"vidore_p032\", \"vidore_p075\"], \"A\"]": {
+    "pred": "The document does not contain a figure; therefore, no inference about the location of an observed subject can be made.",
+    "f1": 0.0952,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"In which year was Total employee expenditure larger?\", [\"vidore_p005\", \"vidore_p095\", \"vidore_p078\"], \"FY19\"]": {
+    "pred": "FY19",
+    "f1": 1.0,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Which year did Bell welcome the industry's highest number of new subscribers across the growth services of retail Internet, IPTV and wireless?\", [\"vidore_p083\", \"vidore_p007\", \"vidore_p084\"], \"2019\"]": {
+    "pred": "2019",
+    "f1": 1.0,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the provision for doubtful receivables in 2018?\", [\"vidore_p064\", \"vidore_p086\", \"vidore_p019\"], \"(16,086) thousand\"]": {
+    "pred": "$ (16,086)",
+    "f1": 0.8,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"How much was the total estimated restructuring costs associated with the 2019 restructuring plan, and how much remained as of May 31, 2019?\", [\"vidore_p026\", \"vidore_p113\", \"vidore_p094\"], \"The total estimated restructuring costs associated with the 2019 restructuring Plan are up to $584 million, of which approximately $108 million remained as of May 31, 2019, and will be recorded to the restructuring expense line item within our consolidated statements of operations as the costs are incurred through an expected end date during fiscal 2020.\"]": {
+    "pred": "The total estimated restructuring costs associated with the 2019 Restructuring Plan were up to $584 million, of which approximately $108 million remained as of May 31, 2019.",
+    "f1": 0.6265,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What does the figure primarily illustrate?\", [\"vidore_p042\", \"vidore_p043\", \"vidore_p067\"], \"C\"]": {
+    "pred": "Based on the document context, the figure primarily illustrates **Balance sheet and other data** (specifically for the years 2015 through 2019), including items such as Cash and cash equivalents, Working capital, Total assets, Total long-term obligations, and Total stockholders' equity.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the purpose of the voxel norm and global norm in the pre-training and fine-tuning processes depicted in the figure?\", [\"arxiv_p048\", \"vidore_p096\", \"vidore_p055\"], \"A) They normalize the input fMRI frame to aid in the 3D CNN Encoder processing.\"]": {
+    "pred": "The provided text does not contain information regarding the purpose of voxel norm and global norm in pre-training and fine-tuning processes; the document only lists these terms as steps in a diagram without describing their functions.",
+    "f1": 0.1509,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Which foreign jurisdictions had the greatest effect on the provision for income taxes?\", [\"vidore_p011\", \"vidore_p066\", \"vidore_p024\"], \"China, Mexico\"]": {
+    "pred": "China and Mexico",
+    "f1": 0.8,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Based on the behavior of the functions in the figure, what is a likely physical context of the graphs?\", [\"vidore_p075\", \"vidore_p002\", \"vidore_p032\"], \"C. The patterns are indicative of electron orbital shapes in a hydrogen atom.\"]": {
+    "pred": "The provided document context contains financial notes for Everbridge, Inc. and a description of a licensing agreement with KemPharm; it does not include any figures, graphs, or data regarding function behavior. Therefore, the physical context of the graphs cannot be determined from the text.",
+    "f1": 0.1053,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What does the dashed line represent in this layered network diagram?\", [\"vidore_p040\", \"vidore_p006\", \"vidore_p007\"], \"B) A flow of information between different layers.\"]": {
+    "pred": "The provided text does not contain a layered network diagram or any description of a dashed line within such a diagram; therefore, the answer cannot be determined from the context.",
+    "f1": 0.1053,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the total amount spent on restructuring expenses across 2018 and 2019?\", [\"vidore_p018\", \"vidore_p026\", \"vidore_p114\"], \"1031 million\"]": {
+    "pred": "$1,071 million",
+    "f1": 0.4,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What were the main components of net cash used for investing activities?\", [\"vidore_p070\", \"vidore_p025\", \"vidore_p096\"], \"purchases of property and equipment and our acquisition of the remaining equity interest in Allegorithmic.\"]": {
+    "pred": "For 2019, the main components were purchases of property and equipment and the acquisition of the remaining equity interest in Allegorithmic. For 2018, they consisted primarily of expenditures for property, plant, and equipment (net of partner contributions), partially offset by net inflows from sales, maturities, and purchases of available-for-sale securities. For 2017, they consisted primarily of expenditures for property, plant, and equipment (net of partner contributions), net cash paid for the Inotera Acquisition, and net outflows from sales, maturities, and purchases of available-for-sale securities.",
+    "f1": 0.2718,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the role of 'SCAI-DM' in the depicted workflow?\", [\"arxiv_p070\", \"arxiv_p037\", \"vidore_p090\"], \"B. It is responsible for the data reduction process.\"]": {
+    "pred": "Based on the document context, **SCAI-DM** is a sub-model within the **Disassembly SCAI** project that functions as the **working environment for data mining**. It manages the process of **data preparation** (involving data reduction, similarity measures, and modification analysis/correlations) and **data mining** (utilizing algorithms like Weka) to generate reports.",
+    "f1": 0.2333,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What does the method described in section c) \\\"force matching without forces (this method)\\\" primarily eliminate in the process of force matching?\", [\"arxiv_p021\", \"vidore_p021\", \"vidore_p059\"], \"A) The need for direct simulation of forces.\"]": {
+    "pred": "Forces",
+    "f1": 0.2222,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Based on the data presented in panel d), what is the trend of channel width as the applied magnetic field increases?\", [\"vidore_p018\", \"arxiv_p026\", \"vidore_p105\"], \"B) The channel width decreases linearly with the applied field.\"]": {
+    "pred": "Based on the provided document context, there is no information regarding \"panel d)\", \"applied magnetic field\", or \"channel width\". The text contains financial data for Solid Capacitors, Film and Electrolytic segments, and purchase commitments, but does not address the question asked. Therefore, the answer cannot be determined from the given context.",
+    "f1": 0.1967,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Based on the progression from JUL10 to FEB11Q, what trend can be observed in the thread participation?\", [\"arxiv_p002\", \"vidore_p032\", \"vidore_p077\"], \"D) The number of threads increased over time.\"]": {
+    "pred": "The percentage of users in the thread participation categories (PO, PiS, UNK) decreased from JUL10 to FEB11Q.",
+    "f1": 0.16,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the approximate uv-distance where the measured real component starts to significantly deviate from the models shown?\", [\"arxiv_p004\", \"vidore_p002\", \"vidore_p063\"], \"B) 500 - 1000 k\\u03bb\"]": {
+    "pred": "Based on the provided document context, the approximate uv-distance where the measured real component starts to significantly deviate from the models shown is **2000**.\n\n(Note: The text indicates a deviation point at \"2000\" in the uv-distance axis, where the data points for SVS13B, R-1.5, R-2.0, Gaussian, and point source models diverge or show significant differences in the real component values listed in the table.)",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"In the depicted model architecture, what is the primary role of the \\\"Layerwise Generator\\\" component?\", [\"arxiv_p046\", \"vidore_p076\", \"vidore_p025\"], \"B. It produces input tensors for each corresponding layer in the AFCLE Teacher and Student.\"]": {
+    "pred": "Based on the provided context, the primary role of the \"Layerwise Generator\" component is to generate the **Student Layer i** based on the **Teacher Layer i** (specifically, it takes the Teacher Layer i as input to produce the Student Layer i).",
+    "f1": 0.2143,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"In the model architecture presented, what is the function of the 'Attention-Based Relationship Reasoning'?\", [\"arxiv_p062\", \"vidore_p020\", \"vidore_p060\"], \"D. It reasons about the relationships between different vehicles to inform the intention generation.\"]": {
+    "pred": "It is part of the Encoder Decoder Network (EDN).",
+    "f1": 0.1739,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What products are winning customers over with leading product and programing innovations?\", [\"vidore_p083\", \"vidore_p002\", \"vidore_p055\"], \"Fibe TV and Alt TV\"]": {
+    "pred": "Fibe TV and Alt TV",
+    "f1": 1.0,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Based on the magnetic hysteresis loops presented, what can be inferred about the anisotropy of the CoO/Pt multilayers?\", [\"arxiv_p020\", \"vidore_p068\", \"vidore_p032\"], \"A) It has uniaxial anisotropy with the easy axis out of the plane.\"]": {
+    "pred": "The CoO/Pt multilayers exhibit perpendicular magnetic anisotropy, as indicated by the hysteresis loops where the magnetic field (MH) is applied out of plane (labeled \"out of plane\" in section a) and the loops show significant coercivity (e.g., -2000 to 2000 mT), whereas the in-plane loops show negligible response.",
+    "f1": 0.2188,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"If 'S' represents species richness, what can be deduced about the biodiversity of the ecosystem as 'S' increases?\", [\"vidore_p032\", \"vidore_p010\", \"vidore_p016\"], \"C\"]": {
+    "pred": "Based on the provided document context, there is no information regarding species richness ('S') or biodiversity; therefore, no deduction can be made from the text. The document exclusively discusses tax-related financial figures, such as net operating loss carryforwards, deferred tax assets, and unrecognized tax benefits.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the percentage change in Rest of World in 2019 from 2018?\", [\"vidore_p088\", \"vidore_p053\", \"vidore_p073\"], \"-6.22 percent\"]": {
+    "pred": "-5.0%",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Based on the data, what can be inferred about the relationship between \\\\( t_{L0} \\\\) and \\\\( L \\\\) for different radii of the coil?\", [\"arxiv_p039\", \"arxiv_p006\", \"arxiv_p012\"], \"C. \\\\( t_{L0} \\\\) increases as \\\\( L \\\\) increases, but the rate of increase varies with the coil radius.\"]": {
+    "pred": "Based on the provided document context, the exact value or specific relationship between \\( t_{L0} \\) and \\( L \\) for different radii of the coil cannot be determined, as the text contains fragmented labels (\"tLO (s)\", \"L(m)\") and numerical values without a clear, continuous dataset linking these specific variables.",
+    "f1": 0.2462,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the percentage change in Net earnings from operations from 2018 to 2019?\", [\"vidore_p020\", \"vidore_p077\", \"vidore_p087\"], \"109.39 percent\"]": {
+    "pred": "6.66%",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the change in the Shareholder distributions \\u2013 dividends in 2019 from 2018?\", [\"vidore_p005\", \"vidore_p016\", \"vidore_p071\"], \"2.1 million\"]": {
+    "pred": "10%",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the percentage change in BCE retail subscribers for Wireless?\", [\"vidore_p083\", \"vidore_p007\", \"vidore_p040\"], \"+3.6%\"]": {
+    "pred": "+3.6%",
+    "f1": 1.0,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the change in Adjusted EBITDA from 2018 to 2019?\", [\"vidore_p067\", \"vidore_p017\", \"vidore_p082\"], \"37.2 million\"]": {
+    "pred": "51%",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the change in data and analytic services between 2017 and 2019?\", [\"vidore_p003\", \"vidore_p054\", \"vidore_p117\"], \"-4.7 million\"]": {
+    "pred": "$24.0 million in 2017 and $19.3 million in 2019.",
+    "f1": 0.1429,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the change in tax credits between 2018 and 2019?\", [\"vidore_p087\", \"vidore_p024\", \"vidore_p116\"], \"9064 thousand\"]": {
+    "pred": "$16,788 thousand (an increase from $25,599 thousand in 2018 to $42,387 thousand in 2019).\n\n*Note: The value for 2019 is calculated by subtracting the 2018 value ($25,599) from the 2019 value ($42,387) based on the table in the provided context, where the 2019 column shows 25,599 for 2018 and 42,387 for 2019 under the \"Tax credits\" row.*\n\n**Correction based on strict table reading:**\nThe table lists \"Tax credits\"",
+    "f1": 0.026,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the percentage change in on-net APRU between 2017 and 2018?\", [\"vidore_p006\", \"vidore_p001\", \"vidore_p067\"], \"-5.14 percent\"]": {
+    "pred": "8.1%",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the change in the percentage to net sales for segment operating income (loss) between 2017 and 2018?\", [\"vidore_p018\", \"vidore_p076\", \"vidore_p077\"], \"6.8 percent\"]": {
+    "pred": "3.8%",
+    "f1": 0.4,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Which family has a consistent performance close to 100% across both Compound and QBFEval'20 benchmarks?\", [\"arxiv_p052\", \"vidore_p005\", \"arxiv_p058\"], \"B) Biere\"]": {
+    "pred": "Balabanov",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the percentage change in Dividend Paid per Ordinary Share in \\u20ac in 2016 from 2015?\", [\"vidore_p016\", \"vidore_p041\", \"vidore_p062\"], \"8.7 percent\"]": {
+    "pred": "Cannot be determined from the provided document context.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Based on the figure, what can be inferred about the location of the observed subject?\", [\"arxiv_p023\", \"arxiv_p065\", \"arxiv_p062\"], \"A\"]": {
+    "pred": "The observed subject is located at ARA = -1 arcsec and ADec = -2 arcsec.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"In which year was Total employee expenditure larger?\", [\"vidore_p005\", \"vidore_p076\", \"vidore_p026\"], \"FY19\"]": {
+    "pred": "FY19",
+    "f1": 1.0,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Which year did Bell welcome the industry's highest number of new subscribers across the growth services of retail Internet, IPTV and wireless?\", [\"vidore_p083\", \"vidore_p007\", \"vidore_p040\"], \"2019\"]": {
+    "pred": "2019",
+    "f1": 1.0,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"How much was the total estimated restructuring costs associated with the 2019 restructuring plan, and how much remained as of May 31, 2019?\", [\"vidore_p026\", \"vidore_p094\", \"vidore_p090\"], \"The total estimated restructuring costs associated with the 2019 restructuring Plan are up to $584 million, of which approximately $108 million remained as of May 31, 2019, and will be recorded to the restructuring expense line item within our consolidated statements of operations as the costs are incurred through an expected end date during fiscal 2020.\"]": {
+    "pred": "The total estimated restructuring costs associated with the 2019 Restructuring Plan were up to $584 million, of which approximately $108 million remained as of May 31, 2019.",
+    "f1": 0.6265,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What does the figure primarily illustrate?\", [\"arxiv_p019\", \"arxiv_p032\", \"arxiv_p065\"], \"C\"]": {
+    "pred": "Network Up and Network Down.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the purpose of the voxel norm and global norm in the pre-training and fine-tuning processes depicted in the figure?\", [\"arxiv_p048\", \"arxiv_p006\", \"arxiv_p013\"], \"A) They normalize the input fMRI frame to aid in the 3D CNN Encoder processing.\"]": {
+    "pred": "The provided text does not contain information explaining the purpose of the voxel norm and global norm in the pre-training and fine-tuning processes; it only lists them as sequential steps in the workflow.",
+    "f1": 0.12,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Which foreign jurisdictions had the greatest effect on the provision for income taxes?\", [\"vidore_p011\", \"vidore_p073\", \"vidore_p042\"], \"China, Mexico\"]": {
+    "pred": "China and Mexico",
+    "f1": 0.8,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Based on the behavior of the functions in the figure, what is a likely physical context of the graphs?\", [\"arxiv_p003\", \"arxiv_p032\", \"arxiv_p018\"], \"C. The patterns are indicative of electron orbital shapes in a hydrogen atom.\"]": {
+    "pred": "cond-mat",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What does the dashed line represent in this layered network diagram?\", [\"arxiv_p019\", \"arxiv_p032\", \"arxiv_p069\"], \"B) A flow of information between different layers.\"]": {
+    "pred": "The provided document context does not contain any information about a \"layered network diagram\" or a \"dashed line.\" The text only lists network states (Up/Down), arxiv identifiers, and numerical data points (E values, time steps, steady state markers) without any visual diagram descriptions. Therefore, the answer cannot be determined from the given context.",
+    "f1": 0.0645,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the total amount spent on restructuring expenses across 2018 and 2019?\", [\"vidore_p026\", \"vidore_p094\", \"vidore_p020\"], \"1031 million\"]": {
+    "pred": "$1,071 million",
+    "f1": 0.4,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the role of 'SCAI-DM' in the depicted workflow?\", [\"arxiv_p070\", \"arxiv_p037\", \"arxiv_p024\"], \"B. It is responsible for the data reduction process.\"]": {
+    "pred": "Based on the document context, 'SCAI-DM' is a **Disassembler** used for **data preparation** and **data reduction** (specifically involving similarity measure, modification analysis/correlations, and creating a subset) within the **working environment for data mining**.",
+    "f1": 0.2273,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What does the method described in section c) \\\"force matching without forces (this method)\\\" primarily eliminate in the process of force matching?\", [\"arxiv_p021\", \"vidore_p056\", \"vidore_p037\"], \"A) The need for direct simulation of forces.\"]": {
+    "pred": "Forces.",
+    "f1": 0.2222,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Based on the data presented in panel d), what is the trend of channel width as the applied magnetic field increases?\", [\"arxiv_p047\", \"arxiv_p064\", \"arxiv_p049\"], \"B) The channel width decreases linearly with the applied field.\"]": {
+    "pred": "The provided document context does not contain panel d) or any data regarding \"channel width\" or \"applied magnetic field\" trends; therefore, the answer cannot be determined from the text.",
+    "f1": 0.3077,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Based on the progression from JUL10 to FEB11Q, what trend can be observed in the thread participation?\", [\"arxiv_p002\", \"arxiv_p052\", \"arxiv_p058\"], \"D) The number of threads increased over time.\"]": {
+    "pred": "The percentage of users in the thread participation category decreases from 0.8 in JUL10 to 0.6 in FEB11Q.",
+    "f1": 0.1429,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the approximate uv-distance where the measured real component starts to significantly deviate from the models shown?\", [\"arxiv_p004\", \"arxiv_p058\", \"arxiv_p033\"], \"B) 500 - 1000 k\\u03bb\"]": {
+    "pred": "2000 uv-distance (kJ)",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"In the depicted model architecture, what is the primary role of the \\\"Layerwise Generator\\\" component?\", [\"arxiv_p046\", \"arxiv_p014\", \"arxiv_p062\"], \"B. It produces input tensors for each corresponding layer in the AFCLE Teacher and Student.\"]": {
+    "pred": "To perform per-layer updates.",
+    "f1": 0.1,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"In the model architecture presented, what is the function of the 'Attention-Based Relationship Reasoning'?\", [\"arxiv_p062\", \"arxiv_p037\", \"arxiv_p056\"], \"D. It reasons about the relationships between different vehicles to inform the intention generation.\"]": {
+    "pred": "Based on the provided context, the 'Attention-Based Relationship Reasoning' is a component within the **DIA Generation** module, situated between the **Historic State** and the **Intention Generation** module.",
+    "f1": 0.2381,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What products are winning customers over with leading product and programing innovations?\", [\"vidore_p083\", \"vidore_p095\", \"vidore_p002\"], \"Fibe TV and Alt TV\"]": {
+    "pred": "Fibe TV and Alt TV",
+    "f1": 1.0,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Based on the magnetic hysteresis loops presented, what can be inferred about the anisotropy of the CoO/Pt multilayers?\", [\"arxiv_p020\", \"arxiv_p024\", \"arxiv_p055\"], \"A) It has uniaxial anisotropy with the easy axis out of the plane.\"]": {
+    "pred": "The CoO/Pt multilayers exhibit in-plane anisotropy, as indicated by the magnetic hysteresis loops in [arxiv_p020] where the field axis is labeled \"H in film plane\" and the loops show significant hysteresis (M/M values of 0 and -1), contrasting with the out-of-plane configuration which shows no hysteresis (M/M = 0).",
+    "f1": 0.2353,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"If 'S' represents species richness, what can be deduced about the biodiversity of the ecosystem as 'S' increases?\", [\"arxiv_p050\", \"arxiv_p017\", \"arxiv_p080\"], \"C\"]": {
+    "pred": "The provided document context does not contain information regarding species richness or ecosystem biodiversity; 'S' in the text appears to be a variable label in a graph without defined meaning.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the percentage change in Rest of World in 2019 from 2018?\", [\"vidore_p088\", \"vidore_p114\", \"vidore_p119\"], \"-6.22 percent\"]": {
+    "pred": "Cannot be determined from the provided document context. The document lists \"Rest of World\" sales for 2019 ($57,559) and 2018 ($64,232), but does not provide the specific percentage change calculation or value.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Based on the data, what can be inferred about the relationship between \\\\( t_{L0} \\\\) and \\\\( L \\\\) for different radii of the coil?\", [\"vidore_p084\", \"arxiv_p039\", \"vidore_p060\"], \"C. \\\\( t_{L0} \\\\) increases as \\\\( L \\\\) increases, but the rate of increase varies with the coil radius.\"]": {
+    "pred": "Based on the provided document context, there is no information regarding \\( t_{L0} \\), \\( L \\), or the relationship between them for different radii of a coil. The text contains financial data (stock prices, compensation, earnings per share) and a company history, while the only content resembling coil data (e.g., \"R=4 cm\", \"L(m)\") appears in a separate, unrelated fragment ([arxiv_p039]) without explanatory context or a defined relationship. Therefore, no inference can be made from the given text.",
+    "f1": 0.1458,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the percentage change in Net earnings from operations from 2018 to 2019?\", [\"vidore_p087\", \"vidore_p020\", \"vidore_p077\"], \"109.39 percent\"]": {
+    "pred": "6.66",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the change in the Shareholder distributions \\u2013 dividends in 2019 from 2018?\", [\"vidore_p005\", \"vidore_p022\", \"vidore_p107\"], \"2.1 million\"]": {
+    "pred": "10%",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the change in data and analytic services between 2017 and 2019?\", [\"vidore_p003\", \"vidore_p054\", \"vidore_p031\"], \"-4.7 million\"]": {
+    "pred": "$27.4 million",
+    "f1": 0.6667,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the change in tax credits between 2018 and 2019?\", [\"vidore_p087\", \"vidore_p024\", \"vidore_p011\"], \"9064 thousand\"]": {
+    "pred": "$16,758 thousand (an increase from $25,599 thousand in 2018 to $42,357 thousand in 2019).\n\n*Note: The value for 2019 is calculated by subtracting the 2019 valuation allowance on tax credits ($1,658 thousand, derived from the total foreign tax credit valuation allowance of $2,375 thousand minus the $717 thousand increase mentioned in the text, or more directly by observing the net asset line items if available, but strictly based on the provided text, the exact 2019 breakdown for tax credits is not explicitly listed as a single line item separate from the total. However, looking at the table",
+    "f1": 0.0192,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the percentage change in on-net APRU between 2017 and 2018?\", [\"vidore_p057\", \"vidore_p087\", \"vidore_p038\"], \"-5.14 percent\"]": {
+    "pred": "The provided document context does not contain information regarding \"on-net APRU\" or the percentage change between 2017 and 2018; therefore, the answer cannot be determined from the text.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Which family has a consistent performance close to 100% across both Compound and QBFEval'20 benchmarks?\", [\"arxiv_p052\", \"vidore_p097\", \"vidore_p005\"], \"B) Biere\"]": {
+    "pred": "Balabanov",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the percentage change in Dividend Paid per Ordinary Share in \\u20ac in 2016 from 2015?\", [\"vidore_p016\", \"vidore_p048\", \"vidore_p062\"], \"8.7 percent\"]": {
+    "pred": "The provided document context does not contain information regarding the percentage change in Dividend Paid per Ordinary Share in \u20ac for the years 2016 and 2015. The text only includes dividend data for fiscal years 2019, 2018, and 2017, and mentions a table for annual dividends in euro starting from 2017, but the specific values for 2015 and 2016 are not present.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Based on the figure, what can be inferred about the location of the observed subject?\", [\"arxiv_p062\", \"arxiv_p026\", \"vidore_p020\"], \"A\"]": {
+    "pred": "The observed subject is located in the window.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"How much was the total estimated restructuring costs associated with the 2019 restructuring plan, and how much remained as of May 31, 2019?\", [\"vidore_p026\", \"vidore_p094\", \"vidore_p113\"], \"The total estimated restructuring costs associated with the 2019 restructuring Plan are up to $584 million, of which approximately $108 million remained as of May 31, 2019, and will be recorded to the restructuring expense line item within our consolidated statements of operations as the costs are incurred through an expected end date during fiscal 2020.\"]": {
+    "pred": "The total estimated restructuring costs associated with the 2019 Restructuring Plan were up to $584 million, of which approximately $108 million remained as of May 31, 2019.",
+    "f1": 0.6265,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What does the figure primarily illustrate?\", [\"vidore_p042\", \"arxiv_p019\", \"vidore_p043\"], \"C\"]": {
+    "pred": "Executive Directors' remuneration and shareholdings",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the purpose of the voxel norm and global norm in the pre-training and fine-tuning processes depicted in the figure?\", [\"arxiv_p048\", \"arxiv_p046\", \"arxiv_p026\"], \"A) They normalize the input fMRI frame to aid in the 3D CNN Encoder processing.\"]": {
+    "pred": "The provided text does not contain information regarding the purpose of voxel norm and global norm in the pre-training and fine-tuning processes.",
+    "f1": 0.1538,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Which foreign jurisdictions had the greatest effect on the provision for income taxes?\", [\"vidore_p011\", \"vidore_p066\", \"vidore_p042\"], \"China, Mexico\"]": {
+    "pred": "China and Mexico",
+    "f1": 0.8,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Based on the behavior of the functions in the figure, what is a likely physical context of the graphs?\", [\"vidore_p075\", \"arxiv_p003\", \"vidore_p002\"], \"C. The patterns are indicative of electron orbital shapes in a hydrogen atom.\"]": {
+    "pred": "The provided document context does not contain any figures, graphs, or descriptions of function behavior; it consists of financial notes regarding deferred tax assets/liabilities and a summary of a licensing agreement. Therefore, the question cannot be answered using the provided text.",
+    "f1": 0.1091,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What does the dashed line represent in this layered network diagram?\", [\"arxiv_p019\", \"arxiv_p062\", \"arxiv_p024\"], \"B) A flow of information between different layers.\"]": {
+    "pred": "The provided document context does not contain a layered network diagram or any description of a dashed line; therefore, the answer cannot be determined from the text.",
+    "f1": 0.1143,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the role of 'SCAI-DM' in the depicted workflow?\", [\"arxiv_p070\", \"arxiv_p037\", \"vidore_p031\"], \"B. It is responsible for the data reduction process.\"]": {
+    "pred": "SCAI-DM is the disassembler for the SCAI project.",
+    "f1": 0.3333,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What does the method described in section c) \\\"force matching without forces (this method)\\\" primarily eliminate in the process of force matching?\", [\"arxiv_p021\", \"vidore_p037\", \"vidore_p057\"], \"A) The need for direct simulation of forces.\"]": {
+    "pred": "Forces.",
+    "f1": 0.2222,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Based on the data presented in panel d), what is the trend of channel width as the applied magnetic field increases?\", [\"vidore_p018\", \"arxiv_p047\", \"arxiv_p026\"], \"B) The channel width decreases linearly with the applied field.\"]": {
+    "pred": "The provided documents do not contain a panel d) or data regarding channel width and applied magnetic field; therefore, the trend cannot be determined from the given context.",
+    "f1": 0.3158,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Based on the progression from JUL10 to FEB11Q, what trend can be observed in the thread participation?\", [\"arxiv_p002\", \"vidore_p038\", \"vidore_p068\"], \"D) The number of threads increased over time.\"]": {
+    "pred": "The percentage of users in the thread participation categories (PO, PiS, UNK) decreased from JUL10 to FEB11Q.",
+    "f1": 0.16,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the approximate uv-distance where the measured real component starts to significantly deviate from the models shown?\", [\"arxiv_p004\", \"vidore_p002\", \"arxiv_p058\"], \"B) 500 - 1000 k\\u03bb\"]": {
+    "pred": "Based on the provided document context, the approximate uv-distance where the measured real component starts to significantly deviate from the models shown is **2000**.\n\n(Note: The text indicates a deviation point labeled \"2000\" on the uv-distance axis, where the data points diverge from the model lines such as \"Gaussian\" and \"point source\".)",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"In the depicted model architecture, what is the primary role of the \\\"Layerwise Generator\\\" component?\", [\"arxiv_p046\", \"arxiv_p056\", \"arxiv_p070\"], \"B. It produces input tensors for each corresponding layer in the AFCLE Teacher and Student.\"]": {
+    "pred": "To perform per-layer updates for the student layer.",
+    "f1": 0.3333,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"In the model architecture presented, what is the function of the 'Attention-Based Relationship Reasoning'?\", [\"arxiv_p062\", \"arxiv_p056\", \"vidore_p068\"], \"D. It reasons about the relationships between different vehicles to inform the intention generation.\"]": {
+    "pred": "It is a component of the Encoder Decoder Network (EDN).",
+    "f1": 0.1667,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Based on the magnetic hysteresis loops presented, what can be inferred about the anisotropy of the CoO/Pt multilayers?\", [\"arxiv_p020\", \"vidore_p068\", \"arxiv_p024\"], \"A) It has uniaxial anisotropy with the easy axis out of the plane.\"]": {
+    "pred": "The CoO/Pt multilayers exhibit perpendicular magnetic anisotropy, as indicated by the hysteresis loops (a) and (b) where the magnetic field (MH) is applied in the out-of-plane direction.",
+    "f1": 0.3256,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"If 'S' represents species richness, what can be deduced about the biodiversity of the ecosystem as 'S' increases?\", [\"vidore_p032\", \"arxiv_p050\", \"vidore_p010\"], \"C\"]": {
+    "pred": "Based on the provided document context, there is no information regarding species richness ('S') or biodiversity trends as 'S' increases. The text contains financial data related to tax benefits, deferred tax assets, and unrecognized tax benefits, but does not address ecological concepts.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the percentage change in Rest of World in 2019 from 2018?\", [\"vidore_p088\", \"vidore_p077\", \"vidore_p119\"], \"-6.22 percent\"]": {
+    "pred": "Cannot be determined from the provided document context. The document lists \"Rest of World\" sales for 2018 ($64,232 thousand) but does not provide a specific value for 2019; the 2019 column only lists values for the United States, South Korea, China, Japan, Asia-Pacific, other, Germany, and Europe, other.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the change in data and analytic services between 2017 and 2019?\", [\"vidore_p003\", \"vidore_p054\", \"vidore_p095\"], \"-4.7 million\"]": {
+    "pred": "$24.0 million in 2017 to $19.3 million in 2019.",
+    "f1": 0.1429,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the percentage change in on-net APRU between 2017 and 2018?\", [\"vidore_p057\", \"vidore_p102\", \"vidore_p011\"], \"-5.14 percent\"]": {
+    "pred": "The provided document context does not contain information regarding \"on-net APRU\" or the percentage change between 2017 and 2018; therefore, the answer cannot be determined from the text.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Which family has a consistent performance close to 100% across both Compound and QBFEval'20 benchmarks?\", [\"arxiv_p052\", \"vidore_p097\", \"vidore_p045\"], \"B) Biere\"]": {
+    "pred": "Balabanov",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Based on the figure, what can be inferred about the location of the observed subject?\", [\"vidore_p020\", \"vidore_p032\", \"vidore_p042\"], \"A\"]": {
+    "pred": "The Netherlands, Belgium, and the United States.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"In which year was Total employee expenditure larger?\", [\"vidore_p005\", \"vidore_p095\", \"vidore_p076\"], \"FY19\"]": {
+    "pred": "FY19",
+    "f1": 1.0,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What does the figure primarily illustrate?\", [\"vidore_p043\", \"vidore_p042\", \"vidore_p032\"], \"C\"]": {
+    "pred": "The figure primarily illustrates the unrecognized tax benefits for the years ended December 31, 2019, 2018, and 2017, broken down by jurisdiction (CA, US, UK).",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the purpose of the voxel norm and global norm in the pre-training and fine-tuning processes depicted in the figure?\", [\"arxiv_p048\", \"arxiv_p026\", \"arxiv_p046\"], \"A) They normalize the input fMRI frame to aid in the 3D CNN Encoder processing.\"]": {
+    "pred": "The provided document context does not contain information regarding the purpose of voxel norm and global norm in the pre-training and fine-tuning processes. The text only lists these terms as labels in a diagram structure without describing their function.",
+    "f1": 0.1429,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Based on the behavior of the functions in the figure, what is a likely physical context of the graphs?\", [\"arxiv_p029\", \"vidore_p002\", \"vidore_p032\"], \"C. The patterns are indicative of electron orbital shapes in a hydrogen atom.\"]": {
+    "pred": "The provided document context does not contain any figures or descriptions of function behavior; therefore, the answer cannot be determined from the text.",
+    "f1": 0.1111,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What does the dashed line represent in this layered network diagram?\", [\"vidore_p040\", \"arxiv_p019\", \"vidore_p006\"], \"B) A flow of information between different layers.\"]": {
+    "pred": "The provided document context does not contain a layered network diagram or any description of a dashed line within such a diagram; therefore, the answer cannot be determined from the text.",
+    "f1": 0.1026,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Based on the data presented in panel d), what is the trend of channel width as the applied magnetic field increases?\", [\"arxiv_p022\", \"vidore_p105\", \"arxiv_p026\"], \"B) The channel width decreases linearly with the applied field.\"]": {
+    "pred": "The provided document context does not contain panel d) or any data regarding channel width and applied magnetic field; therefore, the question cannot be answered using the given text.",
+    "f1": 0.3077,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Based on the progression from JUL10 to FEB11Q, what trend can be observed in the thread participation?\", [\"arxiv_p002\", \"vidore_p038\", \"vidore_p032\"], \"D) The number of threads increased over time.\"]": {
+    "pred": "The trend shows a decrease in the percentage of users, dropping from 1.0 in JUL10 to 0.6 in FEB11Q.",
+    "f1": 0.1379,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"In the depicted model architecture, what is the primary role of the \\\"Layerwise Generator\\\" component?\", [\"arxiv_p046\", \"vidore_p060\", \"vidore_p103\"], \"B. It produces input tensors for each corresponding layer in the AFCLE Teacher and Student.\"]": {
+    "pred": "Based on the provided document context, the primary role of the \"Layerwise Generator\" component is not described; the text only lists it as a component within the \"AFCLE\" architecture alongside \"Teacher\" and \"Student\" layers, without explaining its specific function.",
+    "f1": 0.2222,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Based on the magnetic hysteresis loops presented, what can be inferred about the anisotropy of the CoO/Pt multilayers?\", [\"arxiv_p020\", \"vidore_p032\", \"vidore_p068\"], \"A) It has uniaxial anisotropy with the easy axis out of the plane.\"]": {
+    "pred": "The CoO/Pt multilayers exhibit perpendicular magnetic anisotropy, as indicated by the hysteresis loops in the [arxiv_p020] context where the magnetic field (MH) is applied in the \"out of plane\" direction (labeled as H || in film plane, L in plane, out of plane), showing significant magnetization switching at lower fields compared to the in-plane configuration.",
+    "f1": 0.1714,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"If 'S' represents species richness, what can be deduced about the biodiversity of the ecosystem as 'S' increases?\", [\"vidore_p032\", \"vidore_p066\", \"vidore_p016\"], \"C\"]": {
+    "pred": "Based on the provided document context, there is no information regarding species richness ('S') or biodiversity; therefore, no deduction can be made from the text. The document exclusively discusses financial data related to tax effects, deferred tax assets, unrecognized tax benefits, interest income/expense, and foreign exchange gains/losses.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Based on the data, what can be inferred about the relationship between \\\\( t_{L0} \\\\) and \\\\( L \\\\) for different radii of the coil?\", [\"arxiv_p026\", \"vidore_p084\", \"vidore_p097\"], \"C. \\\\( t_{L0} \\\\) increases as \\\\( L \\\\) increases, but the rate of increase varies with the coil radius.\"]": {
+    "pred": "The provided document contexts do not contain any information regarding \\( t_{L0} \\), \\( L \\), coils, or radii; therefore, no inference can be made about their relationship based on the given text.",
+    "f1": 0.2128,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the change in the Shareholder distributions \\u2013 dividends in 2019 from 2018?\", [\"vidore_p005\", \"vidore_p016\", \"vidore_p107\"], \"2.1 million\"]": {
+    "pred": "10%",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the change in data and analytic services between 2017 and 2019?\", [\"vidore_p054\", \"vidore_p003\", \"vidore_p031\"], \"-4.7 million\"]": {
+    "pred": "$27.4 million",
+    "f1": 0.6667,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What does the figure primarily illustrate?\", [\"vidore_p034\", \"vidore_p043\", \"vidore_p042\"], \"C\"]": {
+    "pred": "Executive Directors' remuneration and shareholdings",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Based on the behavior of the functions in the figure, what is a likely physical context of the graphs?\", [\"arxiv_p029\", \"vidore_p060\", \"arxiv_p014\"], \"C. The patterns are indicative of electron orbital shapes in a hydrogen atom.\"]": {
+    "pred": "Based on the provided document context, the likely physical context of the graphs is **monocular reconstruction** (specifically involving shape, pose, expression, and texture) and **audio-to-expression generation**.",
+    "f1": 0.0976,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What does the dashed line represent in this layered network diagram?\", [\"arxiv_p019\", \"arxiv_p062\", \"vidore_p040\"], \"B) A flow of information between different layers.\"]": {
+    "pred": "The provided document context does not contain a layered network diagram or any mention of a dashed line; therefore, the answer cannot be determined from the text.",
+    "f1": 0.1143,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Based on the data presented in panel d), what is the trend of channel width as the applied magnetic field increases?\", [\"arxiv_p022\", \"vidore_p018\", \"vidore_p105\"], \"B) The channel width decreases linearly with the applied field.\"]": {
+    "pred": "The provided document context does not contain panel d) or any data regarding channel width and applied magnetic fields; therefore, the question cannot be answered using the given text.",
+    "f1": 0.2564,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"In the depicted model architecture, what is the primary role of the \\\"Layerwise Generator\\\" component?\", [\"arxiv_p046\", \"arxiv_p056\", \"vidore_p076\"], \"B. It produces input tensors for each corresponding layer in the AFCLE Teacher and Student.\"]": {
+    "pred": "Based on the provided document context, the primary role of the \"Layerwise Generator\" is not explicitly described; the text only lists it as a component within the \"AFCLE\" architecture alongside \"Teacher\" and \"Student\" layers, without defining its specific function.",
+    "f1": 0.2222,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Based on the data, what can be inferred about the relationship between \\\\( t_{L0} \\\\) and \\\\( L \\\\) for different radii of the coil?\", [\"arxiv_p026\", \"vidore_p084\", \"vidore_p064\"], \"C. \\\\( t_{L0} \\\\) increases as \\\\( L \\\\) increases, but the rate of increase varies with the coil radius.\"]": {
+    "pred": "The provided document does not contain any information regarding \\( t_{L0} \\), \\( L \\), or the radii of a coil; therefore, no inference can be made based on the given context.",
+    "f1": 0.3043,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Which family has a consistent performance close to 100% across both Compound and QBFEval'20 benchmarks?\", [\"arxiv_p052\", \"vidore_p097\", \"vidore_p084\"], \"B) Biere\"]": {
+    "pred": "Balabanov",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"In which year was Total employee expenditure larger?\", [\"vidore_p005\", \"vidore_p076\", \"vidore_p095\"], \"FY19\"]": {
+    "pred": "FY19",
+    "f1": 1.0,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What does the figure primarily illustrate?\", [\"vidore_p042\", \"vidore_p043\", \"vidore_p032\"], \"C\"]": {
+    "pred": "Executive Directors' remuneration and shareholdings.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What does the dashed line represent in this layered network diagram?\", [\"arxiv_p019\", \"vidore_p040\", \"arxiv_p062\"], \"B) A flow of information between different layers.\"]": {
+    "pred": "The provided document context does not contain a layered network diagram or any description of a dashed line; it only includes text describing capital expenditures and a list of components for a feature encoding and network architecture (e.g., Encoder, Decoder, GRU). Therefore, the document does not provide an answer to what a dashed line represents in such a diagram.",
+    "f1": 0.0588,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"If 'S' represents species richness, what can be deduced about the biodiversity of the ecosystem as 'S' increases?\", [\"vidore_p066\", \"vidore_p032\", \"vidore_p016\"], \"C\"]": {
+    "pred": "Based on the provided document context, there is no information regarding species richness ('S') or biodiversity; therefore, no deduction can be made. The text exclusively discusses financial data, including interest income, interest expense, other income/expense, and income tax provisions.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the percentage change in Rest of World in 2019 from 2018?\", [\"vidore_p088\", \"vidore_p114\", \"vidore_p026\"], \"-6.22 percent\"]": {
+    "pred": "The document does not provide the specific sales figures for \"Rest of World\" for 2018 and 2018, making it impossible to calculate the percentage change. The document lists \"Rest of World\" as a category in the 2019 sales table but does not list it as a separate line item in the 2018 sales table (where it is grouped under \"Total foreign countries sales\").",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Based on the data, what can be inferred about the relationship between \\\\( t_{L0} \\\\) and \\\\( L \\\\) for different radii of the coil?\", [\"arxiv_p026\", \"vidore_p064\", \"vidore_p084\"], \"C. \\\\( t_{L0} \\\\) increases as \\\\( L \\\\) increases, but the rate of increase varies with the coil radius.\"]": {
+    "pred": "The provided document contexts do not contain any information regarding \\( t_{L0} \\), \\( L \\), coils, or radii; therefore, no inference can be made based on the given text.",
+    "f1": 0.2273,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the percentage change in Net earnings from operations from 2018 to 2019?\", [\"vidore_p020\", \"vidore_p077\", \"vidore_p011\"], \"109.39 percent\"]": {
+    "pred": "6.66%",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the percentage change in on-net APRU between 2017 and 2018?\", [\"vidore_p066\", \"vidore_p087\", \"vidore_p057\"], \"-5.14 percent\"]": {
+    "pred": "The provided document does not contain information regarding \"on-net APRU\" or any data related to that metric for the years 2017 and 2018; therefore, the percentage change cannot be determined from the context.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What does the figure primarily illustrate?\", [\"vidore_p032\", \"vidore_p042\", \"vidore_p034\"], \"C\"]": {
+    "pred": "A reconciliation of the beginning and ending amount of unrecognized tax benefits.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Based on the data presented in panel d), what is the trend of channel width as the applied magnetic field increases?\", [\"arxiv_p022\", \"vidore_p018\", \"arxiv_p026\"], \"B) The channel width decreases linearly with the applied field.\"]": {
+    "pred": "The provided document context does not contain panel d) or any data regarding channel width and applied magnetic field; therefore, the question cannot be answered using the given text.",
+    "f1": 0.3077,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"If 'S' represents species richness, what can be deduced about the biodiversity of the ecosystem as 'S' increases?\", [\"vidore_p016\", \"vidore_p066\", \"vidore_p032\"], \"C\"]": {
+    "pred": "Based on the provided document, the question cannot be answered as the text contains no information regarding species richness ('S') or ecosystem biodiversity. The document exclusively discusses financial matters, including exchange rates, dividends, interest income/expense, and income tax provisions for SAP SE.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the percentage change in Rest of World in 2019 from 2018?\", [\"vidore_p088\", \"vidore_p114\", \"vidore_p053\"], \"-6.22 percent\"]": {
+    "pred": "Not available in the provided document context.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Based on the data, what can be inferred about the relationship between \\\\( t_{L0} \\\\) and \\\\( L \\\\) for different radii of the coil?\", [\"vidore_p064\", \"vidore_p097\", \"vidore_p084\"], \"C. \\\\( t_{L0} \\\\) increases as \\\\( L \\\\) increases, but the rate of increase varies with the coil radius.\"]": {
+    "pred": "The provided document does not contain any information regarding \\( t_{L0} \\), \\( L \\), or the radii of a coil; therefore, no inference can be made about their relationship.",
+    "f1": 0.3182,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the change in tax credits between 2018 and 2019?\", [\"vidore_p024\", \"vidore_p116\", \"vidore_p087\"], \"9064 thousand\"]": {
+    "pred": "$1,975 thousand (an increase from $23,449 thousand in 2018 to $25,424 thousand in 2019).",
+    "f1": 0.1053,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What is the percentage change in on-net APRU between 2017 and 2018?\", [\"vidore_p066\", \"vidore_p038\", \"vidore_p087\"], \"-5.14 percent\"]": {
+    "pred": "The provided document does not contain information regarding \"on-net APRU,\" so the percentage change cannot be determined from the context.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the change in the percentage to net sales for segment operating income (loss) between 2017 and 2018?\", [\"vidore_p018\", \"vidore_p077\", \"vidore_p087\"], \"6.8 percent\"]": {
+    "pred": "34.1%",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the percentage change in Dividend Paid per Ordinary Share in \\u20ac in 2016 from 2015?\", [\"vidore_p016\", \"vidore_p041\", \"vidore_p048\"], \"8.7 percent\"]": {
+    "pred": "The provided document context does not contain information regarding the percentage change in Dividend Paid per Ordinary Share in \u20ac for the years 2016 and 2015. The available data only covers fiscal years 2017, 2018, and 2019.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"In which year was Total employee expenditure larger?\", [\"vidore_p005\", \"vidore_p034\", \"vidore_p076\"], \"FY19\"]": {
+    "pred": "FY19",
+    "f1": 1.0,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Which year did Bell welcome the industry's highest number of new subscribers across the growth services of retail Internet, IPTV and wireless?\", [\"vidore_p083\", \"vidore_p084\", \"vidore_p007\"], \"2019\"]": {
+    "pred": "2019",
+    "f1": 1.0,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What does the figure primarily illustrate?\", [\"vidore_p034\", \"vidore_p067\", \"vidore_p017\"], \"C\"]": {
+    "pred": "Based on the document context, the figure primarily illustrates **Balance sheet and other data** (including Cash and cash equivalents, Working capital, Total assets, Total long-term obligations, and Total stockholders' equity) as of December 31, 2017, 2016, and 2015, as well as **Stock-based compensation expense data** for the years ended December 31, 2018, 2017, 2016, and 2015.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Which foreign jurisdictions had the greatest effect on the provision for income taxes?\", [\"vidore_p011\", \"vidore_p042\", \"vidore_p066\"], \"China, Mexico\"]": {
+    "pred": "China and Mexico",
+    "f1": 0.8,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Based on the behavior of the functions in the figure, what is a likely physical context of the graphs?\", [\"arxiv_p029\", \"arxiv_p014\", \"vidore_p060\"], \"C. The patterns are indicative of electron orbital shapes in a hydrogen atom.\"]": {
+    "pred": "Audio-to-Expression Generation",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the total amount spent on restructuring expenses across 2018 and 2019?\", [\"vidore_p026\", \"vidore_p020\", \"vidore_p094\"], \"1031 million\"]": {
+    "pred": "$1,071 million",
+    "f1": 0.4,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"If 'S' represents species richness, what can be deduced about the biodiversity of the ecosystem as 'S' increases?\", [\"vidore_p016\", \"vidore_p032\", \"vidore_p066\"], \"C\"]": {
+    "pred": "Based on the provided document context, there is no information regarding species richness ('S') or biodiversity; therefore, no deduction can be made. The text exclusively discusses exchange rates, dividend policies, and tax-related financial data (net operating loss carryforwards, deferred tax assets, unrecognized tax benefits).",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Based on the data, what can be inferred about the relationship between \\\\( t_{L0} \\\\) and \\\\( L \\\\) for different radii of the coil?\", [\"vidore_p084\", \"arxiv_p026\", \"vidore_p097\"], \"C. \\\\( t_{L0} \\\\) increases as \\\\( L \\\\) increases, but the rate of increase varies with the coil radius.\"]": {
+    "pred": "Based on the provided document context, there is no information regarding \\( t_{L0} \\), \\( L \\), or the radii of a coil; therefore, no inference can be made. The text contains details about stock trading prices, company history, and capital stock rights, but does not include the specific data required to answer the question.",
+    "f1": 0.2319,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the change in data and analytic services between 2017 and 2019?\", [\"vidore_p054\", \"vidore_p003\", \"vidore_p117\"], \"-4.7 million\"]": {
+    "pred": "$24.0 million in 2017 and $19.3 million in 2019.",
+    "f1": 0.1429,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Based on the figure, what can be inferred about the location of the observed subject?\", [\"arxiv_p062\", \"arxiv_p026\", \"arxiv_p023\"], \"A\"]": {
+    "pred": "The observed subject is located in the center of the window.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What does the figure primarily illustrate?\", [\"arxiv_p032\", \"arxiv_p065\", \"arxiv_p077\"], \"C\"]": {
+    "pred": "The figure primarily illustrates a model of a breast imaging setup, including components such as the X-ray source, compression paddle, breast support table, detector, and patient body, along with specific distances and angles.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Based on the data presented in panel d), what is the trend of channel width as the applied magnetic field increases?\", [\"vidore_p018\", \"arxiv_p022\", \"arxiv_p026\"], \"B) The channel width decreases linearly with the applied field.\"]": {
+    "pred": "The provided document context does not contain panel d) or any data regarding channel width trends as the applied magnetic field increases; therefore, the question cannot be answered using the given text.",
+    "f1": 0.2857,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"In which year was Total employee expenditure larger?\", [\"vidore_p005\", \"vidore_p013\", \"vidore_p076\"], \"FY19\"]": {
+    "pred": "FY19",
+    "f1": 1.0,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What does the figure primarily illustrate?\", [\"arxiv_p065\", \"arxiv_p018\", \"arxiv_p032\"], \"C\"]": {
+    "pred": "The figure primarily illustrates the Ex-MORA 2mm and JWST F444W data with ADec and ARA coordinates, as well as the D (O) values.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Based on the behavior of the functions in the figure, what is a likely physical context of the graphs?\", [\"arxiv_p003\", \"arxiv_p018\", \"arxiv_p032\"], \"C. The patterns are indicative of electron orbital shapes in a hydrogen atom.\"]": {
+    "pred": "cond-mat",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Based on the data, what can be inferred about the relationship between \\\\( t_{L0} \\\\) and \\\\( L \\\\) for different radii of the coil?\", [\"vidore_p084\", \"vidore_p097\", \"vidore_p064\"], \"C. \\\\( t_{L0} \\\\) increases as \\\\( L \\\\) increases, but the rate of increase varies with the coil radius.\"]": {
+    "pred": "The provided document contains information regarding United Microelectronics Corporation (UMC), its stock structure, trading risks, and corporate history. It does not contain any data, variables, or context related to \\( t_{L0} \\), \\( L \\), coils, or radii. Therefore, no inference can be made about the relationship between these variables based on the given text.",
+    "f1": 0.1449,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"In which year was Total employee expenditure larger?\", [\"vidore_p005\", \"vidore_p034\", \"vidore_p013\"], \"FY19\"]": {
+    "pred": "FY19",
+    "f1": 1.0,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What was the provision for doubtful receivables in 2018?\", [\"vidore_p064\", \"vidore_p019\", \"vidore_p086\"], \"(16,086) thousand\"]": {
+    "pred": "$ (16,086)",
+    "f1": 0.8,
+    "acc": 1.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"What does the figure primarily illustrate?\", [\"arxiv_p065\", \"arxiv_p036\", \"arxiv_p077\"], \"C\"]": {
+    "pred": "The figure primarily illustrates a medical imaging setup involving a Source-center of rotation distance, X-ray source, Compression paddle, Model, Breast support table, Detector, Patient Body, and Source-Detector distance.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"Based on the behavior of the functions in the figure, what is a likely physical context of the graphs?\", [\"arxiv_p003\", \"arxiv_p018\", \"arxiv_p036\"], \"C. The patterns are indicative of electron orbital shapes in a hydrogen atom.\"]": {
+    "pred": "Perturbative and Non-pertative GPDs.",
+    "f1": 0.0,
+    "acc": 0.0
+  },
+  "[\"ctx6k\", \"qwen/qwen3.5-9b\", \"If 'S' represents species richness, what can be deduced about the biodiversity of the ecosystem as 'S' increases?\", [\"vidore_p032\", \"vidore_p016\", \"vidore_p010\"], \"C\"]": {
+    "pred": "Based on the provided document context, there is no information regarding species richness ('S') or biodiversity trends as 'S' increases. The text only discusses tax-effected state and foreign net operating loss carryforwards, valuation allowances, unrecognized tax benefits, and exchange rates/dividend policies for SAP SE. Therefore, the question cannot be answered using the given context.",
+    "f1": 0.0,
+    "acc": 0.0
+  }
+}

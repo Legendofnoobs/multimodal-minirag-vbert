@@ -1,0 +1,82 @@
+{
+  "minirag_only": {
+    "Recall@1_95CI": [
+      0.41,
+      0.5267
+    ],
+    "Recall@5_95CI": [
+      0.6767,
+      0.7833
+    ]
+  },
+  "modernvbert_only": {
+    "Recall@1_95CI": [
+      0.67,
+      0.7733
+    ],
+    "Recall@5_95CI": [
+      0.84,
+      0.9101
+    ]
+  },
+  "naive_rrf": {
+    "Recall@1_95CI": [
+      0.5333,
+      0.6433
+    ],
+    "Recall@5_95CI": [
+      0.83,
+      0.9033
+    ]
+  },
+  "plus_visual_graph": {
+    "Recall@1_95CI": [
+      0.5132,
+      0.6233
+    ],
+    "Recall@5_95CI": [
+      0.72,
+      0.8167
+    ]
+  },
+  "plus_adaptive_gate": {
+    "Recall@1_95CI": [
+      0.5867,
+      0.6967
+    ],
+    "Recall@5_95CI": [
+      0.82,
+      0.8967
+    ]
+  },
+  "plus_logreg_gate": {
+    "Recall@1_95CI": [
+      0.5533,
+      0.6667
+    ],
+    "Recall@5_95CI": [
+      0.7733,
+      0.8567
+    ]
+  },
+  "full_system_2x": {
+    "Recall@1_95CI": [
+      0.5933,
+      0.7033
+    ],
+    "Recall@5_95CI": [
+      0.81,
+      0.89
+    ]
+  },
+  "full_system_4x": {
+    "Recall@1_95CI": [
+      0.5767,
+      0.6867
+    ],
+    "Recall@5_95CI": [
+      0.8166,
+      0.89
+    ]
+  }
+}

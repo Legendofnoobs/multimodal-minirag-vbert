@@ -1,0 +1,1258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Multimodal MiniRAG + ModernVBERT</title>
+  <style>
+    :root {
+      --bg: #141415;
+      --surface: #19191b;
+      --raised: #232325;
+      --border: rgba(237, 237, 237, 0.08);
+      --border-strong: rgba(237, 237, 237, 0.14);
+      --text: #ededed;
+      --text-secondary: #a1a1a6;
+      --text-muted: #85858b;
+      --accent: #5ba4cf;
+      --positive: #4cc38a;
+      --negative: #e5484d;
+      --warning: #d9a05b;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+      --r-sm: 6px;
+      --r-md: 8px;
+      --r-lg: 12px;
+      --r-xl: 16px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      font-size: 14px;
+      line-height: 1.5;
+      background-color: var(--bg);
+      color: var(--text);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    button:focus-visible,
+    select:focus-visible,
+    textarea:focus-visible,
+    input:focus-visible,
+    th.sortable:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .container {
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 24px 32px 64px;
+    }
+
+    @media (max-width: 720px) {
+      .container { padding: 16px 16px 48px; }
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      padding-bottom: 20px;
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 28px;
+      line-height: 1.15;
+      font-weight: 500;
+      letter-spacing: -0.01em;
+      color: var(--text);
+    }
+
+    .subtitle {
+      margin: 4px 0 0;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .status-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 16px;
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--text-secondary);
+    }
+
+    .status-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      white-space: nowrap;
+    }
+
+    .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--text-muted);
+      flex-shrink: 0;
+    }
+
+    .dot.ok { background: var(--positive); }
+    .dot.warn { background: var(--warning); }
+    .dot.info { background: var(--accent); }
+
+    .tabs {
+      display: inline-flex;
+      gap: 4px;
+      padding: 4px;
+      margin-bottom: 24px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+
+    .tab-btn {
+      height: 32px;
+      padding: 0 16px;
+      border: 1px solid transparent;
+      border-radius: var(--r-sm);
+      background: transparent;
+      color: var(--text-secondary);
+      font-family: var(--sans);
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background-color 140ms var(--ease), color 140ms var(--ease), border-color 140ms var(--ease);
+    }
+
+    .tab-btn:hover { color: var(--text); }
+
+    .tab-btn.active {
+      background: var(--raised);
+      border-color: var(--border);
+      color: var(--text);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    }
+
+    .panel { display: none; }
+    .panel.active { display: block; }
+
+    /* KPI stat row: pure numbers, quiet hairline cards */
+    .kpis {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    @media (max-width: 960px) { .kpis { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 520px) { .kpis { grid-template-columns: 1fr; } }
+
+    .kpi {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--r-lg);
+      padding: 20px;
+    }
+
+    .kpi .label {
+      font-size: 12px;
+      font-weight: 400;
+      color: var(--text-muted);
+    }
+
+    .kpi .value {
+      margin-top: 8px;
+      font-family: var(--mono);
+      font-size: 28px;
+      line-height: 1.1;
+      font-weight: 500;
+      font-variant-numeric: tabular-nums;
+      color: var(--text);
+    }
+
+    .kpi .note {
+      margin-top: 8px;
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--text-secondary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--r-lg);
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+
+    .card-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .card h2 {
+      margin: 0;
+      font-size: 15px;
+      line-height: 1.3;
+      font-weight: 500;
+      color: var(--text);
+    }
+
+    .card-meta {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* Split grid for varied rhythm below main ablation table */
+    .split-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+      gap: 20px;
+      align-items: start;
+      margin-bottom: 20px;
+    }
+
+    .split-row .card { margin-bottom: 0; min-width: 0; }
+    @media (max-width: 1200px) { .split-row { grid-template-columns: minmax(0, 1fr); } }
+
+    .table-wrap { overflow-x: auto; min-width: 0; max-width: 100%; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    th, td {
+      padding: 12px 12px;
+      border-bottom: 1px solid var(--border);
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    th:first-child, td:first-child {
+      text-align: left;
+      padding-left: 4px;
+    }
+
+    th:last-child, td:last-child { padding-right: 4px; }
+
+    td:first-child {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    td {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--text-secondary);
+    }
+
+    th {
+      font-family: var(--sans);
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-muted);
+      border-bottom: 1px solid var(--border-strong);
+      user-select: none;
+    }
+
+    th.sortable {
+      cursor: pointer;
+      transition: color 120ms var(--ease);
+    }
+
+    th.sortable:hover { color: var(--text); }
+
+    th.sortable .sort-arrow {
+      margin-left: 4px;
+      color: var(--text-muted);
+      opacity: 0.6;
+      font-size: 10px;
+    }
+
+    th.sortable.sorted { color: var(--text); }
+    th.sortable.sorted .sort-arrow { color: var(--accent); opacity: 1; }
+
+    tbody tr { transition: background-color 120ms var(--ease); }
+    tbody tr:hover td { background: rgba(237, 237, 237, 0.03); }
+    tbody tr:last-child td { border-bottom: none; }
+
+    td.best {
+      color: var(--positive);
+      font-weight: 500;
+    }
+
+    td.bar-cell {
+      position: relative;
+      min-width: 96px;
+      padding-bottom: 16px;
+    }
+
+    .micro-bar {
+      position: absolute;
+      left: 8px;
+      right: 8px;
+      bottom: 6px;
+      height: 2px;
+      background: rgba(237, 237, 237, 0.08);
+      border-radius: 2px;
+      overflow: hidden;
+    }
+
+    .micro-bar > span {
+      display: block;
+      height: 100%;
+      background: var(--text-muted);
+      border-radius: 2px;
+    }
+
+    td.best.bar-cell .micro-bar > span { background: var(--positive); }
+
+    /* Plots: primary wide chart + two supporting charts */
+    .plots-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    @media (max-width: 1080px) { .plots-grid { grid-template-columns: 1fr; } }
+
+    .plot-box {
+      background: var(--raised);
+      border: 1px solid var(--border);
+      border-radius: var(--r-md);
+      overflow: hidden;
+      cursor: pointer;
+      transition: border-color 140ms var(--ease);
+    }
+
+    .plot-box:hover { border-color: var(--border-strong); }
+
+    .plot-box img {
+      width: 100%;
+      display: block;
+      background: #ffffff;
+    }
+
+    .plot-box .cap {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 12px;
+      font-size: 12px;
+      color: var(--text-secondary);
+    }
+
+    .plot-box .cap .action {
+      font-family: var(--mono);
+      color: var(--text-muted);
+      flex-shrink: 0;
+    }
+
+    .limitation-note {
+      padding: 16px 20px;
+      border-radius: var(--r-lg);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-secondary);
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    .limitation-note strong {
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    code {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--text);
+      background: var(--raised);
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+
+    /* Filter chips: quiet segments */
+    .cat-filter {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+    }
+
+    .chip {
+      height: 28px;
+      padding: 0 12px;
+      border-radius: var(--r-sm);
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text-secondary);
+      font-family: var(--mono);
+      font-size: 12px;
+      cursor: pointer;
+      transition: background-color 120ms var(--ease), color 120ms var(--ease), border-color 120ms var(--ease);
+    }
+
+    .chip:hover { color: var(--text); border-color: var(--border-strong); }
+
+    .chip.active {
+      background: var(--raised);
+      border-color: var(--border-strong);
+      color: var(--text);
+    }
+
+    /* Playground */
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 20px;
+      margin-bottom: 16px;
+      align-items: end;
+    }
+
+    .variant-row {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      gap: 8px;
+      align-items: end;
+    }
+
+    @media (max-width: 900px) {
+      .form-grid { grid-template-columns: 1fr; }
+      .variant-row { grid-template-columns: 1fr; }
+    }
+
+    .field-label {
+      display: block;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+
+    select, textarea {
+      width: 100%;
+      padding: 8px 12px;
+      border-radius: var(--r-md);
+      border: 1px solid var(--border-strong);
+      background: var(--raised);
+      color: var(--text);
+      font-family: var(--sans);
+      font-size: 14px;
+      transition: border-color 120ms var(--ease);
+    }
+
+    select { height: 40px; }
+    textarea { min-height: 76px; resize: vertical; line-height: 1.5; }
+    select:hover, textarea:hover { border-color: rgba(237, 237, 237, 0.24); }
+
+    .btn-swap {
+      height: 40px;
+      padding: 0 12px;
+      border-radius: var(--r-md);
+      border: 1px solid var(--border-strong);
+      background: var(--raised);
+      color: var(--text-secondary);
+      font-family: var(--sans);
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: color 120ms var(--ease), border-color 120ms var(--ease), transform 100ms var(--ease);
+    }
+
+    .btn-swap:hover { color: var(--text); border-color: rgba(237, 237, 237, 0.24); }
+    .btn-swap:active { transform: scale(0.98); }
+
+    .controls-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+
+    .check-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0;
+      cursor: pointer;
+      color: var(--text-secondary);
+      font-size: 13px;
+    }
+
+    .check-label input { accent-color: var(--accent); width: 16px; height: 16px; margin: 0; }
+
+    /* Off-white primary button on dark graphite per unslop tokens */
+    .btn-primary {
+      height: 40px;
+      padding: 0 20px;
+      border-radius: var(--r-md);
+      border: 1px solid transparent;
+      background: var(--text);
+      color: var(--bg);
+      font-family: var(--sans);
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: opacity 120ms var(--ease), transform 100ms var(--ease);
+    }
+
+    .btn-primary:hover { opacity: 0.9; }
+    .btn-primary:active { transform: scale(0.98); }
+    .btn-primary:disabled { opacity: 0.45; cursor: wait; }
+
+    .status-msg {
+      margin-top: 12px;
+      font-size: 12px;
+      color: var(--text-muted);
+      min-height: 16px;
+    }
+
+    .compare-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .compare-grid.two {
+      grid-template-columns: 1fr 1fr;
+      align-items: start;
+    }
+
+    @media (max-width: 1024px) { .compare-grid.two { grid-template-columns: 1fr; } }
+
+    .res-stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 12px 0 16px;
+    }
+
+    .stat-tag {
+      padding: 4px 8px;
+      border-radius: var(--r-sm);
+      border: 1px solid var(--border);
+      background: var(--raised);
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--text-secondary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .stat-tag strong { color: var(--text); font-weight: 500; }
+    .stat-tag.good { border-color: rgba(76, 195, 138, 0.35); color: var(--positive); }
+    .stat-tag.bad { border-color: rgba(229, 72, 77, 0.35); color: var(--negative); }
+    .stat-tag.skip { border-color: rgba(91, 164, 207, 0.4); color: var(--accent); }
+    .stat-tag.delta { border-color: var(--border-strong); color: var(--text); }
+
+    .gen-box {
+      padding: 16px;
+      margin-bottom: 16px;
+      border-radius: var(--r-md);
+      border: 1px solid var(--border);
+      background: var(--raised);
+    }
+
+    .gen-box .meta {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .gen-box .meta strong { color: var(--text-secondary); font-weight: 500; }
+
+    .gen-box .ans {
+      margin: 8px 0;
+      font-size: 15px;
+      line-height: 1.5;
+      color: var(--text);
+    }
+
+    .verdict-ok { color: var(--positive); }
+    .verdict-no { color: var(--negative); }
+
+    .hit-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(176px, 1fr));
+      gap: 12px;
+    }
+
+    .hit-card {
+      background: var(--raised);
+      border: 1px solid var(--border);
+      border-radius: var(--r-md);
+      overflow: hidden;
+      cursor: pointer;
+      transition: border-color 140ms var(--ease);
+    }
+
+    .hit-card:hover { border-color: var(--border-strong); }
+    .hit-card.relevant { border-color: var(--positive); }
+
+    .hit-card img {
+      width: 100%;
+      height: 184px;
+      object-fit: cover;
+      display: block;
+      background: #ffffff;
+    }
+
+    .hit-card .info {
+      padding: 8px 12px 12px;
+      font-size: 12px;
+    }
+
+    .hit-card .top {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      font-family: var(--mono);
+      font-variant-numeric: tabular-nums;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+
+    .hit-card .gt-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 4px;
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--positive);
+    }
+
+    .hit-card .snip {
+      color: var(--text-muted);
+      font-size: 12px;
+      line-height: 1.4;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    /* Lightbox modal */
+    .modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      padding: 24px;
+      background: rgba(10, 10, 11, 0.9);
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal.open { display: flex; }
+
+    .modal-content {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      max-width: 94vw;
+      max-height: 92vh;
+    }
+
+    .modal-content img {
+      max-width: 92vw;
+      max-height: 82vh;
+      border-radius: var(--r-md);
+      background: #ffffff;
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
+    }
+
+    .modal-caption {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      width: 100%;
+      max-width: 92vw;
+      padding: 12px 16px;
+      border-radius: var(--r-md);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--text);
+    }
+
+    .modal-caption .hint {
+      color: var(--text-muted);
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .kbd {
+      padding: 2px 6px;
+      border-radius: 4px;
+      border: 1px solid var(--border-strong);
+      background: var(--raised);
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--text-secondary);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>Multimodal MiniRAG + ModernVBERT</h1>
+        <p class="subtitle">Document retrieval ablation results and live query evaluation</p>
+      </div>
+      <div class="status-row" id="headerStatus"></div>
+    </header>
+
+    <div class="tabs" role="tablist">
+      <button class="tab-btn active" role="tab" onclick="switchTab('results', this)">Results</button>
+      <button class="tab-btn" role="tab" onclick="switchTab('playground', this)">Pipeline tester</button>
+    </div>
+
+    <!-- RESULTS TAB -->
+    <section id="tab-results" class="panel active">
+      <div class="kpis" id="kpiRow"></div>
+
+      <div class="card">
+        <div class="card-head">
+          <h2>Ablation summary</h2>
+          <span class="card-meta">Click any column header to sort</span>
+        </div>
+        <div class="table-wrap"><table id="ablationTable"></table></div>
+      </div>
+
+      <div class="split-row">
+        <div class="card">
+          <div class="card-head">
+            <h2>Breakdown by query category</h2>
+            <div class="cat-filter" id="catFilters"></div>
+          </div>
+          <div class="table-wrap"><table id="categoryTable"></table></div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <h2>Token pooling storage</h2>
+            <span class="card-meta">Option 3</span>
+          </div>
+          <div class="table-wrap"><table id="poolingTable"></table></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <h2>Evaluation plots</h2>
+          <span class="card-meta">Select any figure to expand</span>
+        </div>
+        <div class="plots-grid">
+          <div class="plot-box" onclick="openImg('/plots/recall_vs_latency.png', 'Recall@5 vs mean total retrieval latency (ms/query)')">
+            <img src="/plots/recall_vs_latency.png" alt="Recall@5 vs mean total retrieval latency" />
+            <div class="cap"><span>Recall@5 vs latency</span><span class="action">Expand</span></div>
+          </div>
+          <div class="plot-box" onclick="openImg('/plots/storage_vs_recall.png', 'Visual index storage (MB) vs Recall@5')">
+            <img src="/plots/storage_vs_recall.png" alt="Visual index storage vs Recall@5" />
+            <div class="cap"><span>Storage (MB) vs Recall@5</span><span class="action">Expand</span></div>
+          </div>
+          <div class="plot-box" onclick="openImg('/plots/category_breakdown.png', 'Recall@5 by query category across variants')">
+            <img src="/plots/category_breakdown.png" alt="Recall@5 by query category" />
+            <div class="cap"><span>Category breakdown</span><span class="action">Expand</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="limitation-note">
+        <strong>Methodological notes.</strong>
+        <code>minirag_only</code> runs in <code>minirag_inspired_hybrid (bm25+graph+chunk_dense)</code> mode rather than official <code>HKUDS/MiniRAG</code> LLM entity extraction.
+        <code>adjacent_edges=0</code> because <code>tatdqa_0.parquet</code> contains one sampled page per PDF hash, so multi-page &plusmn;1 continuity is not exercised on this split.
+        TAT-DQA skews numerical and financial (148 of 160 queries are <code>table_chart</code> or <code>multi_hop</code>; <code>text_only</code> has n=12), which keeps the safe gate skip rate at 1.9% to 2.5%.
+      </div>
+    </section>
+
+    <!-- PLAYGROUND TAB -->
+    <section id="tab-playground" class="panel">
+      <div class="card">
+        <div class="card-head">
+          <h2>Pipeline tester</h2>
+          <span class="card-meta">Side-by-side retrieval and generation</span>
+        </div>
+
+        <div class="form-grid">
+          <div>
+            <span class="field-label">Category filter</span>
+            <div class="cat-filter" id="sampleCatFilters" style="margin-bottom:12px;"></div>
+            <label class="field-label" for="sampleSelect">Benchmark question</label>
+            <select id="sampleSelect"></select>
+          </div>
+          <div class="variant-row">
+            <div>
+              <label class="field-label" for="variantSelect">Primary variant</label>
+              <select id="variantSelect"></select>
+            </div>
+            <button type="button" class="btn-swap" onclick="swapVariants()" title="Swap primary and comparison variants">Swap</button>
+            <div>
+              <label class="field-label" for="compareSelect">Compare against</label>
+              <select id="compareSelect"><option value="">None</option></select>
+            </div>
+          </div>
+        </div>
+
+        <label class="field-label" for="queryInput">Query</label>
+        <textarea id="queryInput" placeholder="Ask a question about the indexed pages"></textarea>
+
+        <div class="controls-row">
+          <label class="check-label">
+            <input type="checkbox" id="genToggle" checked />
+            Generate answer and judge via <code id="genModelLabel">LM Studio</code>
+          </label>
+          <button class="btn-primary" id="runBtn" onclick="runQuery()">Run pipeline</button>
+        </div>
+        <div class="status-msg" id="statusMsg"></div>
+      </div>
+
+      <div id="resultsContainer" class="compare-grid"></div>
+    </section>
+  </div>
+
+  <div class="modal" id="imgModal" onclick="handleModalBackdrop(event)">
+    <div class="modal-content">
+      <img id="modalImg" src="" alt="Preview" />
+      <div class="modal-caption">
+        <span id="modalCaptionText"></span>
+        <span class="hint"><span class="kbd">Esc</span> or click outside to close</span>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let ABLATION_ROWS = [];
+    let ABLATION_SORT = { col: null, dir: "desc" };
+    let ALL_CATEGORIES = [];
+    let ALL_QUERIES = [];
+    let FILTERED_QUERIES = [];
+    let ACTIVE_CAT = "all";
+    let ACTIVE_SAMPLE_CAT = "all";
+
+    function esc(s) {
+      return String(s ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function switchTab(name, btn) {
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+      document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
+      btn.classList.add("active");
+      document.getElementById("tab-" + name).classList.add("active");
+    }
+
+    function fmt(v) {
+      if (v === null || v === undefined || v === "N/A") return "N/A";
+      if (typeof v === "number") return Number.isInteger(v) ? String(v) : v.toFixed(4);
+      return esc(v);
+    }
+
+    function sortAblationBy(col) {
+      if (ABLATION_SORT.col === col) {
+        ABLATION_SORT.dir = ABLATION_SORT.dir === "asc" ? "desc" : "asc";
+      } else {
+        ABLATION_SORT.col = col;
+        const minFirst = new Set(["Total_Latency_ms", "Text_Score_ms", "Visual_Encode_Score_ms", "Visual_Index_MB", "variant"]);
+        ABLATION_SORT.dir = minFirst.has(col) ? "asc" : "desc";
+      }
+      renderAblation();
+    }
+
+    function renderAblation() {
+      const baseRows = ABLATION_ROWS;
+      if (!baseRows.length) return;
+      const cols = Object.keys(baseRows[0]);
+      const maxCols = new Set(["Recall@1", "Recall@5", "MRR@10", "NDCG@10", "Token_F1", "LLM_Judge_Acc", "Skip_Rate_%"]);
+      const minCols = new Set(["Total_Latency_ms", "Text_Score_ms", "Visual_Encode_Score_ms", "Latency_ms"]);
+      const barCols = new Set(["Recall@1", "Recall@5"]);
+      const best = {};
+      cols.forEach(c => {
+        const nums = baseRows.map(r => r[c]).filter(x => typeof x === "number");
+        if (!nums.length) return;
+        if (maxCols.has(c)) best[c] = Math.max(...nums);
+        if (minCols.has(c)) best[c] = Math.min(...nums);
+      });
+
+      const rows = [...baseRows];
+      if (ABLATION_SORT.col) {
+        const c = ABLATION_SORT.col;
+        const mult = ABLATION_SORT.dir === "asc" ? 1 : -1;
+        rows.sort((a, b) => {
+          const va = a[c], vb = b[c];
+          if (typeof va === "number" && typeof vb === "number") return (va - vb) * mult;
+          return String(va ?? "").localeCompare(String(vb ?? "")) * mult;
+        });
+      }
+
+      const thead = "<thead><tr>" + cols.map(c => {
+        const isSorted = ABLATION_SORT.col === c;
+        const arrow = isSorted ? (ABLATION_SORT.dir === "asc" ? "&#9650;" : "&#9660;") : "";
+        return `<th class="sortable ${isSorted ? "sorted" : ""}" tabindex="0" data-col="${esc(c)}">${esc(c)}<span class="sort-arrow">${arrow}</span></th>`;
+      }).join("") + "</tr></thead>";
+
+      const tbody = "<tbody>" + rows.map(r => "<tr>" + cols.map(c => {
+        const val = r[c];
+        const isBest = typeof val === "number" && best[c] !== undefined && Math.abs(val - best[c]) < 1e-9;
+        if (barCols.has(c) && typeof val === "number") {
+          const pct = Math.max(0, Math.min(100, val * 100));
+          return `<td class="bar-cell ${isBest ? "best" : ""}">${fmt(val)}<div class="micro-bar"><span style="width:${pct.toFixed(1)}%"></span></div></td>`;
+        }
+        return `<td class="${isBest ? "best" : ""}">${fmt(val)}</td>`;
+      }).join("") + "</tr>").join("") + "</tbody>";
+
+      const tbl = document.getElementById("ablationTable");
+      tbl.innerHTML = thead + tbody;
+      tbl.querySelectorAll("th.sortable").forEach(th => {
+        th.onclick = () => sortAblationBy(th.dataset.col);
+        th.onkeydown = (e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            sortAblationBy(th.dataset.col);
+          }
+        };
+      });
+    }
+
+    function renderCategories() {
+      const filtered = ACTIVE_CAT === "all" ? ALL_CATEGORIES : ALL_CATEGORIES.filter(r => r.category === ACTIVE_CAT);
+      const cols = Object.keys(filtered[0] || {});
+      document.getElementById("categoryTable").innerHTML =
+        "<thead><tr>" + cols.map(c => `<th>${esc(c)}</th>`).join("") + "</tr></thead><tbody>" +
+        filtered.map(r => "<tr>" + cols.map(c => `<td>${fmt(r[c])}</td>`).join("") + "</tr>").join("") +
+        "</tbody>";
+    }
+
+    function renderPooling(pooling) {
+      const keys = Object.keys(pooling || {});
+      if (!keys.length) return;
+      document.getElementById("poolingTable").innerHTML =
+        "<thead><tr><th>Factor</th><th>Pages</th><th>Vectors/page</th><th>Size (MB)</th><th>Peak RSS</th></tr></thead><tbody>" +
+        keys.map(k => {
+          const p = pooling[k];
+          return `<tr><td>${esc(k)}</td><td>${esc(p.num_pages)}</td><td>${esc(p.avg_vectors_per_page)}</td><td>${esc(p.size_mb)}</td><td>${esc(p.peak_rss_mb)}</td></tr>`;
+        }).join("") + "</tbody>";
+    }
+
+    function renderSampleDropdown() {
+      FILTERED_QUERIES = ACTIVE_SAMPLE_CAT === "all"
+        ? ALL_QUERIES
+        : ALL_QUERIES.filter(q => q.category === ACTIVE_SAMPLE_CAT);
+      const ss = document.getElementById("sampleSelect");
+      ss.innerHTML = "";
+      ss.add(new Option("Custom question", ""));
+      FILTERED_QUERIES.forEach((q, idx) => {
+        const label = `[${q.category}] ${q.id}: ${q.query.slice(0, 72)}`;
+        ss.add(new Option(label, String(idx)));
+      });
+      if (FILTERED_QUERIES.length) {
+        ss.value = "0";
+        document.getElementById("queryInput").value = FILTERED_QUERIES[0].query;
+      }
+    }
+
+    function swapVariants() {
+      const vs = document.getElementById("variantSelect");
+      const cs = document.getElementById("compareSelect");
+      if (!cs.value) return;
+      const tmp = vs.value;
+      vs.value = cs.value;
+      cs.value = tmp;
+    }
+
+    async function loadDashboard() {
+      const res = await fetch("/api/results");
+      const data = await res.json();
+
+      const lm = data.lm_studio || {};
+      const chatLabel = lm.chat_model ? esc(lm.chat_model) : "LM Studio";
+      const pipeReady = Boolean(data.pipeline_loaded);
+      document.getElementById("genModelLabel").textContent = lm.chat_model || "LM Studio";
+      document.getElementById("headerStatus").innerHTML = [
+        `<span class="status-item">${esc(data.num_pages)} pages &middot; ${esc(data.num_queries)} queries</span>`,
+        `<span class="status-item"><span class="dot ${lm.online ? "ok" : "warn"}"></span>${lm.online ? "LM Studio: " + chatLabel : "LM Studio offline"}</span>`,
+        `<span class="status-item"><span class="dot ${pipeReady ? "ok" : "info"}"></span>Pipeline: ${pipeReady ? "Ready" : "Lazy-load"}</span>`,
+      ].join("");
+
+      ABLATION_ROWS = data.summary || [];
+      if (ABLATION_ROWS.length) {
+        const vb = ABLATION_ROWS.find(r => r.variant === "modernvbert_only") || ABLATION_ROWS[0];
+        const rrf = ABLATION_ROWS.find(r => r.variant === "naive_rrf");
+        const f4 = ABLATION_ROWS.find(r => r.variant === "full_system_4x") || ABLATION_ROWS[ABLATION_ROWS.length - 1];
+        const vbLat = vb.Total_Latency_ms ?? vb.Latency_ms;
+        const f4Lat = f4.Total_Latency_ms ?? f4.Latency_ms;
+        const rrfLat = rrf ? (rrf.Total_Latency_ms ?? rrf.Latency_ms) : null;
+        const r1DeltaRrf = rrf ? ((f4["Recall@1"] - rrf["Recall@1"]) * 100).toFixed(1) : null;
+        const rrfFasterPct = rrfLat && f4Lat ? (((rrfLat - f4Lat) / rrfLat) * 100).toFixed(1) : null;
+        const compress = vb.Visual_Index_MB && f4.Visual_Index_MB ? (vb.Visual_Index_MB / f4.Visual_Index_MB).toFixed(1) : "-";
+        const vsVbPct = vbLat && f4Lat ? (((vbLat - f4Lat) / vbLat) * 100).toFixed(1) + "% faster vs 1x" : "-";
+
+        document.getElementById("kpiRow").innerHTML = `
+          <div class="kpi">
+            <div class="label">Best Recall@1</div>
+            <div class="value">${(vb["Recall@1"] * 100).toFixed(1)}%</div>
+            <div class="note">modernvbert_only ${esc(vb["R@1_95CI"] || "")}</div>
+          </div>
+          <div class="kpi">
+            <div class="label">Full (4x) vs naive_rrf</div>
+            <div class="value">${r1DeltaRrf !== null ? (Number(r1DeltaRrf) >= 0 ? "+" : "") + r1DeltaRrf + " pts" : "-"}</div>
+            <div class="note">${rrfFasterPct !== null ? rrfFasterPct + "% faster" : "-"} &middot; R@1 ${fmt(f4["Recall@1"])} vs ${rrf ? fmt(rrf["Recall@1"]) : "-"}</div>
+          </div>
+          <div class="kpi">
+            <div class="label">Latency vs modernvbert_only</div>
+            <div class="value">${esc(f4Lat)} ms</div>
+            <div class="note">${esc(vbLat)} ms &rarr; ${esc(f4Lat)} ms (${esc(vsVbPct)})</div>
+          </div>
+          <div class="kpi">
+            <div class="label">Index compression</div>
+            <div class="value">${esc(compress)}&times;</div>
+            <div class="note">${esc(vb.Visual_Index_MB)} MB &rarr; ${esc(f4.Visual_Index_MB)} MB</div>
+          </div>
+        `;
+        renderAblation();
+      }
+
+      ALL_CATEGORIES = data.categories || [];
+      const cats = ["all", ...new Set(ALL_CATEGORIES.map(r => r.category))];
+      const filterEl = document.getElementById("catFilters");
+      filterEl.innerHTML = cats.map(c => `<button class="chip ${c === "all" ? "active" : ""}" data-cat="${esc(c)}">${esc(c)}</button>`).join("");
+      filterEl.querySelectorAll(".chip").forEach(ch => {
+        ch.onclick = () => {
+          filterEl.querySelectorAll(".chip").forEach(x => x.classList.remove("active"));
+          ch.classList.add("active");
+          ACTIVE_CAT = ch.dataset.cat;
+          renderCategories();
+        };
+      });
+      renderCategories();
+      renderPooling(data.pooling);
+
+      const variants = data.variants || [];
+      const vs = document.getElementById("variantSelect");
+      const cs = document.getElementById("compareSelect");
+      variants.forEach(v => {
+        vs.add(new Option(v, v, false, v === "full_system_4x"));
+        cs.add(new Option(v, v, false, v === "modernvbert_only"));
+      });
+
+      const qres = await fetch("/api/queries");
+      ALL_QUERIES = await qres.json();
+      const sampleCats = ["all", "text_only", "table_chart", "multi_hop"];
+      const sampleFilterEl = document.getElementById("sampleCatFilters");
+      sampleFilterEl.innerHTML = sampleCats.map(c => `<button class="chip ${c === "all" ? "active" : ""}" data-cat="${esc(c)}">${esc(c)}</button>`).join("");
+      sampleFilterEl.querySelectorAll(".chip").forEach(ch => {
+        ch.onclick = () => {
+          sampleFilterEl.querySelectorAll(".chip").forEach(x => x.classList.remove("active"));
+          ch.classList.add("active");
+          ACTIVE_SAMPLE_CAT = ch.dataset.cat;
+          renderSampleDropdown();
+        };
+      });
+      const ss = document.getElementById("sampleSelect");
+      ss.onchange = () => {
+        if (ss.value === "") return;
+        const chosen = FILTERED_QUERIES[Number(ss.value)];
+        if (chosen) document.getElementById("queryInput").value = chosen.query;
+      };
+      renderSampleDropdown();
+    }
+
+    function openImg(url, caption) {
+      document.getElementById("modalImg").src = url;
+      document.getElementById("modalCaptionText").textContent = caption || "";
+      document.getElementById("imgModal").classList.add("open");
+    }
+
+    function closeModal() {
+      document.getElementById("imgModal").classList.remove("open");
+    }
+
+    function handleModalBackdrop(event) {
+      if (event.target.id === "imgModal") closeModal();
+    }
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") closeModal();
+    });
+
+    function buildDeltaTags(run, other) {
+      if (!other) return "";
+      const pLat = run.total_latency_ms ?? run.latency_ms ?? 0;
+      const oLat = other.total_latency_ms ?? other.latency_ms ?? 0;
+      const dLat = pLat - oLat;
+      const dLatCls = dLat < -0.05 ? "good" : (dLat > 0.05 ? "bad" : "");
+      const dAlpha = (run.alpha ?? 0) - (other.alpha ?? 0);
+
+      const out = [
+        `<span class="stat-tag delta ${dLatCls}">&Delta; Latency <strong>${dLat >= 0 ? "+" : ""}${dLat.toFixed(2)} ms</strong></span>`,
+        `<span class="stat-tag delta">&Delta; &alpha;(q) <strong>${dAlpha >= 0 ? "+" : ""}${dAlpha.toFixed(3)}</strong></span>`,
+      ];
+
+      const pm = run.metrics || {};
+      const om = other.metrics || {};
+      if (pm.recall_at_1 !== undefined && om.recall_at_1 !== undefined) {
+        const dHit = pm.recall_at_1 - om.recall_at_1;
+        const hitLabel = dHit > 0 ? "+1 hit@1" : (dHit < 0 ? "-1 hit@1" : "Same @1");
+        const hitCls = dHit > 0 ? "good" : (dHit < 0 ? "bad" : "");
+        out.push(`<span class="stat-tag delta ${hitCls}">vs ${esc(other.variant)}: <strong>${hitLabel}</strong></span>`);
+      }
+      return out.join("");
+    }
+
+    function renderRunCard(run, compareOther) {
+      const m = run.metrics || {};
+      const g = run.generation || {};
+      const hit1 = m.recall_at_1 === 1;
+      const hit5 = m.recall_at_5 === 1;
+
+      const tags = [
+        `<span class="stat-tag"><strong>${esc(run.total_latency_ms ?? run.latency_ms)} ms</strong> total</span>`,
+        run.text_score_ms !== undefined ? `<span class="stat-tag"><strong>${esc(run.text_score_ms)} ms</strong> text</span>` : "",
+        run.query_encode_ms > 0 ? `<span class="stat-tag"><strong>${esc(run.query_encode_ms)} ms</strong> q-enc</span>` : "",
+        `<span class="stat-tag ${run.visual_skipped ? "skip" : ""}">${run.visual_skipped ? "Visual skipped" : esc(run.num_visual_candidates) + " candidates"}</span>`,
+        `<span class="stat-tag">&alpha;(q) <strong>${esc(run.alpha)}</strong></span>`,
+        m.recall_at_1 !== undefined ? `<span class="stat-tag ${hit1 ? "good" : (hit5 ? "" : "bad")}"><strong>${hit1 ? "Hit @1" : (hit5 ? "Hit @5" : "Miss @5")}</strong></span>` : "",
+        m.mrr_at_10 !== undefined ? `<span class="stat-tag">MRR@10 <strong>${esc(m.mrr_at_10)}</strong></span>` : "",
+        buildDeltaTags(run, compareOther),
+      ].filter(Boolean).join("");
+
+      let genHtml = "";
+      if (g.enabled) {
+        if (g.error) {
+          genHtml = `<div class="gen-box"><div class="meta verdict-no">Generation error: ${esc(g.error)}</div></div>`;
+        } else {
+          const judgeHtml = g.judge_acc === null
+            ? ""
+            : ` &middot; <span class="${g.judge_acc === 1 ? "verdict-ok" : "verdict-no"}">Judge: ${g.judge_acc === 1 ? "Yes" : "No"}</span>`;
+          genHtml = `
+            <div class="gen-box">
+              <div class="meta">Generated answer (${esc(g.gen_ms)} ms)${run.gold_answer ? ` &middot; Gold: <strong>${esc(run.gold_answer)}</strong>` : ""}</div>
+              <div class="ans">${esc(g.answer || "(empty)")}</div>
+              <div class="meta">${g.token_f1 !== null ? `Token F1: <strong>${esc(g.token_f1)}</strong>` : ""}${judgeHtml}</div>
+            </div>
+          `;
+        }
+      }
+
+      const cards = (run.hits || []).map(h => {
+        const cap = `${h.page_id} · Rank #${h.rank} · Score ${Number(h.score).toFixed(3)}${h.is_relevant ? " · Ground truth" : ""}`;
+        return `
+          <div class="hit-card ${h.is_relevant ? "relevant" : ""}" data-img="${esc(h.image_url)}" data-cap="${esc(cap)}">
+            <img src="${esc(h.image_url)}" alt="${esc(h.page_id)}" loading="lazy" />
+            <div class="info">
+              <div class="top"><span>#${esc(h.rank)} ${esc(h.page_id)}</span><span>${Number(h.score).toFixed(3)}</span></div>
+              ${h.is_relevant ? `<div class="gt-tag"><span class="dot ok"></span>Ground truth</div>` : ""}
+              <div class="snip">${esc(h.text_preview || "")}</div>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      return `
+        <div class="card">
+          <div class="card-head"><h2>${esc(run.variant)}</h2></div>
+          <div class="res-stats">${tags}</div>
+          ${genHtml}
+          <div class="hit-list">${cards}</div>
+        </div>
+      `;
+    }
+
+    function bindHitCardLightboxes() {
+      document.querySelectorAll("#resultsContainer .hit-card").forEach(card => {
+        card.onclick = () => openImg(card.dataset.img, card.dataset.cap);
+      });
+    }
+
+    async function runQuery() {
+      const query = document.getElementById("queryInput").value.trim();
+      if (!query) return;
+      const btn = document.getElementById("runBtn");
+      const status = document.getElementById("statusMsg");
+      const ss = document.getElementById("sampleSelect");
+      let gold_pages = [], gold_answer = "";
+      if (ss.value !== "" && FILTERED_QUERIES[Number(ss.value)] && FILTERED_QUERIES[Number(ss.value)].query === query) {
+        gold_pages = FILTERED_QUERIES[Number(ss.value)].relevant_page_ids || [];
+        gold_answer = FILTERED_QUERIES[Number(ss.value)].answer || "";
+      }
+
+      btn.disabled = true;
+      status.textContent = "Running pipeline. The first query loads ModernVBERT into memory.";
+      try {
+        const res = await fetch("/api/query", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            query,
+            variant: document.getElementById("variantSelect").value,
+            compare_variant: document.getElementById("compareSelect").value,
+            generate_answer: document.getElementById("genToggle").checked,
+            gold_pages,
+            gold_answer,
+          }),
+        });
+        const data = await res.json();
+        if (data.error) {
+          status.textContent = "Error: " + data.error;
+          return;
+        }
+        const container = document.getElementById("resultsContainer");
+        if (data.comparison) {
+          container.classList.add("two");
+          container.innerHTML = renderRunCard(data.primary, data.comparison) + renderRunCard(data.comparison, null);
+        } else {
+          container.classList.remove("two");
+          container.innerHTML = renderRunCard(data.primary, null);
+        }
+        bindHitCardLightboxes();
+        status.textContent = "Click any page thumbnail to view full size.";
+      } catch (e) {
+        status.textContent = "Request failed: " + e;
+      } finally {
+        btn.disabled = false;
+      }
+    }
+
+    loadDashboard();
+  </script>
+</body>
+</html>
